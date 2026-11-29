@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-29",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-11-29T03:49:40.522Z",
+  "words": [
+    {
+      "id": "2026-11-29-1",
+      "word": "Cogent",
+      "category": "general",
+      "ipa": "/'kəʊdʒənt/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Persuasivo, convincente, logicamente solido e ben argomentato.",
+      "definitionEn": "Clearly expressed and convincing; based on strong reasoning and evidence.",
+      "examples": [
+        "She presented a cogent argument for the new policy during the debate.",
+        "The lawyer's cogent points swayed the jury."
+      ],
+      "exampleIt": "Ha presentato un argomento convincente a favore della nuova politica durante il dibattito.",
+      "synonyms": [
+        "convincing",
+        "persuasive",
+        "compelling"
+      ],
+      "collocations": [
+        "cogent argument",
+        "cogent explanation",
+        "cogent evidence"
+      ],
+      "commonMistake": "Gli italiani a volte confondono \"cogent\" con \"coercive\" (coercitivo). \"Cogent\" si riferisce alla forza logica, non alla costrizione.",
+      "cloze": "His ____ analysis of the economic situation helped the board make an informed decision.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-11-29-1.mp3"
+    },
+    {
+      "id": "2026-11-29-2",
+      "word": "Paradoxical",
+      "category": "general",
+      "ipa": "/ˌpærəˈdɒksɪkl/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Paradossale; apparentemente contraddittorio ma spesso vero o significativo.",
+      "definitionEn": "Seemingly contradictory or absurd but possibly true; containing a paradox.",
+      "examples": [
+        "It's paradoxical that the more choices people have, the harder it is for them to make a decision.",
+        "Her success is paradoxical; she thrives on chaos, unlike most people."
+      ],
+      "exampleIt": "È paradossale che più scelte le persone hanno, più è difficile per loro prendere una decisione.",
+      "synonyms": [
+        "contradictory",
+        "inconsistent",
+        "ironic"
+      ],
+      "collocations": [
+        "paradoxical situation",
+        "paradoxical outcome",
+        "paradoxical effect"
+      ],
+      "commonMistake": "Attenzione alla pronuncia e allo spelling, spesso confusi con altre parole simili. \"Paradoxical\" ha una \"x\" e non una \"c\".",
+      "cloze": "It's a ____ situation where increased automation actually requires more human oversight.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-11-29-2.mp3"
+    },
+    {
+      "id": "2026-11-29-3",
+      "word": "Forego",
+      "category": "business",
+      "ipa": "/fɔːˈɡəʊ/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Rinunciare a qualcosa, astenersi dal fare o avere qualcosa di desiderabile.",
+      "definitionEn": "To do without something, especially something pleasant or desired; to give something up.",
+      "examples": [
+        "We decided to forego the annual company retreat this year to save costs.",
+        "She chose to forego dessert to stick to her diet."
+      ],
+      "exampleIt": "Abbiamo deciso di rinunciare al ritiro annuale dell'azienda quest'anno per risparmiare sui costi.",
+      "synonyms": [
+        "waive",
+        "renounce",
+        "abstain from"
+      ],
+      "collocations": [
+        "forego an opportunity",
+        "forego a luxury",
+        "forego a right"
+      ],
+      "commonMistake": "Non confondere con \"forgo\" (stesso significato ma meno comune) o con \"forego\" come verbo irregolare (il passato è \"forewent\").",
+      "cloze": "Due to budget constraints, the department had to ____ some planned upgrades.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-11-29-3.mp3"
+    },
+    {
+      "id": "2026-11-29-4",
+      "word": "Robust",
+      "category": "business",
+      "ipa": "/rəʊˈbʌst/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Robusto, forte, affidabile, resistente a problemi o fallimenti, in ottima forma.",
+      "definitionEn": "Strong and healthy; able to withstand difficult conditions or failure.",
+      "examples": [
+        "The company needs a robust IT infrastructure to handle the growing amount of data.",
+        "They developed a robust marketing strategy to enter new markets."
+      ],
+      "exampleIt": "L'azienda ha bisogno di un'infrastruttura IT robusta per gestire la crescente quantità di dati.",
+      "synonyms": [
+        "strong",
+        "resilient",
+        "sturdy"
+      ],
+      "collocations": [
+        "robust economy",
+        "robust system",
+        "robust growth"
+      ],
+      "commonMistake": "A volte usato in modo troppo letterale per oggetti fisici. Ha un uso molto ampio in contesti aziendali per sistemi, strategie, economie, processi.",
+      "cloze": "We require a ____ solution that can cope with unexpected surges in demand.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-11-29-4.mp3"
+    },
+    {
+      "id": "2026-11-29-5",
+      "word": "Shore up",
+      "category": "phrasal",
+      "ipa": "/ʃɔːr ʌp/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Sostenere, rafforzare, puntellare (qualcosa che sta indebolendosi o crollando).",
+      "definitionEn": "To support or strengthen something that is becoming weaker or is about to fail.",
+      "examples": [
+        "The government introduced new measures to shore up the struggling economy.",
+        "We need to shore up our defences against cyber attacks."
+      ],
+      "exampleIt": "Il governo ha introdotto nuove misure per sostenere l'economia in difficoltà.",
+      "synonyms": [
+        "bolster",
+        "reinforce",
+        "prop up"
+      ],
+      "collocations": [
+        "shore up support",
+        "shore up finances",
+        "shore up confidence"
+      ],
+      "commonMistake": "Confondere \"shore\" (costa) con il verbo \"to shore\" (puntellare). Il phrasal verb si riferisce al secondo e non ha a che fare con il mare.",
+      "cloze": "The new funding package is intended to ____ the hospital's critical services.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-11-29-5.mp3"
+    }
+  ]
+}

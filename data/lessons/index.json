@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-11-29",
+      "title": "Digital Duty of Care: La Responsabilità Online Prende Forma",
+      "category": "Dall'attualità",
+      "categoryId": "attualita",
+      "minutes": 5,
+      "hook": "L'Australia ha acceso i riflettori su un tema cruciale con la sua nuova legge sul Digital Duty of Care per le Big Tech. Ma cosa significa realmente 'dovere di diligenza digitale' e come trasforma la relazione tra utenti e giganti del web?",
+      "kind": "news"
+    },
+    {
       "date": "2026-11-28",
       "title": "Troppo Pulito? Il Paradosso dell'Igiene e la Salute",
       "category": "Medicina e salute",

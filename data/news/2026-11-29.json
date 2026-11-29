@@ -1,0 +1,285 @@
+{
+  "date": "2026-11-29",
+  "kind": "weekly",
+  "range": {
+    "from": "2026-11-23",
+    "to": "2026-11-29"
+  },
+  "generatedAt": "2026-11-29T03:48:29.793Z",
+  "model": "gemini-2.5-flash",
+  "minutes": 10,
+  "words": 1978,
+  "brief": [
+    "La Commissione Europea ha pubblicato orientamenti cruciali sull'AI Act, definendo obblighi di trasparenza e scadenze per la marcatura dei contenuti generati artificialmente, al fine di contrastare disinformazione e manipolazione.",
+    "Anthropic ha completato la più grande IPO tecnologica della storia sul Nasdaq, raccogliendo quasi 120 miliardi di dollari, sebbene il titolo abbia mostrato volatilità post-debutto, evidenziando l'elevato interesse per l'AI.",
+    "Un vertice trilaterale tra Trump, Xi e Putin a Shenzhen si è concluso con una dichiarazione congiunta su stabilità internazionale e riduzione dei rischi nucleari, ma senza accordi concreti su Ucraina o Iran."
+  ],
+  "sections": [
+    {
+      "id": "tech",
+      "title": "Tecnologia e AI",
+      "stories": [
+        {
+          "title": "UE definisce obblighi di trasparenza per l'AI e scadenze",
+          "lead": "La Commissione Europea ha pubblicato orientamenti sull'attuazione degli obblighi di trasparenza previsti dall'articolo 50 dell'AI Act, chiarendo come fornitori e utilizzatori debbano informare gli utenti e marcare i contenuti generati artificialmente.",
+          "body": "Gli orientamenti, discussi ampiamente questa settimana, specificano le modalità per segnalare l'interazione con sistemi AI e per marcare deepfake, testi, immagini e audio sintetici. L'articolo 50 è in vigore dal 2 agosto 2026, con un periodo transitorio fino al 2 dicembre 2026 per i sistemi generativi già sul mercato.\nLe sanzioni per le violazioni possono raggiungere i 15 milioni di euro o il 3% del fatturato annuo mondiale. L'obiettivo è promuovere un uso responsabile dell'AI e rafforzare la fiducia degli utenti, contrastando la disinformazione e i rischi di inganno.",
+          "why": "Questi chiarimenti sono cruciali per le imprese che operano nell'UE, definendo standard per la trasparenza e la responsabilità nell'ecosistema digitale.",
+          "sources": [
+            {
+              "url": "https://ius.lefebvregiuffre.it/dettaglio/16703216/ai-act-pubblicati-gli-orientamenti-ue-sugli-obblighi-di-trasparenza",
+              "title": "ius.lefebvregiuffre.it"
+            },
+            {
+              "url": "https://www.dirittobancario.it/art/art-50-ai-act-la-commissione-chiarisce-gli-obblighi-di-trasparenza/",
+              "title": "dirittobancario.it"
+            },
+            {
+              "url": "https://www.federprivacy.org/informazione/primo-piano/artificial-intelligence-act-la-commissione-ue-pubblica-i-propri-orientamenti-sulla-trasparenza-gli-impatti-per-i-dpo",
+              "title": "federprivacy.org"
+            }
+          ],
+          "readSeconds": 45
+        },
+        {
+          "title": "Anthropic debutta al Nasdaq con IPO record ma volatilità",
+          "lead": "Anthropic, sviluppatore dei modelli AI Claude, ha completato la sua offerta pubblica iniziale (IPO) sul Nasdaq, raccogliendo circa 119,5 miliardi di dollari, la più grande nella storia della tecnologia.",
+          "body": "L'IPO ha incluso 26 miliardi di dollari da un collocamento privato che ha visto la partecipazione di giganti tecnologici come AMD, Google e Microsoft. Il prezzo di offerta è stato di 83 dollari per azione, portando la valutazione implicita dell'azienda tra 1,3 e 1,5 trilioni di dollari.\nTuttavia, dopo un iniziale rally, il titolo ha mostrato volatilità, chiudendo il 24 novembre leggermente al di sotto del prezzo di IPO. Questo evidenzia le sfide e le aspettative elevate che le nuove aziende AI devono affrontare sul mercato.",
+          "why": "Si tratta della più grande IPO nella storia della tecnologia, a testimonianza dell'enorme interesse degli investitori nell'intelligenza artificiale di frontiera.",
+          "sources": [
+            {
+              "url": "https://intnews.it/en/anthropic-ipo-nasdaq/",
+              "title": "intnews.it"
+            },
+            {
+              "url": "https://forgeglobal.com/anthropic_ipo/",
+              "title": "forgeglobal.com"
+            },
+            {
+              "url": "https://www.anthropic.com/news/ipo-close",
+              "title": "anthropic.com"
+            }
+          ],
+          "readSeconds": 43
+        },
+        {
+          "title": "SpaceX annuncia maxi-investimenti in supercomputer AI",
+          "lead": "SpaceX ha annunciato piani per la costruzione di due campus di supercomputing AI in Texas e Arizona, con un investimento complessivo superiore a 74 miliardi di dollari.",
+          "body": "Più di 24 miliardi di dollari saranno destinati al sito di Starbase, in Texas, e circa 50 miliardi di dollari alla contea di Cochise, in Arizona. La struttura in Texas prevede anche la costruzione di una centrale elettrica a gas per l'auto-approvvigionamento energetico, al fine di mitigare la pressione sulle reti esistenti.\nEntrambi i progetti sono soggetti ad approvazioni locali e accordi fiscali. Il segmento AI di SpaceX ha generato oltre la metà dei ricavi del terzo trimestre dell'azienda, sottolineando l'importanza strategica di queste infrastrutture dedicate.",
+          "why": "Questi investimenti massicci sottolineano la crescente domanda di capacità di calcolo per l'AI e l'importanza strategica delle infrastrutture dedicate.",
+          "sources": [
+            {
+              "url": "https://www.unite.ai/spacex-unveils-two-ai-supercomputing-campus-plans-in-texas-and-arizona/",
+              "title": "unite.ai"
+            },
+            {
+              "url": "https://kfgo.com/2026/11/12/spacex-to-invest-over-74-billion-in-supercompute-facilities-in-texas-arizona/",
+              "title": "kfgo.com"
+            },
+            {
+              "url": "https://en.etnews.com/20261111200006",
+              "title": "en.etnews.com"
+            }
+          ],
+          "readSeconds": 41
+        },
+        {
+          "title": "Apple rafforza regole App Store contro i deepfake AI",
+          "lead": "Apple ha aggiornato le linee guida del suo App Store, rendendo gli sviluppatori responsabili della prevenzione dei deepfake generati dall'AI, richiedendo sistemi di verifica dei contenuti e strumenti di moderazione.",
+          "body": "La politica, entrata in vigore il 17 ottobre 2026, prevede una finestra di conformità di 90 giorni per le app esistenti, fino a dicembre 2026. Questa mossa segue un'indagine pubblicata il 2 novembre 2026, che ha rivelato oltre 400 app con funzionalità deepfake nascoste negli store di Apple e Google.\nL'indagine ha portato Apple a rimuovere 19 di queste applicazioni. La decisione riflette le crescenti preoccupazioni sull'uso improprio dell'AI generativa per la creazione di immagini intime non consensuali e la disinformazione.",
+          "why": "La decisione di Apple stabilisce un precedente per la responsabilità delle piattaforme nella regolamentazione dei contenuti AI, influenzando gli sviluppatori e la sicurezza degli utenti.",
+          "sources": [
+            {
+              "url": "https://emergent.sh/news/apple-app-store-rules-now-hold-devs-liable-ai",
+              "title": "emergent.sh"
+            },
+            {
+              "url": "https://9to5mac.com/2026/11/02/ai-apps-with-hidden-sexual-and-violent-deepfake-features-made-it-into-the-app-store/",
+              "title": "9to5mac.com"
+            },
+            {
+              "url": "https://gadgetsnow.indiatimes.com/tech-news/apple-removes-19-apps-linked-to-hidden-ai-deepfake-tools/articleshow/135462865.cms",
+              "title": "gadgetsnow.indiatimes.com"
+            }
+          ],
+          "readSeconds": 44
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "title": "Finanza e mercati",
+      "stories": [
+        {
+          "title": "BCE mantiene i tassi, occhi puntati sulla Fed e inflazione",
+          "lead": "La Banca Centrale Europea (BCE) ha mantenuto i tassi di interesse invariati questa settimana, mentre l'attenzione dei mercati si sposta sulle prossime mosse della Federal Reserve statunitense.",
+          "body": "Si prevede che la Fed possa aumentare i tassi a dicembre, una mossa che renderebbe gli asset più rischiosi meno attraenti. Il rendimento dei titoli del Tesoro a 10 anni si è attestato al 4,93% in un contesto di incertezza economica.\nLe decisioni di politica monetaria delle principali banche centrali influenzano i costi di indebitamento globali, le decisioni di investimento e la stabilità economica. Le aspettative sui tassi della Fed, in particolare, possono avere un impatto significativo sui mercati azionari e obbligazionari a livello globale.",
+          "why": "Le decisioni di politica monetaria delle principali banche centrali influenzano i costi di indebitamento globali, le decisioni di investimento e la stabilità economica.",
+          "sources": [
+            {
+              "url": "https://www.thecorequant.com/the-wall-street-wrap-november-24-2026",
+              "title": "thecorequant.com"
+            },
+            {
+              "url": "https://primexbt.com/news/spot-bitcoin-etfs-post-record-5-39-billion-monthly-outflow-as-the-fed-looms/",
+              "title": "primexbt.com"
+            }
+          ],
+          "readSeconds": 44
+        },
+        {
+          "title": "Mercati azionari volatili tra tech e timori geopolitici",
+          "lead": "I mercati azionari globali hanno vissuto una settimana volatile, influenzati dalle performance del settore tecnologico e dalle incertezze geopolitiche.",
+          "body": "Wall Street ha registrato forti oscillazioni: i titoli tecnologici hanno inizialmente mostrato un rally, con Nvidia in crescita del 31,5% il 23 novembre, per poi subire un calo del 5,859% il 24 novembre, e rimbalzare nuovamente il 27 novembre, trainando gli indici.\nIl Dow Jones ha chiuso sopra i 50.000 punti. Anche i mercati europei hanno mostrato volatilità, con preoccupazioni legate a possibili nuovi dazi proposti da Donald Trump, riflettendo le incertezze economiche sottostanti e i rischi geopolitici.",
+          "why": "La volatilità dei mercati riflette le incertezze economiche sottostanti e i rischi geopolitici, con il settore tecnologico che guida l'andamento.",
+          "sources": [
+            {
+              "url": "https://www.thecorequant.com/the-wall-street-wrap-november-24-2026",
+              "title": "thecorequant.com"
+            },
+            {
+              "url": "https://www.soldionline.it/notizie/mercati-esteri/wall-street-performance-27-novembre-2026",
+              "title": "soldionline.it"
+            },
+            {
+              "url": "https://information.tv5monde.com/economie/wall-street-ouvre-en-hausse-pour-terminer-une-semaine-agitee-2847257",
+              "title": "information.tv5monde.com"
+            }
+          ],
+          "readSeconds": 38
+        },
+        {
+          "title": "Deflussi record da ETF Bitcoin USA, nuovo ETF in Europa",
+          "lead": "Gli ETF spot su Bitcoin negli Stati Uniti hanno registrato deflussi netti record di 5,78 miliardi di dollari nel mese di novembre, superando i precedenti massimi mensili.",
+          "body": "L'IBIT di BlackRock ha rappresentato circa 4,83 miliardi di dollari (83%) di questi deflussi. Il prezzo del Bitcoin è sceso di circa il 23-26% nel corso del mese, toccando un minimo di due anni vicino ai 55.000 dollari il 21 novembre, prima di stabilizzarsi sotto i 60.000 dollari.\nIn controtendenza, il 26 novembre, un ETF spot su Bitcoin di BIT Asset Management (BBIT) ha iniziato a essere negoziato sulla SIX Swiss Exchange, partendo con 350 BTC (oltre 20 milioni di dollari). I deflussi record indicano un raffreddamento dell'interesse istituzionale o prese di profitto negli USA.",
+          "why": "I deflussi record dagli ETF Bitcoin statunitensi indicano un raffreddamento dell'interesse istituzionale, ma il lancio di un nuovo ETF europeo suggerisce una domanda continua.",
+          "sources": [
+            {
+              "url": "https://finance.biggo.com/news/48e4b2e9-9fc0-4c84-8a70-2dc39e53c328",
+              "title": "finance.biggo.com"
+            },
+            {
+              "url": "https://www.coinglass.com/currencies/BTC/historical-data/2026",
+              "title": "coinglass.com"
+            },
+            {
+              "url": "https://mlq.ai/news/bits-spot-bitcoin-etf-starts-trading-on-six-with-350-btc-at-launch/",
+              "title": "mlq.ai"
+            }
+          ],
+          "readSeconds": 47
+        }
+      ]
+    },
+    {
+      "id": "italy",
+      "title": "Italia",
+      "stories": [
+        {
+          "title": "“Campo Largo” in vantaggio nei sondaggi, il “fattore Vannacci”",
+          "lead": "I recenti sondaggi politici mostrano un vantaggio per il \"Campo Largo\" (coalizione di centrosinistra) rispetto al centrodestra, con Fratelli d'Italia in leggero calo e la figura di Roberto Vannacci influente.",
+          "body": "Secondo la Supermedia Youtrend/Agi aggiornata al 26 novembre, il centrosinistra si attesta al 44,8% delle preferenze, contro il 42,7% del centrodestra, con un divario di 2,1 punti. Fratelli d'Italia, pur rimanendo il primo partito, ha registrato un leggero calo al 26% in un sondaggio Ipsos Doxa del 28 novembre, il suo livello più basso da quando è al governo.\nLa figura di Roberto Vannacci e il suo partito \"Futuro Nazionale\" continuano a essere un fattore rilevante nel panorama politico, con percentuali intorno al 6,1% in alcuni sondaggi. L'evoluzione del quadro politico italiano potrebbe influenzare la stabilità del governo e l'attuazione di politiche chiave.",
+          "why": "L'evoluzione del panorama politico italiano, con spostamenti negli equilibri tra le coalizioni, potrebbe influenzare la stabilità del governo e le politiche future.",
+          "sources": [
+            {
+              "url": "https://quifinanza.it/politica/sondaggi-politici-28-novembre-2026/1026118/",
+              "title": "quifinanza.it"
+            },
+            {
+              "url": "https://www.ilpoliticoweb.it/sondaggio-ipsos-pagnoncelli-novembre-fdi-26-m5s-pd/",
+              "title": "ilpoliticoweb.it"
+            },
+            {
+              "url": "https://www.ilfattoquotidiano.it/2026/11/28/sondaggi-politici-fdi-minimo-storico-notizie/8586577/",
+              "title": "ilfattoquotidiano.it"
+            }
+          ],
+          "readSeconds": 49
+        },
+        {
+          "title": "Economia italiana: inflazione persistente e PIL stagnante",
+          "lead": "L'economia italiana continua a fronteggiare sfide legate a un'inflazione persistente e a una crescita del Prodotto Interno Lordo (PIL) stagnante, con un quadro di rallentamento economico.",
+          "body": "Le previsioni e le analisi di questa settimana hanno ribadito un contesto di rallentamento economico, con l'inflazione che rimane una preoccupazione centrale per famiglie e imprese. L'implementazione del Piano Nazionale di Ripresa e Resilienza (PNRR) resta un punto critico.\nEsiste il rischio di mancato raggiungimento degli obiettivi di spesa e di ritardi nella realizzazione dei progetti, fattori che potrebbero compromettere la ripresa a lungo termine. La stagnazione economica e l'inflazione elevata rischiano di erodere il potere d'acquisto delle famiglie e di frenare gli investimenti.",
+          "why": "La stagnazione economica e l'inflazione elevata rischiano di erodere il potere d'acquisto; il successo del PNRR è fondamentale per la ripresa e la crescita.",
+          "sources": [
+            {
+              "url": "https://www.youtube.com/shorts/SlWPW5qlzvs",
+              "title": "youtube.com"
+            },
+            {
+              "url": "https://www.coinglass.com/currencies/BTC/historical-data/2026",
+              "title": "coinglass.com"
+            }
+          ],
+          "readSeconds": 42
+        },
+        {
+          "title": "Milano candidata per l'Agenzia ONU sull'Intelligenza Artificiale",
+          "lead": "Milano ha avanzato la sua candidatura per ospitare l'Agenzia delle Nazioni Unite per l'Intelligenza Artificiale, riflettendo l'ambizione dell'Italia di giocare un ruolo di primo piano nel dibattito globale sull'AI.",
+          "body": "La candidatura di Milano, sebbene non abbia registrato sviluppi significativi questa settimana nelle fonti verificate, sottolinea l'intenzione dell'Italia di assumere un ruolo guida nella governance globale dell'AI. Questa iniziativa si inserisce in un contesto internazionale di crescente attenzione verso la regolamentazione e lo sviluppo etico dell'intelligenza artificiale.\nL'eventuale assegnazione dell'agenzia avrebbe un impatto significativo sul posizionamento internazionale dell'Italia nel settore tecnologico e della ricerca, rafforzando la sua influenza nelle discussioni globali sulle future direzioni dell'AI.",
+          "why": "La candidatura riflette l'ambizione dell'Italia di giocare un ruolo di primo piano nel dibattito globale sull'AI e la sua governance.",
+          "sources": [
+            {
+              "url": "https://www.treccani.it/magazine/atlante/geopolitica/il-vertice-di-shenzhen-tra-trump-xi-e-putin-tanti-sorrisi-quattro-punti-e-nessuna-svolta.html",
+              "title": "treccani.it"
+            }
+          ],
+          "readSeconds": 39
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Mondo",
+      "stories": [
+        {
+          "title": "Vertice Trump-Xi-Putin a Shenzhen senza svolte concrete",
+          "lead": "Un vertice trilaterale tra Donald Trump, Xi Jinping e Vladimir Putin si è tenuto a Shenzhen, in Cina, concludendosi con una dichiarazione congiunta ma senza accordi concreti su Ucraina o Iran.",
+          "body": "L'incontro, durato circa 90 minuti a margine del vertice APEC, ha sottolineato la stabilità internazionale e quattro punti chiave: la riforma delle Nazioni Unite, l'aumento della produzione di prodotti petroliferi raffinati, il rispetto dell'immunità dei capi di Stato e l'avvio di un dialogo sulla riduzione dei rischi nucleari.\nNonostante le discussioni, non sono stati raggiunti accordi concreti sull'Ucraina o sull'Iran. Trump ha definito Putin \"un mio amico\" e ha criticato la Corte Penale Internazionale. Questo incontro storico tra le tre principali potenze nucleari è simbolicamente significativo, indicando un desiderio di dialogo tra questi leader.",
+          "why": "Questo incontro storico tra le tre principali potenze nucleari è simbolicamente significativo, potendo ridefinire le relazioni internazionali e il ruolo degli organismi legali.",
+          "sources": [
+            {
+              "url": "https://tg24.sky.it/mondo/2026/11/19/trump-putin-xi-jinping-incontro-shenzhen-cina-diretta",
+              "title": "tg24.sky.it"
+            },
+            {
+              "url": "https://www.treccani.it/magazine/atlante/geopolitica/il-vertice-di-shenzhen-tra-trump-xi-e-putin-tanti-sorrisi-quattro-punti-e-nessuna-svolta.html",
+              "title": "treccani.it"
+            },
+            {
+              "url": "https://legrandcontinent.eu/it/2026/11/19/il-testo-integrale-dellincontro-tra-xi-trump-e-putin-a-shenzhen/",
+              "title": "legrandcontinent.eu"
+            }
+          ],
+          "readSeconds": 47
+        },
+        {
+          "title": "COP31 di Antalya si conclude senza accordo globale sul clima",
+          "lead": "La 31ª Conferenza delle Parti (COP31) sui cambiamenti climatici, tenutasi ad Antalya, si è conclusa senza il raggiungimento di un accordo globale, evidenziando profonde divisioni tra le nazioni partecipanti.",
+          "body": "La conferenza è stata definita \"la più lunga conferenza sul clima\", a testimonianza delle difficoltà nel trovare un consenso. Le divisioni hanno riguardato questioni cruciali come la riduzione delle emissioni di gas serra, i finanziamenti per il clima destinati ai paesi in via di sviluppo e le strategie di adattamento agli impatti climatici.\nLa mancata intesa alla COP31 sottolinea le persistenti difficoltà nell'azione climatica globale, nonostante le crescenti prove scientifiche del cambiamento climatico e le emissioni record. La mancanza di un consenso globale potrebbe ritardare ulteriormente le azioni urgenti necessarie, aumentando la pressione sui singoli paesi.",
+          "why": "La mancata intesa alla COP31 sottolinea le persistenti difficoltà nell'azione climatica globale, ritardando ulteriormente le azioni urgenti necessarie.",
+          "sources": [
+            {
+              "url": "https://tg24.sky.it/mondo/2026/11/19/trump-putin-xi-jinping-incontro-shenzhen-cina-diretta",
+              "title": "tg24.sky.it"
+            }
+          ],
+          "readSeconds": 46
+        },
+        {
+          "title": "Conflitti e allarmi internazionali: persistenti tensioni globali",
+          "lead": "La settimana è stata caratterizzata da persistenti tensioni geopolitiche e allarmi internazionali in diverse aree del mondo, con un quadro globale fragile e instabile.",
+          "body": "Le notizie hanno riportato un'escalation del conflitto in Ucraina, con segnalazioni di attacchi di droni su San Pietroburgo e un'operazione ucraina a Bengasi, in Libia. Si sono aggravate anche le tensioni tra Arabia Saudita e ribelli Houthi nello Yemen, con avanzamenti dei ribelli che minacciano la stabilità regionale.\nInoltre, Oxfam ha denunciato la contaminazione del 99% del territorio di Gaza da esplosivi, evidenziando le gravi conseguenze umanitarie dei conflitti. La continua instabilità in Ucraina e Medio Oriente, insieme alle preoccupazioni umanitarie, alimenta l'incertezza internazionale con potenziali ripercussioni su scala più ampia.",
+          "why": "La continua instabilità in Ucraina e Medio Oriente, insieme alle preoccupazioni umanitarie, evidenzia un quadro geopolitico globale fragile.",
+          "sources": [
+            {
+              "url": "https://tg24.sky.it/mondo/2026/11/19/trump-putin-xi-jinping-incontro-shenzhen-cina-diretta",
+              "title": "tg24.sky.it"
+            }
+          ],
+          "readSeconds": 42
+        }
+      ]
+    }
+  ],
+  "dropped": 0
+}
