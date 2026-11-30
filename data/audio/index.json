@@ -1,40 +1,22 @@
 {
   "files": {
     "lesson-latest.mp3": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "kind": "lesson",
       "engine": "edge-tts",
       "voice": "it-IT-GiuseppeMultilingualNeural",
-      "seconds": 423,
+      "seconds": 430,
       "rewritten": true,
-      "generatedAt": "2026-11-29T04:09:38.802Z"
+      "generatedAt": "2026-11-30T04:38:09.231Z"
     },
     "news-latest.mp3": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "kind": "news",
       "engine": "edge-tts",
       "voice": "it-IT-GiuseppeMultilingualNeural",
-      "seconds": 800,
+      "seconds": 762,
       "rewritten": true,
-      "generatedAt": "2026-11-29T04:01:13.903Z"
-    },
-    "news-2026-11-21.mp3": {
-      "date": "2026-11-21",
-      "kind": "news",
-      "engine": "edge-tts",
-      "voice": "it-IT-GiuseppeMultilingualNeural",
-      "seconds": 708,
-      "rewritten": true,
-      "generatedAt": "2026-11-21T04:08:11.625Z"
-    },
-    "lesson-2026-11-21.mp3": {
-      "date": "2026-11-21",
-      "kind": "lesson",
-      "engine": "edge-tts",
-      "voice": "it-IT-GiuseppeMultilingualNeural",
-      "seconds": 355,
-      "rewritten": true,
-      "generatedAt": "2026-11-21T04:10:41.159Z"
+      "generatedAt": "2026-11-30T04:31:04.840Z"
     },
     "news-2026-11-22.mp3": {
       "date": "2026-11-22",
@@ -179,7 +161,25 @@
       "seconds": 423,
       "rewritten": true,
       "generatedAt": "2026-11-29T04:09:38.802Z"
+    },
+    "news-2026-11-30.mp3": {
+      "date": "2026-11-30",
+      "kind": "news",
+      "engine": "edge-tts",
+      "voice": "it-IT-GiuseppeMultilingualNeural",
+      "seconds": 762,
+      "rewritten": true,
+      "generatedAt": "2026-11-30T04:31:04.840Z"
+    },
+    "lesson-2026-11-30.mp3": {
+      "date": "2026-11-30",
+      "kind": "lesson",
+      "engine": "edge-tts",
+      "voice": "it-IT-GiuseppeMultilingualNeural",
+      "seconds": 430,
+      "rewritten": true,
+      "generatedAt": "2026-11-30T04:38:09.231Z"
     }
   },
-  "updatedAt": "2026-11-29T04:09:38.802Z"
+  "updatedAt": "2026-11-30T04:38:09.231Z"
 }
