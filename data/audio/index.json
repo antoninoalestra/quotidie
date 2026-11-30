@@ -14,9 +14,9 @@
       "kind": "news",
       "engine": "edge-tts",
       "voice": "it-IT-GiuseppeMultilingualNeural",
-      "seconds": 762,
+      "seconds": 862,
       "rewritten": true,
-      "generatedAt": "2026-11-30T04:31:04.840Z"
+      "generatedAt": "2026-11-30T17:29:33.819Z"
     },
     "news-2026-11-22.mp3": {
       "date": "2026-11-22",
@@ -167,9 +167,9 @@
       "kind": "news",
       "engine": "edge-tts",
       "voice": "it-IT-GiuseppeMultilingualNeural",
-      "seconds": 762,
+      "seconds": 862,
       "rewritten": true,
-      "generatedAt": "2026-11-30T04:31:04.840Z"
+      "generatedAt": "2026-11-30T17:29:33.819Z"
     },
     "lesson-2026-11-30.mp3": {
       "date": "2026-11-30",
@@ -181,5 +181,5 @@
       "generatedAt": "2026-11-30T04:38:09.231Z"
     }
   },
-  "updatedAt": "2026-11-30T04:38:09.231Z"
+  "updatedAt": "2026-11-30T17:29:33.819Z"
 }
