@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-30",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-11-30T04:18:53.756Z",
+  "words": [
+    {
+      "id": "2026-11-30-1",
+      "word": "Exemplify",
+      "category": "general",
+      "ipa": "/ɪɡˈzɛmplɪfaɪ/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Illustrare o servire da esempio perfetto per qualcosa.",
+      "definitionEn": "To be a typical example of something, or to show or illustrate something by giving an example.",
+      "examples": [
+        "His dedication to the project truly exemplifies the company's commitment to excellence.",
+        "The recent unrest exemplifies the deep-seated social issues in the region."
+      ],
+      "exampleIt": "La sua dedizione al progetto esemplifica davvero l'impegno dell'azienda per l'eccellenza.",
+      "synonyms": [
+        "illustrate",
+        "embody",
+        "demonstrate"
+      ],
+      "collocations": [
+        "exemplify a principle",
+        "exemplify a quality",
+        "exemplify good practice"
+      ],
+      "commonMistake": "Non confonderlo con \"simplify\". La pronuncia della \"x\" è come \"gz\", non come una semplice \"s\".",
+      "cloze": "The architect's innovative design choices ____ modern sustainable building practices.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-11-30-1.mp3"
+    },
+    {
+      "id": "2026-11-30-2",
+      "word": "Inculcate",
+      "category": "general",
+      "ipa": "/ˈɪnkʌlkeɪt/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Infondere o instillare (idee, valori) nella mente di qualcuno attraverso la ripetizione.",
+      "definitionEn": "To fix beliefs or ideas in someone's mind, especially by repeating them often.",
+      "examples": [
+        "Parents often try to inculcate a sense of responsibility in their children from a young age.",
+        "The school aims to inculcate critical thinking skills in all its students."
+      ],
+      "exampleIt": "I genitori spesso cercano di inculcare un senso di responsabilità nei loro figli fin da piccoli.",
+      "synonyms": [
+        "instil",
+        "impart",
+        "indoctrinate"
+      ],
+      "collocations": [
+        "inculcate values",
+        "inculcate principles",
+        "inculcate discipline"
+      ],
+      "commonMistake": "Spesso confuso con \"educate\", ma \"inculcate\" implica un processo più profondo e ripetitivo di instillare specifiche idee o valori, non solo di insegnare.",
+      "cloze": "Universities have a crucial role to ____ a love of learning in their students.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-11-30-2.mp3"
+    },
+    {
+      "id": "2026-11-30-3",
+      "word": "Bolster",
+      "category": "business",
+      "ipa": "/ˈbəʊlstə/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Rafforzare, sostenere o migliorare qualcosa.",
+      "definitionEn": "To support or strengthen something, especially a position, argument, or morale.",
+      "examples": [
+        "The new marketing campaign aims to bolster our brand image in the Asian market.",
+        "Additional training will help bolster employees' confidence and skills."
+      ],
+      "exampleIt": "La nuova campagna di marketing mira a rafforzare l'immagine del nostro marchio nel mercato asiatico.",
+      "synonyms": [
+        "strengthen",
+        "reinforce",
+        "support"
+      ],
+      "collocations": [
+        "bolster confidence",
+        "bolster support",
+        "bolster arguments"
+      ],
+      "commonMistake": "Non è un falso amico, ma assicurati di usarlo in contesti dove il rafforzamento è di tipo morale, economico o strutturale, non fisico come \"stringere\" o \"fissare\".",
+      "cloze": "The company implemented new policies to ____ employee morale after the difficult quarter.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-11-30-3.mp3"
+    },
+    {
+      "id": "2026-11-30-4",
+      "word": "Ameliorate",
+      "category": "business",
+      "ipa": "/əˈmiːliəreɪt/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Migliorare una situazione negativa o insoddisfacente.",
+      "definitionEn": "To make a bad or unsatisfactory situation better or more tolerable.",
+      "examples": [
+        "We are looking for solutions to ameliorate the impact of rising costs on our supply chain.",
+        "Efforts are being made to ameliorate working conditions for factory employees."
+      ],
+      "exampleIt": "Cerchiamo soluzioni per migliorare l'impatto dell'aumento dei costi sulla nostra catena di approvvigionamento.",
+      "synonyms": [
+        "improve",
+        "enhance",
+        "alleviate"
+      ],
+      "collocations": [
+        "ameliorate conditions",
+        "ameliorate a problem",
+        "ameliorate the situation"
+      ],
+      "commonMistake": "Non confonderlo con \"ameliorate something from something\". Si usa transitivamente o con un oggetto diretto (es. ameliorate the situation), non con preposizioni di separazione.",
+      "cloze": "The new software update aims to ____ user experience by fixing several bugs.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-11-30-4.mp3"
+    },
+    {
+      "id": "2026-11-30-5",
+      "word": "Contend with",
+      "category": "phrasal",
+      "ipa": "/kənˈtɛnd wɪð/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Affrontare, dover fare i conti con (una difficoltà, un problema).",
+      "definitionEn": "To have to deal with a difficult or unpleasant situation or problem.",
+      "examples": [
+        "Small businesses often have to contend with intense competition from larger corporations.",
+        "After the storm, residents had to contend with widespread power outages."
+      ],
+      "exampleIt": "Le piccole imprese devono spesso affrontare un'intensa concorrenza da parte di grandi aziende.",
+      "synonyms": [
+        "deal with",
+        "cope with",
+        "face"
+      ],
+      "collocations": [
+        "contend with challenges",
+        "contend with difficulties",
+        "contend with issues"
+      ],
+      "commonMistake": "Non confondere con \"contend that\" (sostenere che), che ha un significato completamente diverso. \"Contend with\" è specifico per affrontare difficoltà o problemi.",
+      "cloze": "The team had to ____ unexpected technical issues during the product launch.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-11-30-5.mp3"
+    }
+  ]
+}

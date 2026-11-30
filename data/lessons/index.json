@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-11-30",
+      "title": "Il Respiro Invisibile: Come la Punteggiatura Ha Plasmato il Pensiero",
+      "category": "Letteratura",
+      "categoryId": "letteratura",
+      "minutes": 5,
+      "hook": "Avete mai pensato a come una semplice virgola o un punto e virgola possano alterare non solo il ritmo di una frase, ma il suo intero significato? La punteggiatura, spesso data per scontata, è in realtà l'architetto silenzioso del nostro modo di leggere e, in ultima analisi, di pensare.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-11-29",
       "title": "Digital Duty of Care: La Responsabilità Online Prende Forma",
       "category": "Dall'attualità",
