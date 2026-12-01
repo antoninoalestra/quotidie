@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-01",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-01T07:00:04.197Z",
+  "words": [
+    {
+      "id": "2026-12-01-1",
+      "word": "endeavour",
+      "category": "general",
+      "ipa": "/ɪnˈdevə/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Sforzarsi, tentare con impegno (specialmente per raggiungere un obiettivo difficile).",
+      "definitionEn": "To try very hard to do or achieve something, often something difficult.",
+      "examples": [
+        "We must endeavour to understand the differing perspectives within the team.",
+        "Despite the harsh conditions, the explorers endeavoured to reach the summit."
+      ],
+      "exampleIt": "Dobbiamo sforzarci di comprendere le diverse prospettive all'interno del team.",
+      "synonyms": [
+        "strive",
+        "attempt",
+        "undertake"
+      ],
+      "collocations": [
+        "make an endeavour",
+        "serious endeavour",
+        "worthy endeavour"
+      ],
+      "commonMistake": "Spesso confuso con \"enterprise\" o \"undertaking\" che sono più spesso sostantivi per un'attività. \"Endeavour\" come verbo implica lo sforzo attivo e la determinazione.",
+      "cloze": "The team will ____ to complete the project ahead of schedule.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-01-1.mp3"
+    },
+    {
+      "id": "2026-12-01-2",
+      "word": "intricate",
+      "category": "general",
+      "ipa": "/ˈɪntrɪkət/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Molto complesso e dettagliato, spesso con molte parti interconnesse.",
+      "definitionEn": "Having many complexly arranged elements; detailed and complicated.",
+      "examples": [
+        "The artist created an intricate pattern on the ceramic vase.",
+        "Solving the intricate puzzle required hours of focused concentration."
+      ],
+      "exampleIt": "L'artista ha creato un motivo intricato sul vaso di ceramica.",
+      "synonyms": [
+        "complex",
+        "elaborate",
+        "convoluted"
+      ],
+      "collocations": [
+        "intricate design",
+        "intricate system",
+        "intricate network"
+      ],
+      "commonMistake": "Non è un falso amico, ma a volte gli studenti lo usano in contesti dove \"complicated\" sarebbe più appropriato, perdendo la sfumatura di \"bellezza\" o \"maestria\" del dettaglio.",
+      "cloze": "The watchmaker spent years perfecting the ____ mechanism of the antique clock.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-01-2.mp3"
+    },
+    {
+      "id": "2026-12-01-3",
+      "word": "align",
+      "category": "business",
+      "ipa": "/əˈlaɪn/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Allineare, mettere in sintonia o in accordo (obiettivi, strategie, persone).",
+      "definitionEn": "To arrange things or people to be in agreement or to support a common purpose.",
+      "examples": [
+        "It's crucial to align our marketing strategy with our sales objectives.",
+        "The departments need to align their efforts to achieve the company's vision."
+      ],
+      "exampleIt": "È fondamentale allineare la nostra strategia di marketing con i nostri obiettivi di vendita.",
+      "synonyms": [
+        "coordinate",
+        "harmonise",
+        "conform"
+      ],
+      "collocations": [
+        "align objectives",
+        "align strategies",
+        "align with values"
+      ],
+      "commonMistake": "Nonostante \"allineare\" sia simile, in inglese è spesso usato figurativamente per obiettivi o valori, non solo fisicamente. Gli italiani a volte dimenticano questa flessibilità.",
+      "cloze": "Before launching the new product, we must ensure that all team members are ____ with the overall goals.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-01-3.mp3"
+    },
+    {
+      "id": "2026-12-01-4",
+      "word": "curtail",
+      "category": "business",
+      "ipa": "/kəˈteɪl/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Ridurre, limitare o accorciare qualcosa (spesso spese, diritti, attività).",
+      "definitionEn": "To reduce or limit something, often in duration or extent.",
+      "examples": [
+        "The company had to curtail its spending on non-essential projects.",
+        "New regulations will curtail the amount of waste factories can produce."
+      ],
+      "exampleIt": "L'azienda ha dovuto ridurre le sue spese per progetti non essenziali.",
+      "synonyms": [
+        "restrict",
+        "lessen",
+        "cut short"
+      ],
+      "collocations": [
+        "curtail expenses",
+        "curtail activities",
+        "curtail freedoms"
+      ],
+      "commonMistake": "Può essere confuso con \"cut\" o \"reduce\", ma \"curtail\" ha una connotazione più formale e spesso implica una limitazione intenzionale di qualcosa che era più esteso.",
+      "cloze": "Due to budget constraints, the board decided to ____ the research and development program.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-01-4.mp3"
+    },
+    {
+      "id": "2026-12-01-5",
+      "word": "account for",
+      "category": "phrasal",
+      "ipa": "/əˈkaʊnt fɔː/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Spiegare, giustificare; essere la causa di; rappresentare una percentuale di.",
+      "definitionEn": "To explain the reason for something, to form a particular amount or proportion of something, or to be responsible for something.",
+      "examples": [
+        "The recent drop in sales accounts for the need for urgent strategic changes.",
+        "Women account for a significant proportion of the workforce in this sector."
+      ],
+      "exampleIt": "Il recente calo delle vendite spiega la necessità di urgenti cambiamenti strategici.",
+      "synonyms": [
+        "explain",
+        "justify",
+        "comprise"
+      ],
+      "collocations": [
+        "account for the difference",
+        "fully account for",
+        "account for a percentage"
+      ],
+      "commonMistake": "Gli italiani spesso usano \"explain\" ma \"account for\" è più formale e implica una spiegazione più completa o la causa di qualcosa. Non confondere con \"take into account\".",
+      "cloze": "The manager asked the team to ____ the missing files from the inventory.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-01-5.mp3"
+    }
+  ]
+}

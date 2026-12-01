@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-01",
+      "title": "Gli Occhiali: L'Invenzione che Raddoppiò la Vita Intellettuale",
+      "category": "Grandi invenzioni",
+      "categoryId": "grandi-invenzioni",
+      "minutes": 4,
+      "hook": "Immaginate un mondo dove, superati i quarant'anni, la lettura, la scrittura e i lavori di precisione diventavano un tormento o un'impossibilità. Come un oggetto apparentemente semplice ha potuto rivoluzionare non solo la vista, ma l'intera produzione intellettuale e artistica del Medioevo, molto prima della stampa?",
+      "kind": "regular"
+    },
+    {
       "date": "2026-11-30",
       "title": "Il Respiro Invisibile: Come la Punteggiatura Ha Plasmato il Pensiero",
       "category": "Letteratura",

@@ -1,6 +1,23 @@
 {
   "days": [
     {
+      "date": "2026-12-01",
+      "words": [
+        "endeavour",
+        "intricate",
+        "align",
+        "curtail",
+        "account for"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "C1",
+        "C1",
+        "C1"
+      ]
+    },
+    {
       "date": "2026-11-30",
       "words": [
         "Exemplify",
@@ -341,5 +358,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-30T04:18:53.756Z"
+  "updatedAt": "2026-12-01T07:00:04.197Z"
 }

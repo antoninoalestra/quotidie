@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "kind": "daily",
-  "generatedAt": "2026-11-30T17:13:31.848Z",
+  "generatedAt": "2026-12-01T06:59:17.106Z",
   "model": "gemini-2.5-flash",
-  "minutes": 10,
-  "words": 2072,
+  "minutes": 8,
+  "words": 1505,
   "brief": [
-    "Nvidia rafforza i controlli sull'export dei chip AI con nuove tecnologie e dirigenti, in vista delle audizioni al Congresso USA sulle tensioni geopolitiche.",
-    "Google intende rivoluzionare la ricerca web trasformandola in un agente AI proattivo e personalizzato, ridefinendo l'interazione con le informazioni online.",
-    "L'Unione Europea implementa l'AI Act, il primo quadro giuridico completo sull'IA a livello mondiale, stabilendo nuovi standard per lo sviluppo e l'uso responsabile dell'intelligenza artificiale."
+    "L'UE designa i servizi cloud di Amazon e Microsoft come \"gatekeeper\" ai sensi del Digital Markets Act, imponendo nuovi obblighi normativi ai giganti tecnologici.",
+    "Anthropic, la società dietro Claude, ha scoperto un metodo per violare la crittografia post-quantistica, sollevando preoccupazioni sulla sicurezza globale dei dati.",
+    "Le elezioni anticipate in Spagna vedono la vittoria della destra, con Partito Popolare e Vox che ottengono la maggioranza, fine dell'era Sanchez."
   ],
   "sections": [
     {
@@ -16,60 +16,64 @@
       "title": "Tecnologia e AI",
       "stories": [
         {
-          "title": "Nvidia potenzia la supervisione sull'export di chip AI con nuove tecnologie",
-          "lead": "Nvidia ha annunciato l'implementazione di nuove tecnologie di tracciamento per i chip AI e la nomina di alti dirigenti per la sicurezza, rafforzando il controllo sulle esportazioni.",
-          "body": "L'iniziativa, comunicata il 30 novembre 2026, include un nuovo vicepresidente per l'intelligence globale/sicurezza nazionale e l'elevazione del Chief Security Officer, entrambi riportanti direttamente al CEO Jensen Huang. Questa mossa è una risposta proattiva alle crescenti preoccupazioni governative sulla destinazione finale dei chip avanzati, specialmente verso paesi avversari come la Cina.\n\nLa decisione precede le audizioni del CEO Huang al Congresso degli Stati Uniti, previste per l'1 e 3 dicembre 2026, incentrate sui controlli delle esportazioni. L'azienda mira a rafforzare la fiducia e la conformità, in un contesto di indagini su deviazioni di chip statunitensi avanzati.",
-          "why": "Questa notizia evidenzia la crescente importanza della sicurezza nella catena di approvvigionamento dei semiconduttori AI, con implicazioni significative per la geopolitica tecnologica.",
+          "title": "UE designa Amazon e Microsoft Cloud \"gatekeeper\" con nuovi obblighi",
+          "lead": "I regolatori dell'Unione Europea designano i servizi cloud di Amazon (AWS) e Microsoft (Azure) come \"gatekeeper\" ai sensi del Digital Markets Act.",
+          "body": "La decisione, attesa per il 30 novembre 2026, sottoporrà i colossi tecnologici a stringenti obblighi normativi per promuovere maggiore concorrenza nel mercato digitale. AWS detiene il 28% della quota di mercato globale, Microsoft Azure il 21%.\nIl Digital Markets Act mira a contenere il potere delle Big Tech, garantendo condizioni eque. Le aziende dovranno adeguarsi a nuove regole che potrebbero influenzare significativamente le loro operazioni e strategie nell'UE.",
+          "why": "Questa mossa è un passo cruciale nella regolamentazione europea delle Big Tech, con vaste ripercussioni sul modello di business dei giganti del cloud.",
           "sources": [
             {
-              "url": "https://theedgemalaysia.com/node/827970",
-              "title": "theedgemalaysia.com"
+              "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-5056432",
+              "title": "investing.com"
+            }
+          ],
+          "readSeconds": 37
+        },
+        {
+          "title": "Google rivede politica AI: separata cronologia ricerche da addestramento",
+          "lead": "Google ha annunciato una modifica alla sua politica, permettendo agli utenti di dissociare la cronologia delle ricerche dall'utilizzo dei dati per l'addestramento AI.",
+          "body": "La decisione, comunicata il 30 novembre 2026, risponde alle critiche di gruppi per la privacy. In precedenza, disattivare l'addestramento AI implicava la disattivazione completa della cronologia di servizi come Search, Maps e Translate.\nQuesta revisione è stata accolta positivamente dai sostenitori della privacy, preoccupati per il peso imposto ai consumatori. La mossa evidenzia una crescente attenzione al controllo dei dati personali nell'era dell'AI.",
+          "why": "Questo cambiamento di Google sottolinea l'importanza crescente della privacy e del controllo dei dati personali nell'AI, potendo influenzare altre aziende.",
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+              "title": "techcrunch.com"
+            }
+          ],
+          "readSeconds": 35
+        },
+        {
+          "title": "Anthropic scopre falla in crittografia post-quantistica, sicurezza a rischio",
+          "lead": "Anthropic, sviluppatrice di Claude, ha scoperto un metodo per violare una potente crittografia progettata per resistere ai futuri computer quantistici.",
+          "body": "L'algoritmo sviluppato da Anthropic potrebbe rendere obsoleti gli standard di crittografia post-quantistica ML-KEM e ML-DSA, promossi dal NIST. Questa rivelazione, del 30 novembre 2026, giunge in un momento di crescente preoccupazione per i progressi rapidi dell'AI e i suoi rischi.\nLa società ha anche ritardato lo sviluppo del suo prossimo modello per migliorare la sicurezza. La notizia ha generato speculazioni.",
+          "why": "Una notizia dirompente con conseguenze potenzialmente vaste sulla sicurezza globale di dati, transazioni finanziarie e comunicazioni governative.",
+          "sources": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+              "title": "theguardian.com"
             },
             {
-              "url": "https://fortune.com/2026/11/30/mr-huang-goes-back-to-washington/",
-              "title": "fortune.com"
+              "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+              "title": "theguardian.com"
+            },
+            {
+              "url": "https://analyticsindiamag.com/ai-news/elon-musk-weighs-in-on-ai-cryptography-breakthrough-rumours-as-21-cryptographers-form-review-group",
+              "title": "analyticsindiamag.com"
             }
           ],
-          "readSeconds": 47
+          "readSeconds": 32
         },
         {
-          "title": "Google mira a rivoluzionare la ricerca web con un agente AI proattivo",
-          "lead": "Google sta pianificando di trasformare il suo motore di ricerca in un agente AI proattivo e personalizzato, capace di conoscere gli interessi e il contesto degli utenti.",
-          "body": "Liz Reid, responsabile di Google Search, ha delineato questi ambiziosi piani in un documento interno di ottobre 2026. L'obiettivo è offrire un'esperienza utente più personalizzata e predittiva, integrando profondamente l'intelligenza artificiale nel prodotto principale dell'azienda. Questa mossa si inserisce nella corsa delle grandi aziende tecnologiche per l'integrazione dell'AI.\n\nLa potenziale trasformazione del motore di ricerca, un servizio utilizzato da miliardi di persone, solleva questioni sulla privacy e sull'accesso ai dati personali. La notizia, riportata da Business Insider e ripresa da MilanoFinanza, suggerisce un cambiamento radicale nel modo in cui gli utenti interagiranno con le informazioni online.",
-          "why": "La potenziale trasformazione del motore di ricerca di Google avrà un impatto enorme sul consumo di informazioni, la pubblicità online e la privacy degli utenti, ridefinendo il futuro del web.",
+          "title": "Princeton crea computer con cellule cerebrali viventi per l'AI",
+          "lead": "Scienziati di Princeton hanno sviluppato un innovativo dispositivo di calcolo biologico che integra decine di migliaia di cellule cerebrali viventi con l'elettronica microscopica.",
+          "body": "Questo sistema 3D, presentato il 30 novembre 2026, ha dimostrato la capacità di distinguere diversi modelli di segnali elettrici. A differenza dei tentativi precedenti, l'approccio di Princeton integra direttamente l'elettronica nella rete neurale vivente.\nLa tecnologia apre nuove prospettive per lo sviluppo di sistemi AI più sostenibili ed efficienti dal punto di vista energetico.",
+          "why": "Questa ricerca è una frontiera nella bio-informatica, offrendo un potenziale percorso per superare i limiti energetici dell'AI e ispirare nuove architetture.",
           "sources": [
             {
-              "url": "https://www.milanofinanza.it/news/ecco-come-google-rivoluzionera-la-ricerca-sul-web-grazie-all-intelligenza-artificiale-202611301353109516",
-              "title": "milanofinanza.it"
+              "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+              "title": "sciencedaily.com"
             }
           ],
-          "readSeconds": 50
-        },
-        {
-          "title": "MediaTek cerca prestito da 1,4 miliardi di dollari per chip AI personalizzati",
-          "lead": "MediaTek Inc., il maggiore designer di semiconduttori di Taiwan, sta cercando un prestito sindacato di circa 1,4 miliardi di dollari per espandere la produzione di chip AI personalizzati.",
-          "body": "L'annuncio, divulgato il 30 novembre 2026, riguarda un prestito di circa 45 miliardi di NT$ (1,4 miliardi di dollari) destinato a finanziare l'aggressiva espansione dell'azienda nel settore dei chip di intelligenza artificiale personalizzati per i data center. Questa operazione segue una precedente raccolta di capitale di 3,9 miliardi di dollari all'inizio del 2026, di cui Nvidia Corp. ha acquisito 3,5 miliardi.\n\nMediaTek, con il supporto di Nvidia, sta aumentando la produzione per soddisfare la crescente domanda da parte delle principali aziende tecnologiche che costruiscono infrastrutture AI proprietarie. Questa operazione finanziaria sottolinea la forte domanda nel settore dei chip AI e la necessità di investimenti massicci per sostenere la crescita dell'infrastruttura AI globale.",
-          "why": "L'investimento di MediaTek è indicativo della \"corsa all'oro\" nei semiconduttori AI, essenziali per lo sviluppo e l'implementazione dell'intelligenza artificiale.",
-          "sources": [
-            {
-              "url": "https://emergent.sh/news/mediatek-seeks-1-4b-loan-ai-chip-expansion",
-              "title": "emergent.sh"
-            }
-          ],
-          "readSeconds": 51
-        },
-        {
-          "title": "Now Vision: startup italiana raccoglie 2 milioni per AI nell'edilizia",
-          "lead": "La startup italiana Now Vision ha chiuso un round pre-seed da 2 milioni di euro, guidato da Techshop Capital, per la sua piattaforma AI nei cantieri edili.",
-          "body": "Now Vision, fondata a Pescara nel 2025, ha annunciato il 30 novembre 2026 il successo del suo round di finanziamento. La startup sviluppa una piattaforma di intelligenza artificiale progettata per monitorare l'avanzamento dei cantieri edili e infrastrutturali, promettendo una riduzione fino all'80% del tempo dedicato alla reportistica.\n\nIl capitale raccolto verrà impiegato per lo sviluppo tecnologico, il rafforzamento della presenza commerciale in Italia e nel Regno Unito, e l'integrazione della piattaforma con i software esistenti dei clienti. All'operazione hanno partecipato anche business angel e CDP Venture Capital, dimostrando l'interesse per l'applicazione dell'AI in settori tradizionali.",
-          "why": "Questa notizia evidenzia l'innovazione italiana nel campo dell'AI e il potenziale dell'intelligenza artificiale per migliorare l'efficienza e la trasparenza in settori complessi come le costruzioni.",
-          "sources": [
-            {
-              "url": "https://www.startup-news.it/now-vision-round-pre-seed-2-milioni-ia-cantieri/",
-              "title": "startup-news.it"
-            }
-          ],
-          "readSeconds": 47
+          "readSeconds": 32
         }
       ]
     },
@@ -78,51 +82,63 @@
       "title": "Finanza e mercati",
       "stories": [
         {
-          "title": "Titoli tecnologici trainano Wall Street, riducendo perdite di novembre",
-          "lead": "I titoli legati all'intelligenza artificiale hanno registrato un rialzo a Wall Street il 30 novembre 2026, contribuendo a ridurre le perdite complessive del mercato azionario per il mese di novembre.",
-          "body": "L'S&P 500 ha guadagnato lo 0,2%, mentre il Nasdaq composite è salito dello 0,5%. Tra i titoli in evidenza, Anthropic è salita del 7%, Micron del 7,1% e Broadcom ha aggiunto il 3,3%. Novembre è stato un mese volatile per i mercati, con alcune delle oscillazioni più marcate degli ultimi anni, ma il settore tecnologico ha mostrato resilienza.\n\nNonostante le recenti incertezze e le preoccupazioni per un possibile rallentamento dello sviluppo dei data center a seguito delle elezioni di metà mandato, gli investitori continuano a mostrare fiducia nel settore tecnologico e dell'AI. L'S&P 500 rimane comunque circa il 6% al di sotto del suo massimo storico.",
-          "why": "La performance dei titoli tecnologici e AI è un indicatore chiave della salute del mercato e della direzione degli investimenti, influenzando la percezione economica generale.",
+          "title": "Aziende crypto acquistano Bitcoin ed Ether nonostante perdite",
+          "lead": "Due importanti società di tesoreria di asset digitali, Bitmine e Strategy, hanno annunciato nuovi acquisti di Bitcoin ed Ether.",
+          "body": "Gli acquisti, avvenuti il 30 novembre 2026, mostrano fiducia a lungo termine nelle criptovalute, nonostante miliardi di perdite su carta. Bitcoin era scambiato a circa $58.892 ed Ether a $1.634. Bitmine ha acquistato 7.640 ETH, mentre Strategy ha aggiunto 1.195 BTC.\nQuesti movimenti contrastano con la debolezza generale del mercato crypto.",
+          "why": "Questi acquisti evidenziano una strategia di accumulo a lungo termine da parte di grandi detentori istituzionali, suggerendo fiducia nel valore intrinseco delle criptovalute.",
           "sources": [
             {
-              "url": "https://www.ctvnews.ca/business/article/world-stocks-advance-following-last-weeks-recovery-on-wall-street/",
-              "title": "ctvnews.ca"
+              "url": "https://www.bitkub.com/en/blog/bitmine-and-strive-buy-crypto-amid-11b-paper-losses-fLcbjjJv0lzEM60OWmcUZF",
+              "title": "bitkub.com"
             },
             {
-              "url": "https://forbes.it/2026/11/06/wall-street-crollo-produttori-chip-nvidia-micron-broadcom/",
-              "title": "forbes.it"
+              "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+              "title": "kucoin.com"
             }
           ],
-          "readSeconds": 51
+          "readSeconds": 30
         },
         {
-          "title": "Microchip Technology scorpora unità Data Center Solutions in società indipendente",
-          "lead": "Microchip Technology Incorporated ha annunciato l'intenzione di scorporare la sua Business Unit Data Center Solutions (DCS) in una società indipendente, PMC Solutions Inc. (PMCS).",
-          "body": "L'annuncio è stato fatto il 29 novembre 2026, con l'obiettivo di avviare le operazioni autonome di PMCS il 1° aprile 2027. Microchip intende mantenere una quota di proprietà di almeno l'80% in PMCS dopo una potenziale IPO nei prossimi 12-18 mesi. Questa mossa è progettata per fornire a DCS l'autonomia e la flessibilità necessarie per accelerare la sua crescita e competere più efficacemente nei mercati in rapida espansione dei data center.\n\nLa decisione mira a sbloccare valore per gli azionisti e a consentire a PMCS di accedere ai mercati dei capitali in modo indipendente. Lo scorporo riflette la crescente specializzazione e il valore strategico del business dei data center, spinto dalla domanda di infrastrutture per l'AI.",
-          "why": "Lo scorporo riflette il valore strategico del business dei data center, spinto dalla domanda di infrastrutture AI, e potrebbe creare nuove opportunità di investimento nel settore.",
+          "title": "OPEC+ mantiene quote produzione, prezzi petrolio in rialzo",
+          "lead": "La riunione dell'OPEC+ si è conclusa senza modifiche alle quote di produzione di petrolio, portando a un rialzo dei prezzi del greggio.",
+          "body": "Il Brent ha guadagnato l'1,8% a circa 92 dollari, mentre il WTI è avanzato dell'1,4% a circa 84,5 dollari. La decisione di mantenere invariate le quote è stata presa in un contesto di \"condizioni di mercato e incertezza\" legate ai conflitti in Iran e Ucraina.\nIl rimbalzo dei prezzi potrebbe essere stato influenzato anche da notizie sull'incendio di una petroliera.",
+          "why": "La stabilità delle quote OPEC+ è cruciale per l'equilibrio energetico globale; le incertezze geopolitiche continuano a influenzare la volatilità dei prezzi del petrolio.",
           "sources": [
             {
-              "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
-              "title": "ir.microchip.com"
-            }
-          ],
-          "readSeconds": 53
-        },
-        {
-          "title": "Mercato globale semiconduttori cresce del 90% nel 2026, Europa al 10%",
-          "lead": "Il mercato mondiale dei semiconduttori dovrebbe chiudere il 2026 con una crescita del 90%, raggiungendo 1.510 miliardi di dollari, con l'Europa che detiene circa il 10% del mercato.",
-          "body": "Le previsioni indicano un ulteriore superamento dei 1.900 miliardi nel 2027. Questi dati sono stati discussi a Milano durante l'evento \"Italy on Chips\", promosso dalla Fondazione Chips-IT. L'Europa, con quasi l'80% dei fornitori extra-UE, mostra una forte dipendenza tecnologica.\n\nL'European Chips Act, entrato in vigore a settembre 2023, mira a raddoppiare la quota di mercato europea entro il 2030, con oltre 43 miliardi di euro di investimenti pubblici. C'è una forte consapevolezza della necessità di rafforzare la filiera interna, non solo nella produzione ma anche nella progettazione e nella ricerca.",
-          "why": "La crescita esponenziale del mercato dei semiconduttori sottolinea la loro centralità per l'economia globale e l'AI, evidenziando la necessità strategica per l'Europa di ridurre la dipendenza.",
-          "sources": [
-            {
-              "url": "https://techprincess.it/mercato-semiconduttori-italia-europa/",
-              "title": "techprincess.it"
+              "url": "https://it.marketscreener.com/notizie/aggiornamento-sulle-materie-prime-prezzi-del-petrolio-in-rialzo-mentre-la-riunione-dell-opec-si-co-ce7851dede8df524",
+              "title": "it.marketscreener.com"
             },
             {
-              "url": "https://www.impresacity.it/news/57428/semiconduttori-mercato-globale-a-151-trilioni-di-dollari-nel-2026.html",
-              "title": "impresacity.it"
+              "url": "https://teleborsa.ansa.it/notiziario/finanza/petrolio-verso-il-primo-calo-mensile-da-giugno/",
+              "title": "teleborsa.ansa.it"
+            },
+            {
+              "url": "https://www.xtb.com/it/analisi-di-mercato/mercati-in-rialzo-torna-l-ottimismo-sull-ia-30-11-2026",
+              "title": "xtb.com"
             }
           ],
-          "readSeconds": 47
+          "readSeconds": 34
+        },
+        {
+          "title": "Wall Street recupera a fine novembre, trainata da tech e AI",
+          "lead": "I mercati azionari statunitensi hanno registrato guadagni il 30 novembre 2026, con S&P 500 e Nasdaq in crescita, riducendo le perdite di un novembre volatile.",
+          "body": "L'S&P 500 è salito dello 0,6-0,7% e il Nasdaq dell'1,3-1,4%. Questo recupero è stato trainato da titoli legati all'intelligenza artificiale, come Anthropic, Micron e Broadcom. L'S&P 500 rimane circa il 6% al di sotto del suo massimo storico.\nLa volatilità di novembre era stata causata da preoccupazioni per gli alti tassi di interesse e potenziali restrizioni. Il rimbalzo suggerisce un recupero della fiducia degli investitori.",
+          "why": "L'andamento dei titoli tecnologici e AI è determinante per il mercato azionario, riflettendo entusiasmo per l'innovazione e preoccupazioni su valutazione e regolamentazione.",
+          "sources": [
+            {
+              "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street/",
+              "title": "bnnbloomberg.ca"
+            },
+            {
+              "url": "https://www.itv.com/news/2026-11-30/rising-tech-stocks-help-wall-street-trim-its-big-november-loss",
+              "title": "itv.com"
+            },
+            {
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026",
+              "title": "stocktitan.net"
+            }
+          ],
+          "readSeconds": 37
         }
       ]
     },
@@ -131,46 +147,51 @@
       "title": "Italia",
       "stories": [
         {
-          "title": "Italia ed Europa rafforzano la filiera dei semiconduttori per autonomia tecnologica",
-          "lead": "L'Italia e l'Europa puntano a rafforzare la filiera dei semiconduttori per ridurre la dipendenza tecnologica, con iniziative come la Fondazione Chips-IT e l'European Chips Act.",
-          "body": "A Milano si è tenuto l'evento \"Italy on Chips\", promosso dalla Fondazione Chips-IT, il primo polo nazionale di ricerca industriale dedicato alla progettazione di semiconduttori, che nel 2026 ha superato i 100 ricercatori. L'Europa, con l'European Chips Act e il Chips Act 2.0, mira a raddoppiare la sua quota di mercato dei semiconduttori entro il 2030, sostenendo il settore con oltre 43 miliardi di euro di investimenti pubblici.\n\nLa dipendenza tecnologica da fornitori extra-UE (quasi l'80%) espone l'Europa a rischi in settori strategici come AI, automotive ed energia. L'Italia, attraverso la Fondazione Chips-IT, sta investendo nella progettazione, nelle competenze e nel trasferimento tecnologico, stringendo accordi internazionali, come quelli con il Giappone.",
-          "why": "Questa iniziativa è fondamentale per la sovranità tecnologica e la competitività dell'Italia e dell'Europa in un settore strategico alla base di quasi tutte le tecnologie moderne.",
+          "title": "UE approva ultima rata PNRR da 28,4 miliardi per l'Italia",
+          "lead": "La Commissione Europea ha dato il via libera alla decima e ultima richiesta di pagamento dell'Italia, pari a 28,4 miliardi di euro, per il PNRR.",
+          "body": "L'approvazione, avvenuta il 30 novembre 2026, conferma il raggiungimento di riforme e investimenti cruciali per il piano NextGenerationEU. La Commissione ha approvato richieste di pagamento per 40 miliardi di euro a favore di Italia, Romania e Slovacchia.\nQuesti fondi sono destinati a produrre cambiamenti positivi in settori chiave come pubblica amministrazione, giustizia, trasporti, occupazione, istruzione, sanità ed energia.",
+          "why": "L'approvazione dell'ultima rata del PNRR è un traguardo fondamentale per l'Italia, confermando l'impegno del Paese nelle riforme strutturali e negli investimenti.",
           "sources": [
             {
-              "url": "https://techprincess.it/mercato-semiconduttori-italia-europa/",
-              "title": "techprincess.it"
+              "url": "https://italy.representation.ec.europa.eu/notizie-ed-eventi/notizie/la-commissione-da-il-libera-pagamenti-40-miliardi-di-eur-favore-di-italia-romania-e-slovacchia-2026-11-30_it",
+              "title": "italy.representation.ec.europa.eu"
             },
             {
-              "url": "https://www.impresacity.it/news/57428/semiconduttori-mercato-globale-a-151-trilioni-di-dollari-nel-2026.html",
-              "title": "impresacity.it"
-            },
-            {
-              "url": "https://www.hwupgrade.it/news/mercato/il-mercato-dei-chip-e-quasi-raddoppiato-in-un-anno-e-l-europa-ferma-al-10_162665.html",
-              "title": "hwupgrade.it"
+              "url": "https://www.spes.academy/2026/11/30/pnrr-ue-approva-ultima-rata-italia-da-284-miliardi-meloni-ottenute-tutte-le-risorse-risultato-straordinario/",
+              "title": "spes.academy"
             }
           ],
-          "readSeconds": 52
+          "readSeconds": 34
         },
         {
-          "title": "L'AI Act dell'UE e le sue implicazioni per le imprese italiane nel 2026",
-          "lead": "Il Regolamento (UE) 2024/1689, noto come AI Act, è il primo quadro giuridico completo sull'IA a livello mondiale, con importanti implicazioni per le imprese italiane.",
-          "body": "Sebbene alcune scadenze per i sistemi ad alto rischio siano state rinviate al 2 dicembre 2027 o al 2 agosto 2028, disposizioni importanti su trasparenza, vigilanza ed enforcement dei modelli di IA per finalità generali sono già effettive o imminenti. Le Linee Guida AgID per l'adozione dell'intelligenza artificiale nella Pubblica Amministrazione sono state adottate il 9 novembre 2026.\n\nL'AI Act classifica i sistemi di IA in base al rischio e si applica a fornitori e deployer di sistemi AI, anche con sede fuori dall'UE se l'output è utilizzato nell'UE. Le imprese, incluse le PMI italiane, devono adottare misure per sostenere l'alfabetizzazione del personale sull'IA e verificare se i loro utilizzi rientrano tra i sistemi ad alto rischio.",
-          "why": "Per l'Italia, l'AI Act impone nuovi obblighi e opportunità, spingendo le aziende a un uso più responsabile e consapevole dell'intelligenza artificiale, con impatti su settori chiave.",
+          "title": "STMicroelectronics investe 9,7 miliardi in Italia con il Mimit",
+          "lead": "STMicroelectronics ha firmato un accordo quadro con il Mimit per investimenti di 9,7 miliardi di euro in Italia, creando oltre 2.500 posti di lavoro.",
+          "body": "L'intesa, siglata il 30 novembre 2026, prevede la creazione di oltre 2.500 nuovi posti di lavoro. Di questi 9,7 miliardi, 5,1 miliardi sono destinati al Sic Campus di Catania, rafforzando il ruolo dell'Italia nelle filiere tecnologiche avanzate.\nL'accordo è in linea con l'obiettivo di affermare il Paese come avanguardia in Europa nell'economia digitale.",
+          "why": "Questo massiccio investimento strategico nei semiconduttori è cruciale per la sovranità tecnologica europea e la crescita digitale italiana, con impatti su occupazione e innovazione.",
           "sources": [
             {
-              "url": "https://digital-strategy.ec.europa.eu/it/policies/regulatory-framework-ai",
-              "title": "digital-strategy.ec.europa.eu"
+              "url": "https://www.milanofinanza.it/news/stmicroelectronics-sigla-un-patto-col-mimit-per-9-7-miliardi-di-investimenti-in-italia-previsti-2-500-202611301816481184",
+              "title": "milanofinanza.it"
             },
             {
-              "url": "https://biblus.acca.it/cosa-devono-sapere-i-tecnici-sull-ai-act-la-legge-sull-intelligenza-artificiale/",
-              "title": "biblus.acca.it"
-            },
-            {
-              "url": "https://generationimpact.global/it/blog/regolamentazione-ia-2026/",
-              "title": "generationimpact.global"
+              "url": "https://formiche.net/2026/11/stm-italia-investimenti-mimit-urso/",
+              "title": "formiche.net"
             }
           ],
-          "readSeconds": 54
+          "readSeconds": 33
+        },
+        {
+          "title": "Fastweb marchio unico dopo fusione con Vodafone Italia",
+          "lead": "Fastweb sarà il marchio unico della società nata dall'integrazione con Vodafone Italia, completata dopo l'acquisizione avviata nel dicembre 2024.",
+          "body": "L'ufficializzazione del brand e il lancio del nuovo logo, avvenuti il 30 novembre 2026, segnano l'inizio di una nuova fase per l'azienda integrata. La fusione per incorporazione era stata finalizzata il 1° gennaio 2026.\nIl marchio Vodafone continuerà ad essere visibile accanto alla nuova insegna durante la transizione nel 2027.",
+          "why": "Questa operazione di rebranding e consolidamento è significativa per il mercato italiano delle telecomunicazioni, creando un nuovo attore con una posizione rafforzata.",
+          "sources": [
+            {
+              "url": "https://www.lamiafinanza.it/2026/11/fastweb-diventa-il-marchio-unico-dopo-la-fusione-con-vodafone-italia/",
+              "title": "lamiafinanza.it"
+            }
+          ],
+          "readSeconds": 30
         }
       ]
     },
@@ -179,58 +200,58 @@
       "title": "Mondo",
       "stories": [
         {
-          "title": "Nvidia rafforza la supervisione sull'export di chip AI in vista del Congresso",
-          "lead": "Nvidia ha annunciato il 30 novembre 2026 nuove tecnologie di tracciamento per i chip e la nomina di alti dirigenti per la sicurezza, in vista delle audizioni al Congresso USA.",
-          "body": "Il CEO Jensen Huang testimonierà al Congresso degli Stati Uniti l'1 e 3 dicembre 2026, affrontando questioni sui controlli delle esportazioni. La mossa di Nvidia arriva in un contesto di crescenti tensioni geopolitiche e preoccupazioni sulla sicurezza nazionale, con l'accusa che chip AI avanzati possano essere deviati verso la Cina, accelerando le sue capacità militari.\n\nLe audizioni al Congresso testeranno la capacità di Nvidia di gestire le preoccupazioni sulla sicurezza e l'efficacia dei controlli sulle esportazioni statunitensi. L'iniziativa è volta a gestire l'esportazione e l'utilizzo dei suoi avanzati chip AI a livello globale, in un momento cruciale per la competizione tecnologica.",
-          "why": "Questa notizia ha un'enorme rilevanza geopolitica, poiché i chip AI sono al centro della competizione tecnologica globale e influenzano l'equilibrio di potere tra le nazioni.",
+          "title": "Spagna: la destra vince le elezioni, fine dell'era Sanchez",
+          "lead": "Le elezioni anticipate in Spagna vedono la vittoria della destra, con Partito Popolare e Vox che ottengono la maggioranza assoluta.",
+          "body": "Il primo ministro uscente, Pedro Sánchez, ha ammesso la sconfitta e si è dimesso da segretario del Partito Socialista. L'affluenza alle urne è stata del 79,6%, la più alta in 40 anni.\nQuesta svolta a destra chiude otto anni di governo socialista e segna la prima volta che l'ultradestra entra al governo in Spagna dopo Franco.",
+          "why": "Questo risultato ha un impatto significativo sulla politica spagnola ed europea, rafforzando le forze di destra e influenzando le dinamiche future dell'UE.",
           "sources": [
             {
-              "url": "https://theedgemalaysia.com/node/827970",
-              "title": "theedgemalaysia.com"
+              "url": "https://www.radiobullets.com/notiziari/30-novembre-2026-notiziario-mondo/",
+              "title": "radiobullets.com"
             },
             {
-              "url": "https://fortune.com/2026/11/30/mr-huang-goes-back-to-washington/",
-              "title": "fortune.com"
+              "url": "https://tg24.sky.it/cronaca/2026/11/30/prime-pagine-quotidiani-oggi-30-novembre",
+              "title": "tg24.sky.it"
+            },
+            {
+              "url": "https://appianews.it/tg-politico-parlamentare-ledizione-di-lunedi-30-novembre-2026/",
+              "title": "appianews.it"
             }
           ],
-          "readSeconds": 50
+          "readSeconds": 32
         },
         {
-          "title": "Il Sudafrica si dota di un fondo da 6 miliardi di dollari per l'AI",
-          "lead": "Il Sudafrica avrà a disposizione un fondo di circa 6 miliardi di dollari per sviluppare tecnologie di intelligenza artificiale, affiancato da un piano d'azione nazionale per l'AI.",
-          "body": "Questa iniziativa dimostra un impegno strategico del Sudafrica per posizionarsi come attore rilevante nel panorama globale dell'AI, con l'obiettivo di stimolare l'innovazione e creare nuove opportunità. Molti paesi stanno investendo massicciamente nell'intelligenza artificiale per non rimanere indietro nella corsa tecnologica globale e per sfruttare il potenziale dell'AI per lo sviluppo economico e sociale.\n\nQuesto investimento è significativo per il continente africano, indicando una crescente consapevolezza dell'importanza dell'AI per lo sviluppo economico e sociale. Potrebbe fungere da catalizzatore per l'innovazione tecnologica e la creazione di posti di lavoro qualificati nella regione, contribuendo alla sua digitalizzazione.",
-          "why": "Questo investimento è significativo per il continente africano, indicando una crescente consapevolezza dell'importanza dell'AI per lo sviluppo economico e sociale nella regione.",
+          "title": "Israele accetta forza internazionale a Gaza, MSF denuncia uccisioni",
+          "lead": "Il 30 novembre 2026, Israele ha accettato l'istituzione di una forza internazionale a Gaza, mentre MSF ha denunciato l'uccisione di due suoi dipendenti.",
+          "body": "L'attacco israeliano con un drone, avvenuto venerdì sera nella clinica di MSF a Gaza City, ha causato la morte di due guardiani disarmati. MSF ha precisato che la struttura aveva i loghi dell'organizzazione e le sue coordinate erano note all'esercito israeliano.\nIsraele ha sostenuto che i due fossero affiliati ad Hamas, accusa respinta da MSF.",
+          "why": "La situazione a Gaza resta tesa; l'introduzione di una forza internazionale potrebbe alterare le dinamiche del conflitto e la necessità di protezione civile.",
           "sources": [
             {
-              "url": "https://ainews.it/",
-              "title": "ainews.it"
+              "url": "https://www.radiobullets.com/notiziari/30-novembre-2026-notiziario-mondo/",
+              "title": "radiobullets.com"
             }
           ],
-          "readSeconds": 47
+          "readSeconds": 33
         },
         {
-          "title": "L'UE implementa l'AI Act, il primo quadro giuridico completo sull'IA",
-          "lead": "Il Regolamento (UE) 2024/1689, noto come AI Act, è il primo quadro giuridico completo sull'intelligenza artificiale a livello mondiale, con molte disposizioni già in vigore.",
-          "body": "Sebbene alcune scadenze per i sistemi ad alto rischio siano state rinviate al 2 dicembre 2027 o al 2 agosto 2028, molte disposizioni sulla trasparenza, la vigilanza e l'applicazione dei modelli di IA per finalità generali sono già in vigore o lo saranno a breve. L'AI Act stabilisce norme basate sul rischio per sviluppatori e utilizzatori di IA, classificando i sistemi in base al loro potenziale impatto.\n\nSi applica anche a fornitori e deployer con sede fuori dall'UE se l'output del loro sistema è utilizzato nell'UE. L'UE si posiziona come leader nella regolamentazione dell'AI, cercando di bilanciare innovazione e protezione dei diritti fondamentali. Questo approccio influenzerà lo sviluppo e l'adozione dell'AI a livello globale.",
-          "why": "L'AI Act è un punto di riferimento globale per la governance dell'intelligenza artificiale, definendo standard per lo sviluppo e l'uso responsabile dell'AI e influenzando le normative internazionali.",
+          "title": "Guerra Ucraina: nave russa affondata a Suez, nuovi raid aerei",
+          "lead": "Una nave russa è stata affondata nel Canale di Suez in un attacco con droni, mentre nuovi raid aerei hanno colpito l'Ucraina nelle ultime ore.",
+          "body": "Reuters ha riportato l'affondamento della nave russa, con il capitano ucciso. In Ucraina, attacchi russi hanno colpito siti di assemblaggio di droni nella regione di Chernigov e officine a Sumy.\nLa Russia ha anche dichiarato di aver abbattuto 15 droni ucraini nella regione di Leningrado. Il Cremlino ha espresso l'auspicio di un nuovo ciclo di negoziati.",
+          "why": "L'escalation del conflitto evidenzia la persistenza della guerra; l'apertura ai negoziati suggerisce una possibile via diplomatica per la risoluzione.",
           "sources": [
             {
-              "url": "https://digital-strategy.ec.europa.eu/it/policies/regulatory-framework-ai",
-              "title": "digital-strategy.ec.europa.eu"
+              "url": "https://tg24.sky.it/mondo/2026/11/30/guerra-ucraina-russia-ultime-notizie-diretta",
+              "title": "tg24.sky.it"
             },
             {
-              "url": "https://generationimpact.global/it/blog/regolamentazione-ia-2026/",
-              "title": "generationimpact.global"
-            },
-            {
-              "url": "https://www.unite.ai/it/ai-regulation-in-2027-one-global-product-will-need-multiple-compliance-playbooks/",
-              "title": "unite.ai"
+              "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-30-novembre_119601178-202602k.shtml",
+              "title": "tgcom24.mediaset.it"
             }
           ],
-          "readSeconds": 53
+          "readSeconds": 33
         }
       ]
     }
   ],
-  "dropped": 1
+  "dropped": 0
 }
