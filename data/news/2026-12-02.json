@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-02",
+  "kind": "daily",
+  "generatedAt": "2026-12-01T23:12:35.385Z",
+  "model": "gemini-2.5-flash",
+  "minutes": 9,
+  "words": 1790,
+  "brief": [
+    "L'Europa introduce nuove e stringenti regole sull'AI, con obblighi di marcatura e divieti per usi illeciti, e tutele per i lavoratori delle piattaforme digitali.",
+    "La siderurgia italiana si ferma fino a metà gennaio per l'impennata dei costi energetici, minacciando le previsioni di crescita del PIL 2026.",
+    "Gli investimenti globali nell'intelligenza artificiale crescono esponenzialmente, con Dell, Nvidia, AWS e Google che guidano la corsa alle infrastrutture e ai chip."
+  ],
+  "sections": [
+    {
+      "id": "tech",
+      "title": "Tecnologia e AI",
+      "stories": [
+        {
+          "title": "AI Act, nuove regole e divieti in vigore per l'intelligenza artificiale",
+          "lead": "Dal 2 dicembre 2026, l'Europa applica nuove disposizioni dell'AI Act e un decreto italiano sul lavoro digitale, introducendo obblighi di marcatura e divieti stringenti.",
+          "body": "Le nuove normative impongono la marcatura per i contenuti generati dall'AI e vietano sistemi che creano immagini intime non consensuali o materiale pedopornografico sintetico. Il decreto italiano tutela i lavoratori delle app, prevedendo la presunzione di subordinazione se diretti da algoritmi.\nLe sanzioni possono raggiungere i 35 milioni di euro o il 7% del fatturato globale. L'AI Act, primo quadro giuridico mondiale sull'AI, mira a incrementare trasparenza e protezione, con impatti legali e operativi per le aziende europee.",
+          "why": "Queste regole modellano il futuro dell'AI in Europa, proteggendo i cittadini e imponendo nuove responsabilità a sviluppatori e utilizzatori.",
+          "sources": [
+            {
+              "url": "https://www.ai4business.it/intelligenza-artificiale/ai-dal-2-dicembre-2026-nuove-regole-e-piu-tutele/",
+              "title": "ai4business.it"
+            },
+            {
+              "url": "https://ai-act-service-desk.ec.europa.eu/it/ai-act/faq/quando-inizia-lapplicazione",
+              "title": "ai-act-service-desk.ec.europa.eu"
+            },
+            {
+              "url": "https://www.closytalk.com/news/ai-act-2-dicembre-2026-nuovi-divieti-cosa-verificare",
+              "title": "closytalk.com"
+            }
+          ],
+          "readSeconds": 40
+        },
+        {
+          "title": "Investimenti AI in forte crescita: Dell, Nvidia, AWS e Google in testa",
+          "lead": "La spesa in intelligenza artificiale registra una crescita impetuosa, con Dell, Nvidia, AWS e Google che guidano massicci investimenti in hardware e infrastrutture.",
+          "body": "Dell Technologies ha riportato 60 miliardi di dollari di ordini AI nel trimestre. Nvidia e partner costruiranno \"fabbriche AI\" in Israele con oltre 200.000 GPU entro il 2030. AWS prevede due milioni di nuove GPU Nvidia e sviluppa i propri chip, come Trainium 4.\nAnche Google accelera la realizzazione di infrastrutture AI. Il mercato premia la capacità contrattualizzata e la generazione di cassa, mostrando scetticismo verso annunci privi di dettagli. Questi sviluppi spingono innovazione e competizione tra i giganti tecnologici.",
+          "why": "L'espansione degli investimenti in AI evidenzia una rapida trasformazione tecnologica ed economica globale, ridefinendo il panorama competitivo.",
+          "sources": [
+            {
+              "url": "https://it.investing.com/news/transcripts/dell-alla-conferenza-ubs-su-tecnologia-e-ai-la-domanda-di-ai-continua-a-crescere-93CH-3671284",
+              "title": "it.investing.com"
+            },
+            {
+              "url": "https://decryptingtech.com/daily-briefing-1-december-2026/",
+              "title": "decryptingtech.com"
+            },
+            {
+              "url": "https://askanews.it/2026/12/01/ia-aws-due-milioni-di-nuove-gpu-nvidia-nei-prossimi-due-anni/",
+              "title": "askanews.it"
+            }
+          ],
+          "readSeconds": 40
+        },
+        {
+          "title": "STMicroelectronics: 4,3 miliardi per Agrate e posti di lavoro garantiti",
+          "lead": "STMicroelectronics investirà 4,3 miliardi di dollari nello stabilimento di Agrate per la conversione a tecnologie di nuova generazione, garantendo 5.300 posti di lavoro.",
+          "body": "L'accordo quadro con il Mimit prevede investimenti complessivi di quasi 10 miliardi di dollari sull'asse Brianza-Sicilia fino al 2034. La quota per Agrate mira a raddoppiare la produzione di wafer da 300mm entro il 2027, raggiungendo 14mila pezzi settimanali entro il 2031.\nL'intesa è stata accolta positivamente, rafforzando la posizione italiana nel settore strategico dei semiconduttori. Questo investimento è cruciale per l'innovazione tecnologica e l'autonomia strategica europea, assicurando stabilità occupazionale.",
+          "why": "L'investimento rafforza la produzione italiana di semiconduttori, cruciale per l'autonomia tecnologica europea, e salvaguarda migliaia di posti di lavoro.",
+          "sources": [
+            {
+              "url": "https://www.ilgiorno.it/monza-brianza/economia/stm-fumata-bianca-esuberi-microchip-agrate-catania-6f2483b1",
+              "title": "ilgiorno.it"
+            }
+          ],
+          "readSeconds": 37
+        },
+        {
+          "title": "SpaceX: data center Starmind in Texas, sfide ambientali e normative",
+          "lead": "SpaceX intende alimentare il suo data center Starmind in Texas con 4,3 gigawatt di celle a combustibile, sollevando questioni normative sull'inquinamento atmosferico.",
+          "body": "Il progetto a Boca Chica ospiterà chip per l'addestramento di modelli AI, destinati anche ai data center orbitali di SpaceX. La richiesta di autorizzazioni per l'inquinamento atmosferico si basa su un'interpretazione dettagliata delle normative federali, data l'alternativa alle tradizionali turbine a gas naturali.\nQuesto caso evidenzia le crescenti sfide normative e ambientali legate alla rapida espansione delle infrastrutture per l'AI, specialmente per progetti su larga scala. Solleva interrogativi sull'impatto ecologico e la gestione delle nuove tecnologie.",
+          "why": "Il caso SpaceX illustra le complesse sfide normative e ambientali che accompagnano la rapida espansione delle infrastrutture AI su larga scala.",
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+              "title": "techcrunch.com"
+            }
+          ],
+          "readSeconds": 39
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "title": "Finanza e mercati",
+      "stories": [
+        {
+          "title": "Borse europee e Piazza Affari in rialzo, trainate dal tech",
+          "lead": "Le borse europee e Piazza Affari hanno chiuso in positivo, con il FTSEMib in crescita dell'1,3%, spinte dal rinnovato interesse per i titoli tecnologici e dell'AI.",
+          "body": "Il FTSEMib ha raggiunto 49.936 punti, mentre Wall Street ha ripreso quota grazie agli acquisti sui titoli legati all'intelligenza artificiale, con il Nasdaq in rialzo dell'1,3%. Questo andamento segna un inizio di dicembre positivo per i mercati azionari globali, dopo un periodo di vendite.\nA Piazza Affari, titoli come Prysmian (+1,94%), STM (+3,24%) e Technoprobe (+2,86%) hanno registrato performance notevoli. Il sentiment positivo degli investitori verso il settore tecnologico e dell'AI continua a essere un motore chiave, influenzando le performance degli indici.",
+          "why": "L'andamento positivo dei mercati, guidato dal tech e dall'AI, indica un rinnovato ottimismo degli investitori e influenza le prospettive economiche globali.",
+          "sources": [
+            {
+              "url": "https://www.soldionline.it/notizie/azioni-italia/borsa-italiana-commento-giornata-1-dicembre-2026",
+              "title": "soldionline.it"
+            },
+            {
+              "url": "https://www.xtb.com/it/analisi-di-mercato/i-titoli-cavalcano-l-onda-dei-rialzi-un-dicembre-in-verde-a-wall-street-01-12-2026",
+              "title": "xtb.com"
+            },
+            {
+              "url": "https://www.focusrisparmio.com/news/scelti-da-noi-le-notizie-del-1-dicembre-2026",
+              "title": "focusrisparmio.com"
+            }
+          ],
+          "readSeconds": 42
+        },
+        {
+          "title": "Banche centrali: stretta monetaria globale, tassi verso il picco 2027",
+          "lead": "Le banche centrali mondiali inaspriscono le politiche monetarie per contrastare l'inflazione, con i tassi di riferimento previsti in aumento fino al picco nel 2027.",
+          "body": "S&P Global Ratings prevede uno o due ulteriori rialzi di 25 punti base da parte della maggior parte delle banche centrali, con la BCE pronta ad aumentare i tassi il 17 dicembre. L'inflazione americana, misurata dall'indice PCE, si è attestata al 3,8% annuo a ottobre, oltre l'obiettivo del 2% della Federal Reserve.\nL'abbandono delle politiche di allentamento monetario rischia di aumentare i costi di finanziamento per famiglie, imprese e governi. Le decisioni delle banche centrali avranno un impatto significativo sull'economia globale, influenzando costi dei prestiti e prospettive di crescita.",
+          "why": "La stretta monetaria globale avrà un impatto profondo sui costi di finanziamento e sulla crescita economica, influenzando famiglie e imprese.",
+          "sources": [
+            {
+              "url": "https://agenparl.eu/2026/12/01/banche-centrali-torna-la-stretta-monetaria-globale-il-caro-energia-spinge-al-rialzo-i-tassi-la-cina-resta-in-controtendenza-editorial/",
+              "title": "agenparl.eu"
+            },
+            {
+              "url": "https://www.soldionline.it/notizie/macroeconomia/sp-pil-globale-al-33-e-tassi-verso-il-picco-nel-2027-cosa-cambia",
+              "title": "soldionline.it"
+            },
+            {
+              "url": "https://www.milanofinanza.it/newsmarketdriver/crt-market-driver-banca-akros-costruttiva-su-duration-con-inflazione-verso-obiettivo-bce-in-2027-202612011620027593",
+              "title": "milanofinanza.it"
+            }
+          ],
+          "readSeconds": 43
+        },
+        {
+          "title": "Bitcoin rimbalza sopra i 61.000 dollari dopo un novembre difficile",
+          "lead": "Bitcoin è risalito sopra i 61.000 dollari dopo un novembre negativo, ma i deflussi dagli ETF spot statunitensi persistono, indicando incertezza.",
+          "body": "Dopo aver toccato un minimo notturno vicino a 57.800 dollari, Bitcoin ha registrato un guadagno del 2,6% in 24 ore. Questo rimbalzo segue una perdita del 23,1% a novembre, la peggiore performance mensile da giugno 2022. Gli ETF spot Bitcoin statunitensi hanno visto 6,2 miliardi di dollari di prelievi netti.\nIl mercato delle criptovalute rimane volatile, influenzato da fattori macroeconomici e dal sentiment degli investitori. La ripresa potrebbe indicare una diminuzione dei venditori più che un ritorno significativo degli acquirenti, suggerendo una fase di consolidamento.",
+          "why": "La volatilità di Bitcoin e i deflussi dagli ETF segnalano una persistente incertezza nel mercato delle criptovalute, nonostante il recente rimbalzo.",
+          "sources": [
+            {
+              "url": "https://www.soldionline.it/notizie/azioni-italia/borsa-italiana-commento-giornata-1-dicembre-2026",
+              "title": "soldionline.it"
+            },
+            {
+              "url": "https://it.tradingview.com/news/cryptonomist:c1de418316c55:0/",
+              "title": "it.tradingview.com"
+            },
+            {
+              "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-1-2026",
+              "title": "kucoin.com"
+            }
+          ],
+          "readSeconds": 41
+        }
+      ]
+    },
+    {
+      "id": "italy",
+      "title": "Italia",
+      "stories": [
+        {
+          "title": "Siderurgia italiana ferma per caro energia, allarme sul Pil",
+          "lead": "La siderurgia italiana si ferma dal 1° dicembre al 15 gennaio a causa dell'impennata dei costi energetici, mettendo a rischio la crescita del Pil 2026.",
+          "body": "Il presidente di Federacciai, Antonio Gozzi, ha annunciato la sospensione delle attività per gran parte delle acciaierie, a seguito dei rincari energetici di novembre. La crisi energetica continua a colpire duramente i settori energivori, con ripercussioni significative su produzione e occupazione.\nGozzi ha espresso forte preoccupazione per le conseguenze macroeconomiche, affermando che l'obiettivo di crescita del Pil italiano dell'1% per il 2026 \"probabilmente salta\". La questione è stata discussa con il Ministro dell'Economia, evidenziando la vulnerabilità del settore industriale.",
+          "why": "La chiusura della siderurgia ha un impatto diretto sull'economia italiana, minacciando le previsioni di crescita e la stabilità industriale.",
+          "sources": [
+            {
+              "url": "https://www.lamiafinanza.it/2026/12/caro-energia-la-siderurgia-italiana-si-ferma-effetti-sul-pil-e-sulla-crescita-delleconomia-italiana/",
+              "title": "lamiafinanza.it"
+            }
+          ],
+          "readSeconds": 40
+        },
+        {
+          "title": "Istat: Inflazione al 5,5% a novembre, fiducia consumatori migliora",
+          "lead": "L'inflazione italiana si conferma al 5,5% annuo a novembre, mentre la fiducia dei consumatori mostra un lieve miglioramento, nonostante il calo per le imprese.",
+          "body": "Secondo le stime preliminari Istat, i prezzi sono diminuiti dello 0,3% su base mensile, ma la pressione inflazionistica persiste. I prezzi alla produzione industriale sono cresciuti del 16% a ottobre. Il quadro congiunturale rimane complesso, con l'inflazione che incide sul potere d'acquisto delle famiglie.\nL'Osservatorio sul Black Friday 2026 ha rilevato una diminuzione della propensione agli acquisti e un aumento degli indecisi, indicando un atteggiamento più prudente dei consumatori. Questi dati forniscono un quadro aggiornato della situazione economica italiana, influenzando le prospettive generali.",
+          "why": "L'inflazione elevata continua a influenzare il potere d'acquisto e il comportamento dei consumatori, delineando un quadro economico complesso.",
+          "sources": [
+            {
+              "url": "https://www.ascomtorino.it/notizia?kid=8883",
+              "title": "ascomtorino.it"
+            },
+            {
+              "url": "https://www.soldionline.it/notizie/economia-politica/agenda-economica-del-1-dicembre-2026",
+              "title": "soldionline.it"
+            }
+          ],
+          "readSeconds": 40
+        },
+        {
+          "title": "Milano ospita il Noir in Festival, dicembre ricco di eventi culturali",
+          "lead": "Milano accoglie la 36° edizione del Noir in Festival, mentre l'Italia si prepara a un dicembre ricco di appuntamenti culturali e festività.",
+          "body": "Dal 30 novembre al 5 dicembre, il Noir in Festival celebra il cinema e la narrativa di genere. Dicembre vedrà una profusione di eventi in tutta Italia, dai concerti di artisti popolari come Shiva, Irama, Cesare Cremonini e Anna Pepe, ai tradizionali mercatini di Natale.\nIl mese si preannuncia vivace, con crescente attesa per i concerti di Capodanno e gli appuntamenti in piazza, occasioni per celebrare l'arrivo del 2027. Questi eventi sottolineano la vitalità culturale del paese e il loro contributo al turismo e all'intrattenimento.",
+          "why": "La ricchezza di eventi culturali e festivi a dicembre evidenzia la vivacità del paese, attirando turismo e promuovendo l'intrattenimento.",
+          "sources": [
+            {
+              "url": "https://www.visititaly.eu/it/mostre-eventi-e-spettacoli/migliori-eventi-da-non-perdere-italia-dicembre-2026",
+              "title": "visititaly.eu"
+            },
+            {
+              "url": "https://www.tuttiglieventi.it/data.asp?data=01/12/2026",
+              "title": "tuttiglieventi.it"
+            },
+            {
+              "url": "https://www.rockol.it/news-762683/concerti-2026-i-piu-attesi-di-dicembre-e-cosa-fare-a-capodanno",
+              "title": "rockol.it"
+            }
+          ],
+          "readSeconds": 41
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Mondo",
+      "stories": [
+        {
+          "title": "Tensioni geopolitiche e incertezza economica globale persistono",
+          "lead": "Il contesto internazionale è ancora segnato da tensioni geopolitiche e incertezza economica, nonostante la resilienza europea, con problemi strutturali irrisolti.",
+          "body": "Le tensioni in Medio Oriente e le conseguenze economiche del conflitto russo-ucraino continuano a influenzare lo scenario globale. L'Europa, pur dimostrando resilienza, deve affrontare sfide strutturali come gli investimenti nell'innovazione tecnologica e il completamento dell'unione bancaria.\nLe economie globali necessitano di maggiore integrazione e diversificazione per resistere agli shock. Le banche centrali, in risposta all'inflazione, stanno inasprendo le politiche monetarie, aumentando i costi di finanziamento a livello globale e influenzando stabilità e crescita.",
+          "why": "Questo quadro evidenzia le complesse sfide macroeconomiche e geopolitiche che influenzano la stabilità e le prospettive di crescita globale.",
+          "sources": [
+            {
+              "url": "https://agenparl.eu/2026/12/01/banche-centrali-torna-la-stretta-monetaria-globale-il-caro-energia-spinge-al-rialzo-i-tassi-la-cina-resta-in-controtendenza-editorial/",
+              "title": "agenparl.eu"
+            },
+            {
+              "url": "https://www.ascomtorino.it/notizia?kid=8883",
+              "title": "ascomtorino.it"
+            }
+          ],
+          "readSeconds": 36
+        },
+        {
+          "title": "Jensen Huang (Nvidia) al Congresso USA su sicurezza e Cina",
+          "lead": "Jensen Huang, CEO di Nvidia, è stato interrogato al Congresso USA su presunti legami con la Cina e rischi per la sicurezza nazionale.",
+          "body": "Huang ha dichiarato di non aver mai creduto che la persona fosse un agente di intelligence e che Nvidia ha sempre rispettato le normative sui controlli delle esportazioni. L'audizione si inserisce nel dibattito sulle preoccupazioni per la sicurezza nazionale e il controllo delle esportazioni di tecnologie avanzate, al centro delle tensioni tra Stati Uniti e Cina.\nQuesto evento potrebbe riportare in primo piano le incertezze normative e aumentare la pressione sulle aziende tecnologiche globali. Le implicazioni sono significative per le catene di approvvigionamento dei semiconduttori e le relazioni internazionali.",
+          "why": "L'audizione di Huang evidenzia le crescenti tensioni geopolitiche nel settore tecnologico, con impatti sulle aziende globali e sulle relazioni internazionali.",
+          "sources": [
+            {
+              "url": "https://www.xtb.com/it/analisi-di-mercato/i-titoli-cavalcano-l-onda-dei-rialzi-un-dicembre-in-verde-a-wall-street-01-12-2026",
+              "title": "xtb.com"
+            },
+            {
+              "url": "https://forbes.it/2026/12/01/nvidia-jensen-huang-congresso-alice-huang-spionaggio-chip-cina/",
+              "title": "forbes.it"
+            }
+          ],
+          "readSeconds": 43
+        },
+        {
+          "title": "Canada: intrusione di strumenti AI nelle reti governative",
+          "lead": "Il governo canadese ha rivelato intrusioni nelle reti federali da parte di attori che utilizzano strumenti abilitati all'intelligenza artificiale, causando disservizi.",
+          "body": "L'incidente ha portato alla temporanea disattivazione di alcuni servizi pubblici rivolti ai cittadini. La crescente sofisticazione degli attacchi informatici, con l'integrazione dell'intelligenza artificiale, rappresenta una minaccia sempre più grave per la sicurezza delle infrastrutture critiche e dei dati governativi.\nQuesto episodio sottolinea l'urgente necessità per governi e organizzazioni di rafforzare le proprie difese di cyber-sicurezza e di sviluppare contromisure adeguate contro le nuove minacce poste dall'AI. È un esempio concreto dei rischi emergenti a livello globale.",
+          "why": "L'attacco in Canada dimostra i rischi concreti dell'AI nel cybercrime, evidenziando l'urgenza di rafforzare le difese di sicurezza nazionale.",
+          "sources": [
+            {
+              "url": "https://decryptingtech.com/daily-briefing-1-december-2026/",
+              "title": "decryptingtech.com"
+            }
+          ],
+          "readSeconds": 37
+        }
+      ]
+    }
+  ],
+  "dropped": 0
+}

@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "kind": "daily",
-  "generatedAt": "2026-12-01T06:59:17.106Z",
+  "generatedAt": "2026-12-01T23:12:35.385Z",
   "model": "gemini-2.5-flash",
-  "minutes": 8,
-  "words": 1505,
+  "minutes": 9,
+  "words": 1790,
   "brief": [
-    "L'UE designa i servizi cloud di Amazon e Microsoft come \"gatekeeper\" ai sensi del Digital Markets Act, imponendo nuovi obblighi normativi ai giganti tecnologici.",
-    "Anthropic, la società dietro Claude, ha scoperto un metodo per violare la crittografia post-quantistica, sollevando preoccupazioni sulla sicurezza globale dei dati.",
-    "Le elezioni anticipate in Spagna vedono la vittoria della destra, con Partito Popolare e Vox che ottengono la maggioranza, fine dell'era Sanchez."
+    "L'Europa introduce nuove e stringenti regole sull'AI, con obblighi di marcatura e divieti per usi illeciti, e tutele per i lavoratori delle piattaforme digitali.",
+    "La siderurgia italiana si ferma fino a metà gennaio per l'impennata dei costi energetici, minacciando le previsioni di crescita del PIL 2026.",
+    "Gli investimenti globali nell'intelligenza artificiale crescono esponenzialmente, con Dell, Nvidia, AWS e Google che guidano la corsa alle infrastrutture e ai chip."
   ],
   "sections": [
     {
@@ -16,64 +16,72 @@
       "title": "Tecnologia e AI",
       "stories": [
         {
-          "title": "UE designa Amazon e Microsoft Cloud \"gatekeeper\" con nuovi obblighi",
-          "lead": "I regolatori dell'Unione Europea designano i servizi cloud di Amazon (AWS) e Microsoft (Azure) come \"gatekeeper\" ai sensi del Digital Markets Act.",
-          "body": "La decisione, attesa per il 30 novembre 2026, sottoporrà i colossi tecnologici a stringenti obblighi normativi per promuovere maggiore concorrenza nel mercato digitale. AWS detiene il 28% della quota di mercato globale, Microsoft Azure il 21%.\nIl Digital Markets Act mira a contenere il potere delle Big Tech, garantendo condizioni eque. Le aziende dovranno adeguarsi a nuove regole che potrebbero influenzare significativamente le loro operazioni e strategie nell'UE.",
-          "why": "Questa mossa è un passo cruciale nella regolamentazione europea delle Big Tech, con vaste ripercussioni sul modello di business dei giganti del cloud.",
+          "title": "AI Act, nuove regole e divieti in vigore per l'intelligenza artificiale",
+          "lead": "Dal 2 dicembre 2026, l'Europa applica nuove disposizioni dell'AI Act e un decreto italiano sul lavoro digitale, introducendo obblighi di marcatura e divieti stringenti.",
+          "body": "Le nuove normative impongono la marcatura per i contenuti generati dall'AI e vietano sistemi che creano immagini intime non consensuali o materiale pedopornografico sintetico. Il decreto italiano tutela i lavoratori delle app, prevedendo la presunzione di subordinazione se diretti da algoritmi.\nLe sanzioni possono raggiungere i 35 milioni di euro o il 7% del fatturato globale. L'AI Act, primo quadro giuridico mondiale sull'AI, mira a incrementare trasparenza e protezione, con impatti legali e operativi per le aziende europee.",
+          "why": "Queste regole modellano il futuro dell'AI in Europa, proteggendo i cittadini e imponendo nuove responsabilità a sviluppatori e utilizzatori.",
           "sources": [
             {
-              "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-5056432",
-              "title": "investing.com"
+              "url": "https://www.ai4business.it/intelligenza-artificiale/ai-dal-2-dicembre-2026-nuove-regole-e-piu-tutele/",
+              "title": "ai4business.it"
+            },
+            {
+              "url": "https://ai-act-service-desk.ec.europa.eu/it/ai-act/faq/quando-inizia-lapplicazione",
+              "title": "ai-act-service-desk.ec.europa.eu"
+            },
+            {
+              "url": "https://www.closytalk.com/news/ai-act-2-dicembre-2026-nuovi-divieti-cosa-verificare",
+              "title": "closytalk.com"
+            }
+          ],
+          "readSeconds": 40
+        },
+        {
+          "title": "Investimenti AI in forte crescita: Dell, Nvidia, AWS e Google in testa",
+          "lead": "La spesa in intelligenza artificiale registra una crescita impetuosa, con Dell, Nvidia, AWS e Google che guidano massicci investimenti in hardware e infrastrutture.",
+          "body": "Dell Technologies ha riportato 60 miliardi di dollari di ordini AI nel trimestre. Nvidia e partner costruiranno \"fabbriche AI\" in Israele con oltre 200.000 GPU entro il 2030. AWS prevede due milioni di nuove GPU Nvidia e sviluppa i propri chip, come Trainium 4.\nAnche Google accelera la realizzazione di infrastrutture AI. Il mercato premia la capacità contrattualizzata e la generazione di cassa, mostrando scetticismo verso annunci privi di dettagli. Questi sviluppi spingono innovazione e competizione tra i giganti tecnologici.",
+          "why": "L'espansione degli investimenti in AI evidenzia una rapida trasformazione tecnologica ed economica globale, ridefinendo il panorama competitivo.",
+          "sources": [
+            {
+              "url": "https://it.investing.com/news/transcripts/dell-alla-conferenza-ubs-su-tecnologia-e-ai-la-domanda-di-ai-continua-a-crescere-93CH-3671284",
+              "title": "it.investing.com"
+            },
+            {
+              "url": "https://decryptingtech.com/daily-briefing-1-december-2026/",
+              "title": "decryptingtech.com"
+            },
+            {
+              "url": "https://askanews.it/2026/12/01/ia-aws-due-milioni-di-nuove-gpu-nvidia-nei-prossimi-due-anni/",
+              "title": "askanews.it"
+            }
+          ],
+          "readSeconds": 40
+        },
+        {
+          "title": "STMicroelectronics: 4,3 miliardi per Agrate e posti di lavoro garantiti",
+          "lead": "STMicroelectronics investirà 4,3 miliardi di dollari nello stabilimento di Agrate per la conversione a tecnologie di nuova generazione, garantendo 5.300 posti di lavoro.",
+          "body": "L'accordo quadro con il Mimit prevede investimenti complessivi di quasi 10 miliardi di dollari sull'asse Brianza-Sicilia fino al 2034. La quota per Agrate mira a raddoppiare la produzione di wafer da 300mm entro il 2027, raggiungendo 14mila pezzi settimanali entro il 2031.\nL'intesa è stata accolta positivamente, rafforzando la posizione italiana nel settore strategico dei semiconduttori. Questo investimento è cruciale per l'innovazione tecnologica e l'autonomia strategica europea, assicurando stabilità occupazionale.",
+          "why": "L'investimento rafforza la produzione italiana di semiconduttori, cruciale per l'autonomia tecnologica europea, e salvaguarda migliaia di posti di lavoro.",
+          "sources": [
+            {
+              "url": "https://www.ilgiorno.it/monza-brianza/economia/stm-fumata-bianca-esuberi-microchip-agrate-catania-6f2483b1",
+              "title": "ilgiorno.it"
             }
           ],
           "readSeconds": 37
         },
         {
-          "title": "Google rivede politica AI: separata cronologia ricerche da addestramento",
-          "lead": "Google ha annunciato una modifica alla sua politica, permettendo agli utenti di dissociare la cronologia delle ricerche dall'utilizzo dei dati per l'addestramento AI.",
-          "body": "La decisione, comunicata il 30 novembre 2026, risponde alle critiche di gruppi per la privacy. In precedenza, disattivare l'addestramento AI implicava la disattivazione completa della cronologia di servizi come Search, Maps e Translate.\nQuesta revisione è stata accolta positivamente dai sostenitori della privacy, preoccupati per il peso imposto ai consumatori. La mossa evidenzia una crescente attenzione al controllo dei dati personali nell'era dell'AI.",
-          "why": "Questo cambiamento di Google sottolinea l'importanza crescente della privacy e del controllo dei dati personali nell'AI, potendo influenzare altre aziende.",
+          "title": "SpaceX: data center Starmind in Texas, sfide ambientali e normative",
+          "lead": "SpaceX intende alimentare il suo data center Starmind in Texas con 4,3 gigawatt di celle a combustibile, sollevando questioni normative sull'inquinamento atmosferico.",
+          "body": "Il progetto a Boca Chica ospiterà chip per l'addestramento di modelli AI, destinati anche ai data center orbitali di SpaceX. La richiesta di autorizzazioni per l'inquinamento atmosferico si basa su un'interpretazione dettagliata delle normative federali, data l'alternativa alle tradizionali turbine a gas naturali.\nQuesto caso evidenzia le crescenti sfide normative e ambientali legate alla rapida espansione delle infrastrutture per l'AI, specialmente per progetti su larga scala. Solleva interrogativi sull'impatto ecologico e la gestione delle nuove tecnologie.",
+          "why": "Il caso SpaceX illustra le complesse sfide normative e ambientali che accompagnano la rapida espansione delle infrastrutture AI su larga scala.",
           "sources": [
             {
-              "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+              "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
               "title": "techcrunch.com"
             }
           ],
-          "readSeconds": 35
-        },
-        {
-          "title": "Anthropic scopre falla in crittografia post-quantistica, sicurezza a rischio",
-          "lead": "Anthropic, sviluppatrice di Claude, ha scoperto un metodo per violare una potente crittografia progettata per resistere ai futuri computer quantistici.",
-          "body": "L'algoritmo sviluppato da Anthropic potrebbe rendere obsoleti gli standard di crittografia post-quantistica ML-KEM e ML-DSA, promossi dal NIST. Questa rivelazione, del 30 novembre 2026, giunge in un momento di crescente preoccupazione per i progressi rapidi dell'AI e i suoi rischi.\nLa società ha anche ritardato lo sviluppo del suo prossimo modello per migliorare la sicurezza. La notizia ha generato speculazioni.",
-          "why": "Una notizia dirompente con conseguenze potenzialmente vaste sulla sicurezza globale di dati, transazioni finanziarie e comunicazioni governative.",
-          "sources": [
-            {
-              "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-              "title": "theguardian.com"
-            },
-            {
-              "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
-              "title": "theguardian.com"
-            },
-            {
-              "url": "https://analyticsindiamag.com/ai-news/elon-musk-weighs-in-on-ai-cryptography-breakthrough-rumours-as-21-cryptographers-form-review-group",
-              "title": "analyticsindiamag.com"
-            }
-          ],
-          "readSeconds": 32
-        },
-        {
-          "title": "Princeton crea computer con cellule cerebrali viventi per l'AI",
-          "lead": "Scienziati di Princeton hanno sviluppato un innovativo dispositivo di calcolo biologico che integra decine di migliaia di cellule cerebrali viventi con l'elettronica microscopica.",
-          "body": "Questo sistema 3D, presentato il 30 novembre 2026, ha dimostrato la capacità di distinguere diversi modelli di segnali elettrici. A differenza dei tentativi precedenti, l'approccio di Princeton integra direttamente l'elettronica nella rete neurale vivente.\nLa tecnologia apre nuove prospettive per lo sviluppo di sistemi AI più sostenibili ed efficienti dal punto di vista energetico.",
-          "why": "Questa ricerca è una frontiera nella bio-informatica, offrendo un potenziale percorso per superare i limiti energetici dell'AI e ispirare nuove architetture.",
-          "sources": [
-            {
-              "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-              "title": "sciencedaily.com"
-            }
-          ],
-          "readSeconds": 32
+          "readSeconds": 39
         }
       ]
     },
@@ -82,63 +90,67 @@
       "title": "Finanza e mercati",
       "stories": [
         {
-          "title": "Aziende crypto acquistano Bitcoin ed Ether nonostante perdite",
-          "lead": "Due importanti società di tesoreria di asset digitali, Bitmine e Strategy, hanno annunciato nuovi acquisti di Bitcoin ed Ether.",
-          "body": "Gli acquisti, avvenuti il 30 novembre 2026, mostrano fiducia a lungo termine nelle criptovalute, nonostante miliardi di perdite su carta. Bitcoin era scambiato a circa $58.892 ed Ether a $1.634. Bitmine ha acquistato 7.640 ETH, mentre Strategy ha aggiunto 1.195 BTC.\nQuesti movimenti contrastano con la debolezza generale del mercato crypto.",
-          "why": "Questi acquisti evidenziano una strategia di accumulo a lungo termine da parte di grandi detentori istituzionali, suggerendo fiducia nel valore intrinseco delle criptovalute.",
+          "title": "Borse europee e Piazza Affari in rialzo, trainate dal tech",
+          "lead": "Le borse europee e Piazza Affari hanno chiuso in positivo, con il FTSEMib in crescita dell'1,3%, spinte dal rinnovato interesse per i titoli tecnologici e dell'AI.",
+          "body": "Il FTSEMib ha raggiunto 49.936 punti, mentre Wall Street ha ripreso quota grazie agli acquisti sui titoli legati all'intelligenza artificiale, con il Nasdaq in rialzo dell'1,3%. Questo andamento segna un inizio di dicembre positivo per i mercati azionari globali, dopo un periodo di vendite.\nA Piazza Affari, titoli come Prysmian (+1,94%), STM (+3,24%) e Technoprobe (+2,86%) hanno registrato performance notevoli. Il sentiment positivo degli investitori verso il settore tecnologico e dell'AI continua a essere un motore chiave, influenzando le performance degli indici.",
+          "why": "L'andamento positivo dei mercati, guidato dal tech e dall'AI, indica un rinnovato ottimismo degli investitori e influenza le prospettive economiche globali.",
           "sources": [
             {
-              "url": "https://www.bitkub.com/en/blog/bitmine-and-strive-buy-crypto-amid-11b-paper-losses-fLcbjjJv0lzEM60OWmcUZF",
-              "title": "bitkub.com"
+              "url": "https://www.soldionline.it/notizie/azioni-italia/borsa-italiana-commento-giornata-1-dicembre-2026",
+              "title": "soldionline.it"
             },
             {
-              "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+              "url": "https://www.xtb.com/it/analisi-di-mercato/i-titoli-cavalcano-l-onda-dei-rialzi-un-dicembre-in-verde-a-wall-street-01-12-2026",
+              "title": "xtb.com"
+            },
+            {
+              "url": "https://www.focusrisparmio.com/news/scelti-da-noi-le-notizie-del-1-dicembre-2026",
+              "title": "focusrisparmio.com"
+            }
+          ],
+          "readSeconds": 42
+        },
+        {
+          "title": "Banche centrali: stretta monetaria globale, tassi verso il picco 2027",
+          "lead": "Le banche centrali mondiali inaspriscono le politiche monetarie per contrastare l'inflazione, con i tassi di riferimento previsti in aumento fino al picco nel 2027.",
+          "body": "S&P Global Ratings prevede uno o due ulteriori rialzi di 25 punti base da parte della maggior parte delle banche centrali, con la BCE pronta ad aumentare i tassi il 17 dicembre. L'inflazione americana, misurata dall'indice PCE, si è attestata al 3,8% annuo a ottobre, oltre l'obiettivo del 2% della Federal Reserve.\nL'abbandono delle politiche di allentamento monetario rischia di aumentare i costi di finanziamento per famiglie, imprese e governi. Le decisioni delle banche centrali avranno un impatto significativo sull'economia globale, influenzando costi dei prestiti e prospettive di crescita.",
+          "why": "La stretta monetaria globale avrà un impatto profondo sui costi di finanziamento e sulla crescita economica, influenzando famiglie e imprese.",
+          "sources": [
+            {
+              "url": "https://agenparl.eu/2026/12/01/banche-centrali-torna-la-stretta-monetaria-globale-il-caro-energia-spinge-al-rialzo-i-tassi-la-cina-resta-in-controtendenza-editorial/",
+              "title": "agenparl.eu"
+            },
+            {
+              "url": "https://www.soldionline.it/notizie/macroeconomia/sp-pil-globale-al-33-e-tassi-verso-il-picco-nel-2027-cosa-cambia",
+              "title": "soldionline.it"
+            },
+            {
+              "url": "https://www.milanofinanza.it/newsmarketdriver/crt-market-driver-banca-akros-costruttiva-su-duration-con-inflazione-verso-obiettivo-bce-in-2027-202612011620027593",
+              "title": "milanofinanza.it"
+            }
+          ],
+          "readSeconds": 43
+        },
+        {
+          "title": "Bitcoin rimbalza sopra i 61.000 dollari dopo un novembre difficile",
+          "lead": "Bitcoin è risalito sopra i 61.000 dollari dopo un novembre negativo, ma i deflussi dagli ETF spot statunitensi persistono, indicando incertezza.",
+          "body": "Dopo aver toccato un minimo notturno vicino a 57.800 dollari, Bitcoin ha registrato un guadagno del 2,6% in 24 ore. Questo rimbalzo segue una perdita del 23,1% a novembre, la peggiore performance mensile da giugno 2022. Gli ETF spot Bitcoin statunitensi hanno visto 6,2 miliardi di dollari di prelievi netti.\nIl mercato delle criptovalute rimane volatile, influenzato da fattori macroeconomici e dal sentiment degli investitori. La ripresa potrebbe indicare una diminuzione dei venditori più che un ritorno significativo degli acquirenti, suggerendo una fase di consolidamento.",
+          "why": "La volatilità di Bitcoin e i deflussi dagli ETF segnalano una persistente incertezza nel mercato delle criptovalute, nonostante il recente rimbalzo.",
+          "sources": [
+            {
+              "url": "https://www.soldionline.it/notizie/azioni-italia/borsa-italiana-commento-giornata-1-dicembre-2026",
+              "title": "soldionline.it"
+            },
+            {
+              "url": "https://it.tradingview.com/news/cryptonomist:c1de418316c55:0/",
+              "title": "it.tradingview.com"
+            },
+            {
+              "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-1-2026",
               "title": "kucoin.com"
             }
           ],
-          "readSeconds": 30
-        },
-        {
-          "title": "OPEC+ mantiene quote produzione, prezzi petrolio in rialzo",
-          "lead": "La riunione dell'OPEC+ si è conclusa senza modifiche alle quote di produzione di petrolio, portando a un rialzo dei prezzi del greggio.",
-          "body": "Il Brent ha guadagnato l'1,8% a circa 92 dollari, mentre il WTI è avanzato dell'1,4% a circa 84,5 dollari. La decisione di mantenere invariate le quote è stata presa in un contesto di \"condizioni di mercato e incertezza\" legate ai conflitti in Iran e Ucraina.\nIl rimbalzo dei prezzi potrebbe essere stato influenzato anche da notizie sull'incendio di una petroliera.",
-          "why": "La stabilità delle quote OPEC+ è cruciale per l'equilibrio energetico globale; le incertezze geopolitiche continuano a influenzare la volatilità dei prezzi del petrolio.",
-          "sources": [
-            {
-              "url": "https://it.marketscreener.com/notizie/aggiornamento-sulle-materie-prime-prezzi-del-petrolio-in-rialzo-mentre-la-riunione-dell-opec-si-co-ce7851dede8df524",
-              "title": "it.marketscreener.com"
-            },
-            {
-              "url": "https://teleborsa.ansa.it/notiziario/finanza/petrolio-verso-il-primo-calo-mensile-da-giugno/",
-              "title": "teleborsa.ansa.it"
-            },
-            {
-              "url": "https://www.xtb.com/it/analisi-di-mercato/mercati-in-rialzo-torna-l-ottimismo-sull-ia-30-11-2026",
-              "title": "xtb.com"
-            }
-          ],
-          "readSeconds": 34
-        },
-        {
-          "title": "Wall Street recupera a fine novembre, trainata da tech e AI",
-          "lead": "I mercati azionari statunitensi hanno registrato guadagni il 30 novembre 2026, con S&P 500 e Nasdaq in crescita, riducendo le perdite di un novembre volatile.",
-          "body": "L'S&P 500 è salito dello 0,6-0,7% e il Nasdaq dell'1,3-1,4%. Questo recupero è stato trainato da titoli legati all'intelligenza artificiale, come Anthropic, Micron e Broadcom. L'S&P 500 rimane circa il 6% al di sotto del suo massimo storico.\nLa volatilità di novembre era stata causata da preoccupazioni per gli alti tassi di interesse e potenziali restrizioni. Il rimbalzo suggerisce un recupero della fiducia degli investitori.",
-          "why": "L'andamento dei titoli tecnologici e AI è determinante per il mercato azionario, riflettendo entusiasmo per l'innovazione e preoccupazioni su valutazione e regolamentazione.",
-          "sources": [
-            {
-              "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street/",
-              "title": "bnnbloomberg.ca"
-            },
-            {
-              "url": "https://www.itv.com/news/2026-11-30/rising-tech-stocks-help-wall-street-trim-its-big-november-loss",
-              "title": "itv.com"
-            },
-            {
-              "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026",
-              "title": "stocktitan.net"
-            }
-          ],
-          "readSeconds": 37
+          "readSeconds": 41
         }
       ]
     },
@@ -147,51 +159,55 @@
       "title": "Italia",
       "stories": [
         {
-          "title": "UE approva ultima rata PNRR da 28,4 miliardi per l'Italia",
-          "lead": "La Commissione Europea ha dato il via libera alla decima e ultima richiesta di pagamento dell'Italia, pari a 28,4 miliardi di euro, per il PNRR.",
-          "body": "L'approvazione, avvenuta il 30 novembre 2026, conferma il raggiungimento di riforme e investimenti cruciali per il piano NextGenerationEU. La Commissione ha approvato richieste di pagamento per 40 miliardi di euro a favore di Italia, Romania e Slovacchia.\nQuesti fondi sono destinati a produrre cambiamenti positivi in settori chiave come pubblica amministrazione, giustizia, trasporti, occupazione, istruzione, sanità ed energia.",
-          "why": "L'approvazione dell'ultima rata del PNRR è un traguardo fondamentale per l'Italia, confermando l'impegno del Paese nelle riforme strutturali e negli investimenti.",
+          "title": "Siderurgia italiana ferma per caro energia, allarme sul Pil",
+          "lead": "La siderurgia italiana si ferma dal 1° dicembre al 15 gennaio a causa dell'impennata dei costi energetici, mettendo a rischio la crescita del Pil 2026.",
+          "body": "Il presidente di Federacciai, Antonio Gozzi, ha annunciato la sospensione delle attività per gran parte delle acciaierie, a seguito dei rincari energetici di novembre. La crisi energetica continua a colpire duramente i settori energivori, con ripercussioni significative su produzione e occupazione.\nGozzi ha espresso forte preoccupazione per le conseguenze macroeconomiche, affermando che l'obiettivo di crescita del Pil italiano dell'1% per il 2026 \"probabilmente salta\". La questione è stata discussa con il Ministro dell'Economia, evidenziando la vulnerabilità del settore industriale.",
+          "why": "La chiusura della siderurgia ha un impatto diretto sull'economia italiana, minacciando le previsioni di crescita e la stabilità industriale.",
           "sources": [
             {
-              "url": "https://italy.representation.ec.europa.eu/notizie-ed-eventi/notizie/la-commissione-da-il-libera-pagamenti-40-miliardi-di-eur-favore-di-italia-romania-e-slovacchia-2026-11-30_it",
-              "title": "italy.representation.ec.europa.eu"
-            },
-            {
-              "url": "https://www.spes.academy/2026/11/30/pnrr-ue-approva-ultima-rata-italia-da-284-miliardi-meloni-ottenute-tutte-le-risorse-risultato-straordinario/",
-              "title": "spes.academy"
-            }
-          ],
-          "readSeconds": 34
-        },
-        {
-          "title": "STMicroelectronics investe 9,7 miliardi in Italia con il Mimit",
-          "lead": "STMicroelectronics ha firmato un accordo quadro con il Mimit per investimenti di 9,7 miliardi di euro in Italia, creando oltre 2.500 posti di lavoro.",
-          "body": "L'intesa, siglata il 30 novembre 2026, prevede la creazione di oltre 2.500 nuovi posti di lavoro. Di questi 9,7 miliardi, 5,1 miliardi sono destinati al Sic Campus di Catania, rafforzando il ruolo dell'Italia nelle filiere tecnologiche avanzate.\nL'accordo è in linea con l'obiettivo di affermare il Paese come avanguardia in Europa nell'economia digitale.",
-          "why": "Questo massiccio investimento strategico nei semiconduttori è cruciale per la sovranità tecnologica europea e la crescita digitale italiana, con impatti su occupazione e innovazione.",
-          "sources": [
-            {
-              "url": "https://www.milanofinanza.it/news/stmicroelectronics-sigla-un-patto-col-mimit-per-9-7-miliardi-di-investimenti-in-italia-previsti-2-500-202611301816481184",
-              "title": "milanofinanza.it"
-            },
-            {
-              "url": "https://formiche.net/2026/11/stm-italia-investimenti-mimit-urso/",
-              "title": "formiche.net"
-            }
-          ],
-          "readSeconds": 33
-        },
-        {
-          "title": "Fastweb marchio unico dopo fusione con Vodafone Italia",
-          "lead": "Fastweb sarà il marchio unico della società nata dall'integrazione con Vodafone Italia, completata dopo l'acquisizione avviata nel dicembre 2024.",
-          "body": "L'ufficializzazione del brand e il lancio del nuovo logo, avvenuti il 30 novembre 2026, segnano l'inizio di una nuova fase per l'azienda integrata. La fusione per incorporazione era stata finalizzata il 1° gennaio 2026.\nIl marchio Vodafone continuerà ad essere visibile accanto alla nuova insegna durante la transizione nel 2027.",
-          "why": "Questa operazione di rebranding e consolidamento è significativa per il mercato italiano delle telecomunicazioni, creando un nuovo attore con una posizione rafforzata.",
-          "sources": [
-            {
-              "url": "https://www.lamiafinanza.it/2026/11/fastweb-diventa-il-marchio-unico-dopo-la-fusione-con-vodafone-italia/",
+              "url": "https://www.lamiafinanza.it/2026/12/caro-energia-la-siderurgia-italiana-si-ferma-effetti-sul-pil-e-sulla-crescita-delleconomia-italiana/",
               "title": "lamiafinanza.it"
             }
           ],
-          "readSeconds": 30
+          "readSeconds": 40
+        },
+        {
+          "title": "Istat: Inflazione al 5,5% a novembre, fiducia consumatori migliora",
+          "lead": "L'inflazione italiana si conferma al 5,5% annuo a novembre, mentre la fiducia dei consumatori mostra un lieve miglioramento, nonostante il calo per le imprese.",
+          "body": "Secondo le stime preliminari Istat, i prezzi sono diminuiti dello 0,3% su base mensile, ma la pressione inflazionistica persiste. I prezzi alla produzione industriale sono cresciuti del 16% a ottobre. Il quadro congiunturale rimane complesso, con l'inflazione che incide sul potere d'acquisto delle famiglie.\nL'Osservatorio sul Black Friday 2026 ha rilevato una diminuzione della propensione agli acquisti e un aumento degli indecisi, indicando un atteggiamento più prudente dei consumatori. Questi dati forniscono un quadro aggiornato della situazione economica italiana, influenzando le prospettive generali.",
+          "why": "L'inflazione elevata continua a influenzare il potere d'acquisto e il comportamento dei consumatori, delineando un quadro economico complesso.",
+          "sources": [
+            {
+              "url": "https://www.ascomtorino.it/notizia?kid=8883",
+              "title": "ascomtorino.it"
+            },
+            {
+              "url": "https://www.soldionline.it/notizie/economia-politica/agenda-economica-del-1-dicembre-2026",
+              "title": "soldionline.it"
+            }
+          ],
+          "readSeconds": 40
+        },
+        {
+          "title": "Milano ospita il Noir in Festival, dicembre ricco di eventi culturali",
+          "lead": "Milano accoglie la 36° edizione del Noir in Festival, mentre l'Italia si prepara a un dicembre ricco di appuntamenti culturali e festività.",
+          "body": "Dal 30 novembre al 5 dicembre, il Noir in Festival celebra il cinema e la narrativa di genere. Dicembre vedrà una profusione di eventi in tutta Italia, dai concerti di artisti popolari come Shiva, Irama, Cesare Cremonini e Anna Pepe, ai tradizionali mercatini di Natale.\nIl mese si preannuncia vivace, con crescente attesa per i concerti di Capodanno e gli appuntamenti in piazza, occasioni per celebrare l'arrivo del 2027. Questi eventi sottolineano la vitalità culturale del paese e il loro contributo al turismo e all'intrattenimento.",
+          "why": "La ricchezza di eventi culturali e festivi a dicembre evidenzia la vivacità del paese, attirando turismo e promuovendo l'intrattenimento.",
+          "sources": [
+            {
+              "url": "https://www.visititaly.eu/it/mostre-eventi-e-spettacoli/migliori-eventi-da-non-perdere-italia-dicembre-2026",
+              "title": "visititaly.eu"
+            },
+            {
+              "url": "https://www.tuttiglieventi.it/data.asp?data=01/12/2026",
+              "title": "tuttiglieventi.it"
+            },
+            {
+              "url": "https://www.rockol.it/news-762683/concerti-2026-i-piu-attesi-di-dicembre-e-cosa-fare-a-capodanno",
+              "title": "rockol.it"
+            }
+          ],
+          "readSeconds": 41
         }
       ]
     },
@@ -200,55 +216,51 @@
       "title": "Mondo",
       "stories": [
         {
-          "title": "Spagna: la destra vince le elezioni, fine dell'era Sanchez",
-          "lead": "Le elezioni anticipate in Spagna vedono la vittoria della destra, con Partito Popolare e Vox che ottengono la maggioranza assoluta.",
-          "body": "Il primo ministro uscente, Pedro Sánchez, ha ammesso la sconfitta e si è dimesso da segretario del Partito Socialista. L'affluenza alle urne è stata del 79,6%, la più alta in 40 anni.\nQuesta svolta a destra chiude otto anni di governo socialista e segna la prima volta che l'ultradestra entra al governo in Spagna dopo Franco.",
-          "why": "Questo risultato ha un impatto significativo sulla politica spagnola ed europea, rafforzando le forze di destra e influenzando le dinamiche future dell'UE.",
+          "title": "Tensioni geopolitiche e incertezza economica globale persistono",
+          "lead": "Il contesto internazionale è ancora segnato da tensioni geopolitiche e incertezza economica, nonostante la resilienza europea, con problemi strutturali irrisolti.",
+          "body": "Le tensioni in Medio Oriente e le conseguenze economiche del conflitto russo-ucraino continuano a influenzare lo scenario globale. L'Europa, pur dimostrando resilienza, deve affrontare sfide strutturali come gli investimenti nell'innovazione tecnologica e il completamento dell'unione bancaria.\nLe economie globali necessitano di maggiore integrazione e diversificazione per resistere agli shock. Le banche centrali, in risposta all'inflazione, stanno inasprendo le politiche monetarie, aumentando i costi di finanziamento a livello globale e influenzando stabilità e crescita.",
+          "why": "Questo quadro evidenzia le complesse sfide macroeconomiche e geopolitiche che influenzano la stabilità e le prospettive di crescita globale.",
           "sources": [
             {
-              "url": "https://www.radiobullets.com/notiziari/30-novembre-2026-notiziario-mondo/",
-              "title": "radiobullets.com"
+              "url": "https://agenparl.eu/2026/12/01/banche-centrali-torna-la-stretta-monetaria-globale-il-caro-energia-spinge-al-rialzo-i-tassi-la-cina-resta-in-controtendenza-editorial/",
+              "title": "agenparl.eu"
             },
             {
-              "url": "https://tg24.sky.it/cronaca/2026/11/30/prime-pagine-quotidiani-oggi-30-novembre",
-              "title": "tg24.sky.it"
-            },
-            {
-              "url": "https://appianews.it/tg-politico-parlamentare-ledizione-di-lunedi-30-novembre-2026/",
-              "title": "appianews.it"
+              "url": "https://www.ascomtorino.it/notizia?kid=8883",
+              "title": "ascomtorino.it"
             }
           ],
-          "readSeconds": 32
+          "readSeconds": 36
         },
         {
-          "title": "Israele accetta forza internazionale a Gaza, MSF denuncia uccisioni",
-          "lead": "Il 30 novembre 2026, Israele ha accettato l'istituzione di una forza internazionale a Gaza, mentre MSF ha denunciato l'uccisione di due suoi dipendenti.",
-          "body": "L'attacco israeliano con un drone, avvenuto venerdì sera nella clinica di MSF a Gaza City, ha causato la morte di due guardiani disarmati. MSF ha precisato che la struttura aveva i loghi dell'organizzazione e le sue coordinate erano note all'esercito israeliano.\nIsraele ha sostenuto che i due fossero affiliati ad Hamas, accusa respinta da MSF.",
-          "why": "La situazione a Gaza resta tesa; l'introduzione di una forza internazionale potrebbe alterare le dinamiche del conflitto e la necessità di protezione civile.",
+          "title": "Jensen Huang (Nvidia) al Congresso USA su sicurezza e Cina",
+          "lead": "Jensen Huang, CEO di Nvidia, è stato interrogato al Congresso USA su presunti legami con la Cina e rischi per la sicurezza nazionale.",
+          "body": "Huang ha dichiarato di non aver mai creduto che la persona fosse un agente di intelligence e che Nvidia ha sempre rispettato le normative sui controlli delle esportazioni. L'audizione si inserisce nel dibattito sulle preoccupazioni per la sicurezza nazionale e il controllo delle esportazioni di tecnologie avanzate, al centro delle tensioni tra Stati Uniti e Cina.\nQuesto evento potrebbe riportare in primo piano le incertezze normative e aumentare la pressione sulle aziende tecnologiche globali. Le implicazioni sono significative per le catene di approvvigionamento dei semiconduttori e le relazioni internazionali.",
+          "why": "L'audizione di Huang evidenzia le crescenti tensioni geopolitiche nel settore tecnologico, con impatti sulle aziende globali e sulle relazioni internazionali.",
           "sources": [
             {
-              "url": "https://www.radiobullets.com/notiziari/30-novembre-2026-notiziario-mondo/",
-              "title": "radiobullets.com"
-            }
-          ],
-          "readSeconds": 33
-        },
-        {
-          "title": "Guerra Ucraina: nave russa affondata a Suez, nuovi raid aerei",
-          "lead": "Una nave russa è stata affondata nel Canale di Suez in un attacco con droni, mentre nuovi raid aerei hanno colpito l'Ucraina nelle ultime ore.",
-          "body": "Reuters ha riportato l'affondamento della nave russa, con il capitano ucciso. In Ucraina, attacchi russi hanno colpito siti di assemblaggio di droni nella regione di Chernigov e officine a Sumy.\nLa Russia ha anche dichiarato di aver abbattuto 15 droni ucraini nella regione di Leningrado. Il Cremlino ha espresso l'auspicio di un nuovo ciclo di negoziati.",
-          "why": "L'escalation del conflitto evidenzia la persistenza della guerra; l'apertura ai negoziati suggerisce una possibile via diplomatica per la risoluzione.",
-          "sources": [
-            {
-              "url": "https://tg24.sky.it/mondo/2026/11/30/guerra-ucraina-russia-ultime-notizie-diretta",
-              "title": "tg24.sky.it"
+              "url": "https://www.xtb.com/it/analisi-di-mercato/i-titoli-cavalcano-l-onda-dei-rialzi-un-dicembre-in-verde-a-wall-street-01-12-2026",
+              "title": "xtb.com"
             },
             {
-              "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-30-novembre_119601178-202602k.shtml",
-              "title": "tgcom24.mediaset.it"
+              "url": "https://forbes.it/2026/12/01/nvidia-jensen-huang-congresso-alice-huang-spionaggio-chip-cina/",
+              "title": "forbes.it"
             }
           ],
-          "readSeconds": 33
+          "readSeconds": 43
+        },
+        {
+          "title": "Canada: intrusione di strumenti AI nelle reti governative",
+          "lead": "Il governo canadese ha rivelato intrusioni nelle reti federali da parte di attori che utilizzano strumenti abilitati all'intelligenza artificiale, causando disservizi.",
+          "body": "L'incidente ha portato alla temporanea disattivazione di alcuni servizi pubblici rivolti ai cittadini. La crescente sofisticazione degli attacchi informatici, con l'integrazione dell'intelligenza artificiale, rappresenta una minaccia sempre più grave per la sicurezza delle infrastrutture critiche e dei dati governativi.\nQuesto episodio sottolinea l'urgente necessità per governi e organizzazioni di rafforzare le proprie difese di cyber-sicurezza e di sviluppare contromisure adeguate contro le nuove minacce poste dall'AI. È un esempio concreto dei rischi emergenti a livello globale.",
+          "why": "L'attacco in Canada dimostra i rischi concreti dell'AI nel cybercrime, evidenziando l'urgenza di rafforzare le difese di sicurezza nazionale.",
+          "sources": [
+            {
+              "url": "https://decryptingtech.com/daily-briefing-1-december-2026/",
+              "title": "decryptingtech.com"
+            }
+          ],
+          "readSeconds": 37
         }
       ]
     }

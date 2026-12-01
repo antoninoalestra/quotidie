@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-02",
+      "title": "Il Vetro Sostenitore: L'Ingenuosità Strutturale del Gotico",
+      "category": "Architettura",
+      "categoryId": "architettura",
+      "minutes": 4,
+      "hook": "Immaginate una cattedrale le cui pareti non sono muraglie di pietra, ma veli di luce, mosaici scintillanti che sembrano sfidare la gravità. Come potevano queste immense strutture reggersi in piedi, se non grazie alla solida pietra? La risposta è sorprendente: anche il vetro aveva un ruolo.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-01",
       "title": "Gli Occhiali: L'Invenzione che Raddoppiò la Vita Intellettuale",
       "category": "Grandi invenzioni",

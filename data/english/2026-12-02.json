@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-02",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-01T23:13:47.984Z",
+  "words": [
+    {
+      "id": "2026-12-02-1",
+      "word": "Impeccable",
+      "category": "general",
+      "ipa": "/ɪmˈpekəbəl/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Perfetto, ineccepibile, senza difetti e del più alto standard.",
+      "definitionEn": "Faultless; perfect; of the highest standard, especially regarding appearance, behaviour or performance.",
+      "examples": [
+        "Her English accent was impeccable, making her sound like a native speaker.",
+        "The hotel's service was impeccable, leaving guests with a lasting positive impression."
+      ],
+      "exampleIt": "Il suo accento inglese era impeccabile, facendola sembrare una madrelingua.",
+      "synonyms": [
+        "flawless",
+        "faultless",
+        "perfect"
+      ],
+      "collocations": [
+        "impeccable taste",
+        "impeccable manners",
+        "impeccable record"
+      ],
+      "commonMistake": "Gli italiani a volte sbagliano la pronuncia della 'c', dicendo 'im-pe-ca-ble' invece di 'im-pek-a-ble'.",
+      "cloze": "His ____ reputation for honesty made him a trusted advisor in the community.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-02-1.mp3"
+    },
+    {
+      "id": "2026-12-02-2",
+      "word": "Hindsight",
+      "category": "general",
+      "ipa": "/ˈhaɪndsaɪt/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Senno di poi; la comprensione di un evento solo dopo che è accaduto.",
+      "definitionEn": "Understanding a situation or event only after it has happened or developed, making past decisions seem obvious.",
+      "examples": [
+        "With hindsight, we should have invested in renewable energy years ago.",
+        "It's easy to be wise with hindsight, but at the time, the decision seemed logical."
+      ],
+      "exampleIt": "Col senno di poi, avremmo dovuto investire nell'energia rinnovabile anni fa.",
+      "synonyms": [
+        "retrospection",
+        "retrospect",
+        "post-factum wisdom"
+      ],
+      "collocations": [
+        "with hindsight",
+        "in hindsight",
+        "perfect hindsight"
+      ],
+      "commonMistake": "Confondere con 'afterthought' (ripensamento, cosa aggiunta dopo). 'Hindsight' si riferisce alla comprensione di un evento passato.",
+      "cloze": "He realised, with the benefit of ____, that he had made a significant error in judgment.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-02-2.mp3"
+    },
+    {
+      "id": "2026-12-02-3",
+      "word": "Outsource",
+      "category": "business",
+      "ipa": "/ˈaʊtsɔːs/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Esternalizzare; affidare la gestione di servizi o attività a fornitori esterni.",
+      "definitionEn": "To obtain goods or a service from an outside supplier, especially in place of an internal source within a company.",
+      "examples": [
+        "Many tech companies choose to outsource their customer support to specialist firms.",
+        "The company decided to outsource its manufacturing to reduce production costs."
+      ],
+      "exampleIt": "Molte aziende tecnologiche scelgono di esternalizzare il loro supporto clienti a ditte specializzate.",
+      "synonyms": [
+        "subcontract",
+        "contract out",
+        "delegate (to an external party)"
+      ],
+      "collocations": [
+        "outsource production",
+        "outsource IT",
+        "outsource customer service"
+      ],
+      "commonMistake": "Confondere con 'offshore', che è un tipo specifico di esternalizzazione che implica la delocalizzazione all'estero.",
+      "cloze": "To focus on core competencies, the marketing department decided to ____ its social media management.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-02-3.mp3"
+    },
+    {
+      "id": "2026-12-02-4",
+      "word": "Metrics",
+      "category": "business",
+      "ipa": "/ˈmetrɪks/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Parametri, indicatori (di performance); misure per valutare progresso o efficienza.",
+      "definitionEn": "Standards of measurement by which efficiency, performance, progress, or quality can be assessed.",
+      "examples": [
+        "We need to establish clear metrics to track the success of this project.",
+        "Sales teams often use conversion rates and customer satisfaction as key metrics."
+      ],
+      "exampleIt": "Dobbiamo stabilire parametri chiari per monitorare il successo di questo progetto.",
+      "synonyms": [
+        "indicators",
+        "benchmarks",
+        "measures"
+      ],
+      "collocations": [
+        "key metrics",
+        "performance metrics",
+        "track metrics"
+      ],
+      "commonMistake": "Considerare 'metrics' solo come unità di misura fisiche, invece che come indicatori quantitativi di performance o progresso.",
+      "cloze": "The dashboard displays real-time ____ to help managers monitor operational efficiency across departments.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-02-4.mp3"
+    },
+    {
+      "id": "2026-12-02-5",
+      "word": "Pore over",
+      "category": "phrasal",
+      "ipa": "/pɔːr ˈəʊvər/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Esaminare attentamente, studiare minuziosamente; leggere o guardare con grande attenzione.",
+      "definitionEn": "To read or look at something with great care and concentration for a long time.",
+      "examples": [
+        "She spent hours poring over the old manuscripts in the library.",
+        "Before making a decision, he would pore over all the available reports."
+      ],
+      "exampleIt": "Ha passato ore a esaminare attentamente gli antichi manoscritti in biblioteca.",
+      "synonyms": [
+        "scrutinise",
+        "examine thoroughly",
+        "delve into"
+      ],
+      "collocations": [
+        "pore over documents",
+        "pore over notes",
+        "pore over data"
+      ],
+      "commonMistake": "Scrivere 'pour over' (versare sopra) invece di 'pore over' (esaminare attentamente), che è un errore di ortografia comune data la pronuncia simile.",
+      "cloze": "The lawyer had to ____ countless legal texts to find the relevant precedent for the case.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-02-5.mp3"
+    }
+  ]
+}

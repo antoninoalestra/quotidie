@@ -1,6 +1,23 @@
 {
   "days": [
     {
+      "date": "2026-12-02",
+      "words": [
+        "Impeccable",
+        "Hindsight",
+        "Outsource",
+        "Metrics",
+        "Pore over"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "C1",
+        "C1",
+        "C1"
+      ]
+    },
+    {
       "date": "2026-12-01",
       "words": [
         "endeavour",
@@ -358,5 +375,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T07:00:04.197Z"
+  "updatedAt": "2026-12-01T23:13:47.985Z"
 }
