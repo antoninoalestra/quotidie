@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-03",
+      "title": "La tassa sulle finestre: quando lo Stato oscurò le case",
+      "category": "Macroeconomia",
+      "categoryId": "macroeconomia",
+      "minutes": 3,
+      "hook": "E se vi dicessero che in un paese civile un governo ha tassato la luce del sole, spingendo i cittadini a murare le proprie finestre? Questa è la storia della famigerata Window Tax inglese e dei suoi paradossali effetti sulla salute pubblica.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-02",
       "title": "Il Vetro Sostenitore: L'Ingenuosità Strutturale del Gotico",
       "category": "Architettura",

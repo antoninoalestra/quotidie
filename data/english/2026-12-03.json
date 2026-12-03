@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-03",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-03T02:20:54.087Z",
+  "words": [
+    {
+      "id": "2026-12-03-1",
+      "word": "tangible",
+      "category": "general",
+      "ipa": "/ˈtændʒəbl/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Tangibile, concreto, reale.",
+      "definitionEn": "Clear enough to be touched, seen or easily noticed.",
+      "examples": [
+        "We need tangible evidence before we can make a final decision.",
+        "The new marketing campaign brought tangible results within weeks."
+      ],
+      "exampleIt": "Ci servono prove concrete prima di poter prendere una decisione finale.",
+      "synonyms": [
+        "concrete",
+        "palpable",
+        "actual"
+      ],
+      "collocations": [
+        "tangible proof",
+        "tangible benefits",
+        "tangible results"
+      ],
+      "commonMistake": "Gli italiani tendono a confonderlo con 'sensible' (che significa sensato, giudizioso), creando un falso amico.",
+      "cloze": "The negotiations produced no ____ results, leaving both sides frustrated.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-03-1.mp3"
+    },
+    {
+      "id": "2026-12-03-2",
+      "word": "pragmatic",
+      "category": "general",
+      "ipa": "/præɡˈmætɪk/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Pragmatico, concreto, basato sui fatti.",
+      "definitionEn": "Solving problems in a sensible way that suits real conditions rather than fixed theories.",
+      "examples": [
+        "She took a pragmatic approach to solving the budget crisis.",
+        "We have to be pragmatic and accept that we cannot finish this week."
+      ],
+      "exampleIt": "Ha adottato un approccio pragmatico per risolvere la crisi di bilancio.",
+      "synonyms": [
+        "realistic",
+        "practical",
+        "down-to-earth"
+      ],
+      "collocations": [
+        "pragmatic approach",
+        "pragmatic solution",
+        "pragmatic decision"
+      ],
+      "commonMistake": "Attenzione alla pronuncia: l'accento cade sulla seconda sillaba (-ma-), non sulla prima.",
+      "cloze": "Instead of arguing about ideals, we need to adopt a ____ solution to the problem.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-03-2.mp3"
+    },
+    {
+      "id": "2026-12-03-3",
+      "word": "benchmark",
+      "category": "business",
+      "ipa": "/ˈbentʃmɑːk/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Parametro di riferimento, standard.",
+      "definitionEn": "A standard or point of reference against which things may be compared.",
+      "examples": [
+        "Their customer service sets the benchmark for the entire industry.",
+        "We use these financial figures as a benchmark for future growth."
+      ],
+      "exampleIt": "Il loro servizio clienti stabilisce il parametro di riferimento per l'intero settore.",
+      "synonyms": [
+        "standard",
+        "yardstick",
+        "criterion"
+      ],
+      "collocations": [
+        "set a benchmark",
+        "industry benchmark",
+        "benchmark against"
+      ],
+      "commonMistake": "Spesso gli italiani lo usano solo come verbo, dimenticando che è comunissimo come sostantivo.",
+      "cloze": "This software has become the new ____ for graphic design performance.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-03-3.mp3"
+    },
+    {
+      "id": "2026-12-03-4",
+      "word": "bottleneck",
+      "category": "business",
+      "ipa": "/ˈbɒtəlnek/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Collo di bottiglia, rallentamento, ostacolo.",
+      "definitionEn": "A situation that stops progress, especially in a process or system.",
+      "examples": [
+        "We need to identify the bottleneck in our supply chain.",
+        "Approval processes often create a major bottleneck for new projects."
+      ],
+      "exampleIt": "Dobbiamo identificare il collo di bottiglia nella nostra catena di approvvigionamento.",
+      "synonyms": [
+        "impediment",
+        "blockage",
+        "obstacle"
+      ],
+      "collocations": [
+        "identify a bottleneck",
+        "remove a bottleneck",
+        "production bottleneck"
+      ],
+      "commonMistake": "Non tradurlo letteralmente con 'neck of the bottle'; l'espressione corretta in ambito economico è 'bottleneck'.",
+      "cloze": "Outdated technology is creating a severe ____ in our daily operations.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-03-4.mp3"
+    },
+    {
+      "id": "2026-12-03-5",
+      "word": "peter out",
+      "category": "phrasal",
+      "ipa": "/ˌpiːtər ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Esaurirsi gradualmente, spegnersi, svanire.",
+      "definitionEn": "To gradually become smaller, quieter, or weaker before stopping completely.",
+      "examples": [
+        "Their enthusiasm for the new hobby soon petered out.",
+        "The protest march started strongly but eventually petered out by evening."
+      ],
+      "exampleIt": "Il loro entusiasmo per il nuovo hobby si è esaurito presto.",
+      "synonyms": [
+        "fade away",
+        "dwindle",
+        "die down"
+      ],
+      "collocations": [
+        "enthusiasm peters out",
+        "funding peters out",
+        "protests peter out"
+      ],
+      "commonMistake": "Gli studenti spesso usano 'finish' o 'end', perdendo la sfumatura di gradualità tipica di questo phrasal verb.",
+      "cloze": "After a busy morning, sales naturally ____ in the early afternoon.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-03-5.mp3"
+    }
+  ]
+}

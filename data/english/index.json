@@ -1,6 +1,23 @@
 {
   "days": [
     {
+      "date": "2026-12-03",
+      "words": [
+        "tangible",
+        "pragmatic",
+        "benchmark",
+        "bottleneck",
+        "peter out"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "C1",
+        "C1",
+        "C1"
+      ]
+    },
+    {
       "date": "2026-12-02",
       "words": [
         "Impeccable",
@@ -375,5 +392,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T23:13:47.985Z"
+  "updatedAt": "2026-12-03T02:20:54.088Z"
 }
