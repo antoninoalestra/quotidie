@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-04",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-04T02:43:22.840Z",
+  "words": [
+    {
+      "id": "2026-12-04-1",
+      "word": "oversight",
+      "category": "general",
+      "ipa": "/ˈəʊvəsaɪt/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Dimenticanza involontaria, svista, oppure supervisione/controllo.",
+      "definitionEn": "An accidental omission or mistake, or the supervision of a process.",
+      "examples": [
+        "Leaving your name off the guest list was a simple oversight.",
+        "The committee is responsible for the oversight of public funds."
+      ],
+      "exampleIt": "Dimenticare di mettere il tuo nome sulla lista degli ospiti è stata una semplice svista.",
+      "synonyms": [
+        "omission",
+        "slip",
+        "supervision"
+      ],
+      "collocations": [
+        "administrative oversight",
+        "due to an oversight",
+        "regulatory oversight"
+      ],
+      "commonMistake": "Gli italiani spesso confondono 'oversight' con 'supervisione' positiva, dimenticando che in inglese significa anche una grave svista o distrazione.",
+      "cloze": "Due to a clerical ____, your application was not processed on time.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-04-1.mp3"
+    },
+    {
+      "id": "2026-12-04-2",
+      "word": "contentious",
+      "category": "general",
+      "ipa": "/kənˈtenʃəs/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Controverso, che suscita accesi dibattiti o disaccordi.",
+      "definitionEn": "Causing or likely to cause an argument; controversial.",
+      "examples": [
+        "Tax reform remains a highly contentious issue among voters.",
+        "They had a contentious meeting regarding the new budget cuts."
+      ],
+      "exampleIt": "La riforma fiscale rimane una questione altamente controverso tra gli elettori.",
+      "synonyms": [
+        "controversial",
+        "disputed",
+        "debated"
+      ],
+      "collocations": [
+        "contentious issue",
+        "contentious topic",
+        "contentious debate"
+      ],
+      "commonMistake": "Attenzione alla pronuncia: si pronuncia /kənˈtenʃəs/ e non con il suono italiano simile a contenzioso.",
+      "cloze": "The proposal to close the local library proved to be extremely ____.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-04-2.mp3"
+    },
+    {
+      "id": "2026-12-04-3",
+      "word": "bandwidth",
+      "category": "business",
+      "ipa": "/ˈbændwɪtθ/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Tempo, energia o capacità mentale disponibile per gestire compiti.",
+      "definitionEn": "The energy or mental capacity required to deal with a situation.",
+      "examples": [
+        "I would love to help you with this project, but I simply don't have the bandwidth right now.",
+        "Do we have enough bandwidth to take on another client this quarter?"
+      ],
+      "exampleIt": "Mi piacerebbe aiutarti con questo progetto, ma semplicemente non ho abbastanza tempo ed energie in questo momento.",
+      "synonyms": [
+        "capacity",
+        "time",
+        "resources"
+      ],
+      "collocations": [
+        "lack bandwidth",
+        "have the bandwidth",
+        "limited bandwidth"
+      ],
+      "commonMistake": "Usare 'bandwidth' solo in ambito informatico (connessione internet) dimenticando l'uso metaforico aziendale per indicare il carico di lavoro sostenibile.",
+      "cloze": "My team is stretched to the limit and currently lacks the ____ for new tasks.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-04-3.mp3"
+    },
+    {
+      "id": "2026-12-04-4",
+      "word": "water down",
+      "category": "business",
+      "ipa": "/ˈwɔːtə daʊn/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Attenuare, edulcorare o rendere meno forte una proposta o un documento.",
+      "definitionEn": "To make a statement, proposal, or report less forceful, severe, or extreme.",
+      "examples": [
+        "The board decided to water down the environmental targets to appease shareholders.",
+        "We cannot water down our safety standards just to meet the deadline."
+      ],
+      "exampleIt": "Il consiglio di amministrazione ha deciso di attenuare gli obiettivi ambientali per placare gli azionisti.",
+      "synonyms": [
+        "dilute",
+        "soften",
+        "mitigate"
+      ],
+      "collocations": [
+        "water down a proposal",
+        "water down legislation",
+        "water down requirements"
+      ],
+      "commonMistake": "Gli italiani spesso traducono letteralmente pensando a un liquido; ricorda che in inglese business si usa metaforicamente per indicare la riduzione di forza o severità.",
+      "cloze": "Management agreed to ____ the initial policy to avoid a backlash from the trade unions.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-04-4.mp3"
+    },
+    {
+      "id": "2026-12-04-5",
+      "word": "set back",
+      "category": "phrasal",
+      "ipa": "/sɛt bæk/",
+      "partOfSpeech": "phrasal verb",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Ritardare lo sviluppo di qualcosa, oppure costare una cifra elevata.",
+      "definitionEn": "To delay the progress of something, or to cost someone a lot of money.",
+      "examples": [
+        "The unexpected rain setback the construction project by two weeks.",
+        "That new luxury car must have set him back a fortune."
+      ],
+      "exampleIt": "La pioggia inaspettata ha ritardato il progetto di costruzione di due settimane.",
+      "synonyms": [
+        "delay",
+        "hinder",
+        "cost"
+      ],
+      "collocations": [
+        "set back a project",
+        "set back significantly",
+        "set someone back"
+      ],
+      "commonMistake": "Confondere il phrasal verb 'to set back' (ritardare/costare) con il sostantivo unito 'setback' (contrattempo).",
+      "cloze": "Technical issues are likely to ____ the launch date by at least a month.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-04-5.mp3"
+    }
+  ]
+}

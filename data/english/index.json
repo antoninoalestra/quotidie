@@ -1,6 +1,23 @@
 {
   "days": [
     {
+      "date": "2026-12-04",
+      "words": [
+        "oversight",
+        "contentious",
+        "bandwidth",
+        "water down",
+        "set back"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "C1",
+        "C1",
+        "B2"
+      ]
+    },
+    {
       "date": "2026-12-03",
       "words": [
         "tangible",
@@ -392,5 +409,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-03T02:20:54.088Z"
+  "updatedAt": "2026-12-04T02:43:22.840Z"
 }

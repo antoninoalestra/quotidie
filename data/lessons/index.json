@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-04",
+      "title": "La luce incurvata: quando l'eclissi del 1919 riscrisse la gravità",
+      "category": "Astronomia",
+      "categoryId": "astronomia",
+      "minutes": 4,
+      "hook": "Può un raggio di luce viaggiare dritto ed essere comunque costretto a curvare? La risposta ha cambiato per sempre il nostro modo di guardare il cielo.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-03",
       "title": "La tassa sulle finestre: quando lo Stato oscurò le case",
       "category": "Macroeconomia",
