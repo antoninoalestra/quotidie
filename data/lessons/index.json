@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-05",
+      "title": "La danza invisibile: il mistero dell'effetto Leidenfrost",
+      "category": "Fisica",
+      "categoryId": "fisica",
+      "minutes": 3,
+      "hook": "Avete mai osservato una goccia d'acqua scivolare su una piastra rovente come se stesse levitando? Dietro questo fenomeno apparentemente magico si cela un sofisticato gioco di termodinamica.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-04",
       "title": "La luce incurvata: quando l'eclissi del 1919 riscrisse la gravità",
       "category": "Astronomia",

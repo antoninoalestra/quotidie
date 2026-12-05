@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-05",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-05T04:32:43.992Z",
+  "words": [
+    {
+      "id": "2026-12-05-1",
+      "word": "trenchant",
+      "category": "general",
+      "ipa": "/ˈtrentʃənt/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Incisivo, caustico, tagliente (riferito a critiche, giudizi o analisi).",
+      "definitionEn": "Vigorous or incisive in expression or style, especially in criticism.",
+      "examples": [
+        "The journalist delivered a trenchant critique of government policy.",
+        "Her trenchant remarks left the board members with much to consider."
+      ],
+      "exampleIt": "Il giornalista ha pronunciato una critica incisiva sulla politica governativa.",
+      "synonyms": [
+        "incisive",
+        "piercing",
+        "cutting"
+      ],
+      "collocations": [
+        "trenchant criticism",
+        "trenchant analysis",
+        "trenchant remarks"
+      ],
+      "commonMistake": "Gli italiani tendono a confonderlo con 'tranchant' francese, ma in inglese si pronuncia in modo diverso e si usa soprattutto per giudizi penetranti.",
+      "cloze": "His ____ commentary on the current economic crisis sparked a massive public debate.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-05-1.mp3"
+    },
+    {
+      "id": "2026-12-05-2",
+      "word": "surmise",
+      "category": "general",
+      "ipa": "/səˈmaɪz/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Supporre, dedurre, ipotizzare senza prove certe.",
+      "definitionEn": "Suppose that something is true without having evidence to confirm it.",
+      "examples": [
+        "From his hesitant tone, I could surmise that he was hiding something.",
+        "Detectives can only surmise what happened before they arrived at the crime scene."
+      ],
+      "exampleIt": "Dal suo tono esitante, potevo dedurre che stesse nascondendo qualcosa.",
+      "synonyms": [
+        "deduce",
+        "infer",
+        "guess"
+      ],
+      "collocations": [
+        "correctly surmise",
+        "surmise that",
+        "leave to surmise"
+      ],
+      "commonMistake": "Non va confuso con il sostantivo 'summary' (riassunto); 'surmise' è un verbo formale per indicare un'ipotesi basata su indizi.",
+      "cloze": "We can only ____ the motives behind his sudden resignation based on office gossip.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-05-2.mp3"
+    },
+    {
+      "id": "2026-12-05-3",
+      "word": "turnover",
+      "category": "business",
+      "ipa": "/ˈtɜːnəʊvə/",
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Fatturato oppure ricambio di personale (rotazione).",
+      "definitionEn": "The amount of money taken by a business in a particular period, or the rate at which employees leave.",
+      "examples": [
+        "The company reported an annual turnover of fifty million pounds.",
+        "High staff turnover can be a sign of poor management and low morale."
+      ],
+      "exampleIt": "L'azienda ha registrato un fatturato annuo di cinquanta milioni di sterline.",
+      "synonyms": [
+        "revenue",
+        "sales",
+        "staff attrition"
+      ],
+      "collocations": [
+        "annual turnover",
+        "high staff turnover",
+        "sales turnover"
+      ],
+      "commonMistake": "In italiano 'fatturato' si traduce con turnover solo nel Regno Unito, mentre negli Stati Uniti si usa più spesso 'revenue'. Attento a non confonderlo con il profitto netto.",
+      "cloze": "To reduce employee ____, the HR department introduced a more flexible remote-working policy.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-05-3.mp3"
+    },
+    {
+      "id": "2026-12-05-4",
+      "word": "stakeholder",
+      "category": "business",
+      "ipa": "/ˈsteɪk.həʊl.dər/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Portatore di interesse, chiunque sia coinvolto o interessato in un'azienda o progetto.",
+      "definitionEn": "A person with an interest or concern in something, especially a business.",
+      "examples": [
+        "We need to present our sustainability report to all key stakeholders next week.",
+        "Balancing the expectations of various stakeholders can be a complex challenge for managers."
+      ],
+      "exampleIt": "Dobbiamo presentare il nostro rapporto di sostenibilità a tutti i principali portatori di interesse la prossima settimana.",
+      "synonyms": [
+        "interested party",
+        "involved party"
+      ],
+      "collocations": [
+        "key stakeholder",
+        "stakeholder engagement",
+        "stakeholder management"
+      ],
+      "commonMistake": "Attenzione a non confonderlo con 'shareholder', che indica specificamente un azionista o socio di una società.",
+      "cloze": "Effective communication with every ____ is crucial for the success of the merger.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-05-4.mp3"
+    },
+    {
+      "id": "2026-12-05-5",
+      "word": "wind down",
+      "category": "phrasal",
+      "ipa": "/wɪnd daʊn/",
+      "partOfSpeech": "phrasal verb",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Rilassarsi dopo lo stress o chiudere gradualmente un'attività.",
+      "definitionEn": "Relax after a period of work or excitement, or gradually close down a business.",
+      "examples": [
+        "I usually listen to classical music in the evening to wind down after a long day.",
+        "The factory will wind down its operations over the next six months before closing permanently."
+      ],
+      "exampleIt": "Di solito ascolto musica classica la sera per rilassarmi dopo una lunga giornata.",
+      "synonyms": [
+        "relax",
+        "unwind",
+        "phase out"
+      ],
+      "collocations": [
+        "wind down operations",
+        "help to wind down",
+        "wind down after work"
+      ],
+      "commonMistake": "Gli studenti confondono spesso 'wind down' (rilassarsi o chiudere gradualmente) con 'wound up' (agitato o nervoso).",
+      "cloze": "After the intense quarterly review meeting, I took a long walk to ____.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-05-5.mp3"
+    }
+  ]
+}

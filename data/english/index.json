@@ -1,6 +1,23 @@
 {
   "days": [
     {
+      "date": "2026-12-05",
+      "words": [
+        "trenchant",
+        "surmise",
+        "turnover",
+        "stakeholder",
+        "wind down"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "B2",
+        "C1",
+        "B2"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "words": [
         "oversight",
@@ -409,5 +426,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T02:43:22.840Z"
+  "updatedAt": "2026-12-05T04:32:43.992Z"
 }
