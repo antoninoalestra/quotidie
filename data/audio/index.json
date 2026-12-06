@@ -1,13 +1,13 @@
 {
   "files": {
     "lesson-latest.mp3": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "kind": "lesson",
       "engine": "edge-tts",
       "voice": "it-IT-GiuseppeMultilingualNeural",
-      "seconds": 174,
+      "seconds": 273,
       "rewritten": true,
-      "generatedAt": "2026-12-05T04:33:45.131Z"
+      "generatedAt": "2026-12-06T04:07:42.061Z"
     },
     "news-latest.mp3": {
       "date": "2026-12-02",
@@ -17,24 +17,6 @@
       "seconds": 643,
       "rewritten": true,
       "generatedAt": "2026-12-01T23:22:32.980Z"
-    },
-    "news-2026-11-27.mp3": {
-      "date": "2026-11-27",
-      "kind": "news",
-      "engine": "edge-tts",
-      "voice": "it-IT-GiuseppeMultilingualNeural",
-      "seconds": 878,
-      "rewritten": true,
-      "generatedAt": "2026-11-27T05:19:18.077Z"
-    },
-    "lesson-2026-11-27.mp3": {
-      "date": "2026-11-27",
-      "kind": "lesson",
-      "engine": "edge-tts",
-      "voice": "it-IT-GiuseppeMultilingualNeural",
-      "seconds": 369,
-      "rewritten": true,
-      "generatedAt": "2026-11-27T05:22:26.740Z"
     },
     "news-2026-11-28.mp3": {
       "date": "2026-11-28",
@@ -152,7 +134,16 @@
       "seconds": 174,
       "rewritten": true,
       "generatedAt": "2026-12-05T04:33:45.131Z"
+    },
+    "lesson-2026-12-06.mp3": {
+      "date": "2026-12-06",
+      "kind": "lesson",
+      "engine": "edge-tts",
+      "voice": "it-IT-GiuseppeMultilingualNeural",
+      "seconds": 273,
+      "rewritten": true,
+      "generatedAt": "2026-12-06T04:07:42.061Z"
     }
   },
-  "updatedAt": "2026-12-05T04:33:45.131Z"
+  "updatedAt": "2026-12-06T04:07:42.061Z"
 }
