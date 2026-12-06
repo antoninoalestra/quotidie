@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-06",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-06T04:06:04.143Z",
+  "words": [
+    {
+      "id": "2026-12-06-1",
+      "word": "detrimental",
+      "category": "general",
+      "ipa": "/ˌdetrɪˈmentl/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Nocivo, pregiudizievole, che causa danno o svantaggio a qualcuno o qualcosa.",
+      "definitionEn": "Tending to cause harm or damage to someone or something.",
+      "examples": [
+        "Excessive screen time can have a detrimental effect on children's sleep patterns.",
+        "The new environmental regulations were implemented to prevent detrimental impacts on local wildlife."
+      ],
+      "exampleIt": "Un tempo di schermo eccessivo può avere un effetto nocivo sui modelli di sonno dei bambini.",
+      "synonyms": [
+        "harmful",
+        "damaging",
+        "deleterious"
+      ],
+      "collocations": [
+        "detrimental effect",
+        "detrimental impact",
+        "prove detrimental"
+      ],
+      "commonMistake": "Gli italiani spesso usano 'detrimental' come falso amico per indicare qualcosa di detritico o sporco, mentre significa esclusivamente dannoso o nocivo.",
+      "cloze": "Smoking has a clearly ____ effect on both physical fitness and long-term health.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-06-1.mp3"
+    },
+    {
+      "id": "2026-12-06-2",
+      "word": "perceive",
+      "category": "general",
+      "ipa": "/pəˈsiːv/",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Percepire, considerare, intuire o rendersi conto di qualcosa attraverso i sensi o la mente.",
+      "definitionEn": "To become aware or conscious of something; to regard or understand in a specific way.",
+      "examples": [
+        "She didn't perceive any danger in walking home alone late at night.",
+        "Successful leaders must understand how their actions are perceived by the rest of the team."
+      ],
+      "exampleIt": "Non ha percepito alcun pericolo nel tornare a casa a piedi da sola a tarda notte.",
+      "synonyms": [
+        "discern",
+        "notice",
+        "view"
+      ],
+      "collocations": [
+        "perceive a threat",
+        "perceive a difference",
+        "widely perceived"
+      ],
+      "commonMistake": "Attenzione a non confonderlo con 'receive' (ricevere) nella pronuncia e nella scrittura; 'perceive' ha la 'p' iniziale.",
+      "cloze": "Many employees ____ remote work as a valuable benefit rather than a mere convenience.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-06-2.mp3"
+    },
+    {
+      "id": "2026-12-06-3",
+      "word": "scale back",
+      "category": "phrasal",
+      "ipa": "/skeɪl bæk/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Ridimensionare, ridurre le dimensioni, la portata o la spesa di qualcosa.",
+      "definitionEn": "To make something smaller in size, amount, or production.",
+      "examples": [
+        "Due to unexpected budget cuts, we had to scale back our marketing campaign.",
+        "The airline decided to scale back its international flights during the off-season."
+      ],
+      "exampleIt": "A causa di tagli di budget inattesi, abbiamo dovuto ridimensionare la nostra campagna di marketing.",
+      "synonyms": [
+        "reduce",
+        "downscale",
+        "cut back"
+      ],
+      "collocations": [
+        "scale back operations",
+        "scale back production",
+        "scale back plans"
+      ],
+      "commonMistake": "Spesso si usa 'scale down' in modo intercambiabile, ma 'scale back' è particolarmente comune quando si riducono piani finanziari o progetti aziendali.",
+      "cloze": "Management was forced to ____ its expansion plans due to unfavorable market conditions.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-06-3.mp3"
+    }
+  ]
+}

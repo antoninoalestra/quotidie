@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-06",
+      "title": "La mente nel silicio: quando l'intelligenza artificiale diventa biologica",
+      "category": "Dall'attualità",
+      "categoryId": "attualita",
+      "minutes": 3,
+      "hook": "La notizia secondo cui a Princeton si è iniziato a costruire computer utilizzando cellule cerebrali viventi segna una svolta epocale. Ma come cambia il futuro della tecnologia quando la materia grigia incontra i microchip?",
+      "kind": "news"
+    },
+    {
       "date": "2026-12-05",
       "title": "La danza invisibile: il mistero dell'effetto Leidenfrost",
       "category": "Fisica",
