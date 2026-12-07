@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-07",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-07T04:26:01.410Z",
+  "words": [
+    {
+      "id": "2026-12-07-1",
+      "word": "tangential",
+      "category": "general",
+      "ipa": "/tænˈdʒɛnʃəl/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Marginale, di importanza secondaria rispetto al punto principale.",
+      "definitionEn": "Relating to or only slightly connected with the matter at hand.",
+      "examples": [
+        "His comments during the meeting were interesting but ultimately tangential to our main goal.",
+        "We should avoid getting bogged down in tangential details."
+      ],
+      "exampleIt": "I suoi commenti durante la riunione erano interessanti ma in fin dei conti marginali rispetto al nostro obiettivo principale.",
+      "synonyms": [
+        "peripheral",
+        "extraneous",
+        "irrelevant"
+      ],
+      "collocations": [
+        "tangential issue",
+        "tangential information",
+        "tangential to"
+      ],
+      "commonMistake": "Gli italiani spesso usano 'tangential' pensando significhi 'tangenziale' nel senso stradale, dimenticando che in inglese indica ciò che è solo vagamente pertinente.",
+      "cloze": "Let us not waste time discussing ____ issues when the deadline is tomorrow.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-07-1.mp3"
+    },
+    {
+      "id": "2026-12-07-2",
+      "word": "recalcitrant",
+      "category": "general",
+      "ipa": "/rɪˈkælsɪtrənt/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Ricalcitrante, ribelle, che rifiuta di cooperare.",
+      "definitionEn": "Having an obstinately uncooperative attitude towards authority or discipline.",
+      "examples": [
+        "The management struggled to persuade the recalcitrant department to adopt the new software.",
+        "Dealing with recalcitrant suppliers requires a firm and professional negotiation strategy."
+      ],
+      "exampleIt": "La direzione ha faticato a persuadere il dipartimento ricalcitrante ad adottare il nuovo software.",
+      "synonyms": [
+        "obstinate",
+        "refractory",
+        "intractable"
+      ],
+      "collocations": [
+        "recalcitrant workforce",
+        "recalcitrant behavior",
+        "recalcitrant debtor"
+      ],
+      "commonMistake": "Non confondere con 'relic' o 'reluctant'. 'Recalcitrant' implica una resistenza attiva e testarda all'autorità, non semplice riluttanza.",
+      "cloze": "The government is taking legal action against ____ taxpayers.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-07-2.mp3"
+    },
+    {
+      "id": "2026-12-07-3",
+      "word": "lever",
+      "category": "business",
+      "ipa": "/ˈliːvə/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Sfruttare strategicamente risorse o vantaggi per ottenere un risultato.",
+      "definitionEn": "To use something to maximum advantage or exploit a resource effectively.",
+      "examples": [
+        "We can lever our existing customer base to promote the new product line.",
+        "The firm successfully levered its global network to secure the contract."
+      ],
+      "exampleIt": "Possiamo sfruttare strategicamente la nostra base di clienti esistente per promuovere la nuova linea di prodotti.",
+      "synonyms": [
+        "utilize",
+        "exploit",
+        "capitalize on"
+      ],
+      "collocations": [
+        "lever an advantage",
+        "lever assets",
+        "lever market position"
+      ],
+      "commonMistake": "Spesso gli italiani usano solo il sostantivo 'leverage' come verbo. Nel business britannico moderno, 'lever' è comunemente usato come verbo.",
+      "cloze": "Our objective is to ____ our technological edge to increase market share.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-07-3.mp3"
+    },
+    {
+      "id": "2026-12-07-4",
+      "word": "bank on",
+      "category": "phrasal",
+      "ipa": "/bæŋk ɒn/",
+      "partOfSpeech": "phrasal verb",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Contare su qualcuno o fare affidamento certo su qualcosa.",
+      "definitionEn": "To base your hopes on something or rely on someone completely.",
+      "examples": [
+        "You shouldn't bank on getting a bonus until the official figures are released.",
+        "We are banking on their support to pass the new policy."
+      ],
+      "exampleIt": "Non dovresti contare sull'ottenere un bonus finché non vengono pubblicati i dati ufficiali.",
+      "synonyms": [
+        "rely on",
+        "count on",
+        "depend upon"
+      ],
+      "collocations": [
+        "bank on success",
+        "don't bank on it",
+        "safely bank on"
+      ],
+      "commonMistake": "Tradurre letteralmente dall'italiano 'fare affidamento' usando 'make reliance' anziché il phrasal verb nativo 'bank on'.",
+      "cloze": "It might rain this afternoon, so do not ____ having the garden party outside.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-07-4.mp3"
+    }
+  ]
+}

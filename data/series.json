@@ -1,5 +1,35 @@
 {
-  "current": null,
+  "current": {
+    "id": "2026-12-07-la-farmacia-interna-come-il-corpo-cura-se-stesso",
+    "title": "La Farmacia Interna: Come il Corpo Cura Sé Stesso",
+    "intro": "Scopri i meccanismi biologici straordinari attraverso cui il corpo umano si difende, ripara i tessuti e guarisce autonomamente.",
+    "category": "Medicina e salute",
+    "categoryId": "medicina-e-salute",
+    "parts": [
+      {
+        "title": "La Guardia Invisibile",
+        "focus": "Comprendi le prime linee di difesa del sistema immunitario e come riconoscono gli agenti patogeni."
+      },
+      {
+        "title": "L'Architettura del Restauro",
+        "focus": "Esplora il processo di infiammazione acuta e come il corpo invia risorse per riparare i tessuti danneggiati."
+      },
+      {
+        "title": "Il Linguaggio dei Neurotrasmettitori",
+        "focus": "Scopri la connessione mente-corpo e come i segnali chimici influenzano la guarigione e la percezione del dolore."
+      },
+      {
+        "title": "La Memoria del Domani",
+        "focus": "Analizza come il sistema immunitario memorizza le minacce per proteggere l'organismo a lungo termine."
+      },
+      {
+        "title": "Ottimizzare la Self-Healing",
+        "focus": "Impara quali abitudini quotidiane potenziano concretamente i naturali processi di autorigenerazione del corpo."
+      }
+    ],
+    "done": 1,
+    "startedAt": "2026-12-07"
+  },
   "history": [
     {
       "id": "2026-11-18-l-effetto-farfalla-del-tuo-denaro",

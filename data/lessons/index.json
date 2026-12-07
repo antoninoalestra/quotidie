@@ -1,6 +1,21 @@
 {
   "lessons": [
     {
+      "date": "2026-12-07",
+      "title": "La Guardia Invisibile: Alla scoperta delle prime linee immunitarie",
+      "category": "Medicina e salute",
+      "categoryId": "medicina-e-salute",
+      "minutes": 3,
+      "hook": "Ogni secondo il nostro corpo respinge una moltitudine silenziosa di minacce invisibili, ma come fa una sentinella biologica a distinguere un nemico mortale da una cellula amica?",
+      "kind": "series",
+      "series": {
+        "id": "2026-12-07-la-farmacia-interna-come-il-corpo-cura-se-stesso",
+        "title": "La Farmacia Interna: Come il Corpo Cura Sé Stesso",
+        "part": 1,
+        "total": 5
+      }
+    },
+    {
       "date": "2026-12-06",
       "title": "La mente nel silicio: quando l'intelligenza artificiale diventa biologica",
       "category": "Dall'attualità",
