@@ -1,6 +1,21 @@
 {
   "lessons": [
     {
+      "date": "2026-12-08",
+      "title": "L'Architettura del Restauro: Come il Corpo Ripara i Tessuti",
+      "category": "Medicina e salute",
+      "categoryId": "medicina-e-salute",
+      "minutes": 4,
+      "hook": "Superata la prima linea di difesa descritta nella nostra esplorazione precedente, il corpo umano si trova di fronte a un compito ancora più complesso: ricostruire ciò che è andato distrutto. Quali meraviglie ingegneristiche si celano dietro a quello che comunemente chiamiamo semplice gonfiore?",
+      "kind": "series",
+      "series": {
+        "id": "2026-12-07-la-farmacia-interna-come-il-corpo-cura-se-stesso",
+        "title": "La Farmacia Interna: Come il Corpo Cura Sé Stesso",
+        "part": 2,
+        "total": 5
+      }
+    },
+    {
       "date": "2026-12-07",
       "title": "La Guardia Invisibile: Alla scoperta delle prime linee immunitarie",
       "category": "Medicina e salute",

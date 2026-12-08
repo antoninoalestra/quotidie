@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-08",
+      "words": [
+        "salient",
+        "turnaround",
+        "run out of steam"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "C1"
+      ]
+    },
+    {
       "date": "2026-12-07",
       "words": [
         "tangential",
@@ -454,5 +467,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T04:26:01.411Z"
+  "updatedAt": "2026-12-08T08:21:44.488Z"
 }

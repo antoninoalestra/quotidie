@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-08",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-08T08:21:44.487Z",
+  "words": [
+    {
+      "id": "2026-12-08-1",
+      "word": "salient",
+      "category": "general",
+      "ipa": "/ˈseɪliənt/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Saliente, di primaria importanza, particolarmente notevole.",
+      "definitionEn": "Most noticeable or important.",
+      "examples": [
+        "She summarised the salient points of the report in five minutes.",
+        "It is vital to focus on the salient features of the new proposal."
+      ],
+      "exampleIt": "Ha riassunto i punti salienti del rapporto in cinque minuti.",
+      "synonyms": [
+        "striking",
+        "prominent",
+        "main"
+      ],
+      "collocations": [
+        "salient feature",
+        "salient point",
+        "salient fact"
+      ],
+      "commonMistake": "Gli italiani spesso confondono 'salient' con l'italiano 'saliente' inteso come altezza, oppure usano 'salient' per indicare qualcosa di salato (che invece si dice 'salty').",
+      "cloze": "During the meeting, the director highlighted the ____ points of the strategy.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-08-1.mp3"
+    },
+    {
+      "id": "2026-12-08-2",
+      "word": "turnaround",
+      "category": "business",
+      "ipa": "/ˈtɜːnəraʊnd/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Inversione di tendenza finanziaria o tempo di consegna rapido.",
+      "definitionEn": "An abrupt or rapid change for the better, or the time taken to complete a process.",
+      "examples": [
+        "The new CEO managed a remarkable financial turnaround within eighteen months.",
+        "Our clients appreciate our fast turnaround time on all digital projects."
+      ],
+      "exampleIt": "Il nuovo amministratore delegato ha gestito una notevole inversione di tendenza finanziaria entro diciotto mesi.",
+      "synonyms": [
+        "recovery",
+        "about-face",
+        "processing time"
+      ],
+      "collocations": [
+        "financial turnaround",
+        "quick turnaround",
+        "turnaround strategy"
+      ],
+      "commonMistake": "Spesso gli italiani lo traducono letteralmente come 'giro attorno', confondendolo con verbi di movimento come turn around.",
+      "cloze": "We need a complete operational ____ if we want to survive this competitive market.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-08-2.mp3"
+    },
+    {
+      "id": "2026-12-08-3",
+      "word": "run out of steam",
+      "category": "phrasal",
+      "ipa": "/rʌn aʊt əv stiːm/",
+      "partOfSpeech": "idiom",
+      "level": "C1",
+      "register": "informale",
+      "meaningIt": "Perdere slancio, esaurire le energie o l'entusiasmo.",
+      "definitionEn": "To lose momentum, energy, or enthusiasm to continue doing something.",
+      "examples": [
+        "The housing market boom finally seemed to run out of steam last autumn.",
+        "After working continuously for ten hours, my creative energy began to run out of steam."
+      ],
+      "exampleIt": "Il boom del mercato immobiliare è finalmente sembrato perdere slancio lo scorso autunno.",
+      "synonyms": [
+        "lose momentum",
+        "fade",
+        "burn out"
+      ],
+      "collocations": [
+        "market run out of steam",
+        "economy run out of steam",
+        "campaign run out of steam"
+      ],
+      "commonMistake": "Gli italiani tendono a tradurre 'perdere vapore' letteralmente con 'lose steam', dimenticando che l'espressione corretta richiede il phrasal verb 'run out of'.",
+      "cloze": "The protest movement started with thousands of people, but it quickly began to ____.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-08-3.mp3"
+    }
+  ]
+}
