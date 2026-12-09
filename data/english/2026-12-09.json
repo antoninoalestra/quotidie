@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-09",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-09T07:50:12.340Z",
+  "words": [
+    {
+      "id": "2026-12-09-1",
+      "word": "unprecedented",
+      "category": "general",
+      "ipa": "/ʌnˈprɛsɪdɛntɪd/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Senza precedenti, mai visto prima nella storia.",
+      "definitionEn": "Never having happened or existed in the past.",
+      "examples": [
+        "The company experienced unprecedented growth during the pandemic.",
+        "We are facing challenges of an unprecedented scale this year."
+      ],
+      "exampleIt": "L'azienda ha registrato una crescita senza precedenti durante la pandemia.",
+      "synonyms": [
+        "unmatched",
+        "unrivalled",
+        "groundbreaking"
+      ],
+      "collocations": [
+        "unprecedented scale",
+        "unprecedented growth",
+        "unprecedented demand"
+      ],
+      "commonMistake": "Gli italiani spesso usano 'without precedent' come aggettivo attributivo, mentre in inglese l'aggettivo corretto è 'unprecedented'.",
+      "cloze": "The sudden closure of the borders created an ____ demand for flights.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-09-1.mp3"
+    },
+    {
+      "id": "2026-12-09-2",
+      "word": "nuanced",
+      "category": "general",
+      "ipa": "/ˈnjuːɑːnst/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Sfumato, ricco di dettagli e sottigliezze.",
+      "definitionEn": "Characterized by subtle shades of meaning or expression.",
+      "examples": [
+        "The journalist provided a deeply nuanced analysis of the political crisis.",
+        "We need a more nuanced approach to solving this complex social issue."
+      ],
+      "exampleIt": "Il giornalista ha fornito un'analisi profondamente sfumata della crisi politica.",
+      "synonyms": [
+        "subtle",
+        "multifaceted",
+        "refined"
+      ],
+      "collocations": [
+        "nuanced approach",
+        "nuanced understanding",
+        "nuanced argument"
+      ],
+      "commonMistake": "Attenzione alla pronuncia: l'accento cade sulla prima sillaba e il suono centrale è la 'u' lunga inglese.",
+      "cloze": "Her argument was far more ____ than the simplistic view presented in the media.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-09-2.mp3"
+    },
+    {
+      "id": "2026-12-09-3",
+      "word": "downsize",
+      "category": "business",
+      "ipa": "/ˈdaʊnsaɪz/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Ridurre le dimensioni di un'azienda licenziando personale per tagliare i costi.",
+      "definitionEn": "To make a company smaller by reducing the number of employees.",
+      "examples": [
+        "The corporation had to downsize its workforce due to falling revenues.",
+        "Many tech firms chose to downsize after the post-pandemic boom."
+      ],
+      "exampleIt": "La multinazionale ha dovuto ridurre il proprio organico a causa del calo dei ricavi.",
+      "synonyms": [
+        "reduce headcount",
+        "lay off",
+        "restructure"
+      ],
+      "collocations": [
+        "downsize operations",
+        "downsize the company",
+        "forced to downsize"
+      ],
+      "commonMistake": "Gli italiani spesso usano 'diminish' o 'decrease' per riferirsi al personale, ma per indicare il taglio di posti di lavoro si usa specificamente 'downsize'.",
+      "cloze": "Facing severe financial losses, the board decided to ____ the workforce by twenty percent.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-09-3.mp3"
+    },
+    {
+      "id": "2026-12-09-4",
+      "word": "catch up",
+      "category": "phrasal",
+      "ipa": "/kætʃ ʌp/",
+      "partOfSpeech": "phrasal verb",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Aggiornarsi con qualcuno o recuperare il tempo perduto.",
+      "definitionEn": "To talk to someone you have not seen for a while to find out what they have been doing.",
+      "examples": [
+        "Let's grab a coffee tomorrow and catch up on all the news.",
+        "It was great to catch up with old university friends at the reunion."
+      ],
+      "exampleIt": "Prendiamoci un caffè domani e aggiorniamoci su tutte le novità.",
+      "synonyms": [
+        "reconvene",
+        "reconnect",
+        "get up to speed"
+      ],
+      "collocations": [
+        "catch up with someone",
+        "catch up on news",
+        "fully catch up"
+      ],
+      "commonMistake": "Dimenticare la particella 'up' o confonderla con 'on' quando si parla di notizie o lavoro arretrato.",
+      "cloze": "I need to stay late at the office tonight to ____ on my backlog of emails.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-09-4.mp3"
+    }
+  ]
+}

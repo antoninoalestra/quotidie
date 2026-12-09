@@ -1,6 +1,21 @@
 {
   "days": [
     {
+      "date": "2026-12-09",
+      "words": [
+        "unprecedented",
+        "nuanced",
+        "downsize",
+        "catch up"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "C1",
+        "B2"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "words": [
         "salient",
@@ -467,5 +482,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T08:21:44.488Z"
+  "updatedAt": "2026-12-09T07:50:12.340Z"
 }

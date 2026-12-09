@@ -1,6 +1,21 @@
 {
   "lessons": [
     {
+      "date": "2026-12-09",
+      "title": "Il Linguaggio dei Neurotrasmettitori: La Chimica della Mente e del Corpo",
+      "category": "Medicina e salute",
+      "categoryId": "medicina-e-salute",
+      "minutes": 4,
+      "hook": "Dopo aver esplorato i cantieri biologici del restauro tissutale, ci addentriamo oggi nei circuiti invisibili che collegano istantaneamente ogni pensiero alla nostra percezione fisica. Come fa il cervello a tradurre un'emozione in un segnale di guarigione o di dolore?",
+      "kind": "series",
+      "series": {
+        "id": "2026-12-07-la-farmacia-interna-come-il-corpo-cura-se-stesso",
+        "title": "La Farmacia Interna: Come il Corpo Cura Sé Stesso",
+        "part": 3,
+        "total": 5
+      }
+    },
+    {
       "date": "2026-12-08",
       "title": "L'Architettura del Restauro: Come il Corpo Ripara i Tessuti",
       "category": "Medicina e salute",
