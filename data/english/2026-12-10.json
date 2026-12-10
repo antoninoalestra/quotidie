@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-10",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-10T18:08:34.623Z",
+  "words": [
+    {
+      "id": "2026-12-10-1",
+      "word": "perceptible",
+      "category": "general",
+      "ipa": "/pəˈseptəbl/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Percettibile, avvertibile, che si può notare chiaramente dai sensi o dall'intelletto.",
+      "definitionEn": "Able to be seen or noticed by a person's senses or mind.",
+      "examples": [
+        "There was a perceptible shift in the company's atmosphere after the announcement.",
+        "The temperature drop was barely perceptible at first."
+      ],
+      "exampleIt": "C'è stato un cambiamento percettibile nell'atmosfera dell'azienda dopo l'annuncio.",
+      "synonyms": [
+        "noticeable",
+        "discernible",
+        "detectable"
+      ],
+      "collocations": [
+        "perceptible change",
+        "perceptible difference",
+        "perceptible improvement"
+      ],
+      "commonMistake": "Spesso si usa 'perceptable' con la 'a', ma la grafia corretta in inglese ha la 'i' (perceptible).",
+      "cloze": "Even a small, ____ improvement in sales can boost overall morale.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-10-1.mp3"
+    },
+    {
+      "id": "2026-12-10-2",
+      "word": "touch base",
+      "category": "business",
+      "ipa": "/tʌtʃ beɪs/",
+      "partOfSpeech": "phrasal verb",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Mettersi in contatto con qualcuno per un breve aggiornamento.",
+      "definitionEn": "To make contact with someone briefly to discuss something or give an update.",
+      "examples": [
+        "Let's touch base next week once the initial survey results are ready.",
+        "I need to touch base with the marketing manager before the meeting starts."
+      ],
+      "exampleIt": "Mettiamoci in contatto la prossima settimana una volta che i risultati del sondaggio iniziale saranno pronti.",
+      "synonyms": [
+        "check in",
+        "connect",
+        "catch up"
+      ],
+      "collocations": [
+        "touch base with",
+        "quick touch base",
+        "touch base later"
+      ],
+      "commonMistake": "Gli italiani spesso dicono 'make touch base' o 'touch with', dimenticando che l'espressione corretta è 'touch base with' senza verbi ausiliari extra.",
+      "cloze": "I will ____ with you on Friday afternoon to see how the negotiation is progressing.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-10-2.mp3"
+    },
+    {
+      "id": "2026-12-10-3",
+      "word": "pan out",
+      "category": "phrasal",
+      "ipa": "/pæn aʊt/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Andare a finire, svilupparsi in un certo modo (spec. positivamente).",
+      "definitionEn": "To develop in a particular way or to have a successful result.",
+      "examples": [
+        "We are hoping our new business strategy will pan out well.",
+        "Her initial investment didn't pan out the way she expected."
+      ],
+      "exampleIt": "Speriamo che la nostra nuova strategia aziendale si sviluppi nel modo migliore.",
+      "synonyms": [
+        "work out",
+        "turn out",
+        "succeed"
+      ],
+      "collocations": [
+        "pan out well",
+        "things pan out",
+        "hopes pan out"
+      ],
+      "commonMistake": "Gli italiani tendono a usare 'happen' o 'finish' dimenticando questo phrasal verb molto comune nei contesti economici e informali.",
+      "cloze": "Let's wait and see how negotiations ____ before making any final decisions.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-10-3.mp3"
+    }
+  ]
+}
