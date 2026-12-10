@@ -1,6 +1,21 @@
 {
   "lessons": [
     {
+      "date": "2026-12-10",
+      "title": "La Memoria del Domani: Come il Sistema Immunitario Ricorda",
+      "category": "Medicina e salute",
+      "categoryId": "medicina-e-salute",
+      "minutes": 4,
+      "hook": "Se i neurotrasmettitori raccontano la storia del momento presente, il sistema immunitario scrive la storia dei nostri giorni passati e futuri. Come fa il nostro corpo a riconoscere un nemico già incontrato decenni prima?",
+      "kind": "series",
+      "series": {
+        "id": "2026-12-07-la-farmacia-interna-come-il-corpo-cura-se-stesso",
+        "title": "La Farmacia Interna: Come il Corpo Cura Sé Stesso",
+        "part": 4,
+        "total": 5
+      }
+    },
+    {
       "date": "2026-12-09",
       "title": "Il Linguaggio dei Neurotrasmettitori: La Chimica della Mente e del Corpo",
       "category": "Medicina e salute",
