@@ -1,6 +1,21 @@
 {
   "lessons": [
     {
+      "date": "2026-12-11",
+      "title": "La Sinfonia Finale: Mettere in Moto la Farmacia Interna",
+      "category": "Medicina e salute",
+      "categoryId": "medicina-e-salute",
+      "minutes": 3,
+      "hook": "Dopo aver esplorato i codici della memoria biologica e le alleanze chimiche del sistema nervoso, resta da sciogliere l'enigma definitivo. Come possiamo trasformare queste meraviglie evolutive in una pratica quotidiana per risvegliare la nostra inesauribile capacità di autorigenerazione?",
+      "kind": "series",
+      "series": {
+        "id": "2026-12-07-la-farmacia-interna-come-il-corpo-cura-se-stesso",
+        "title": "La Farmacia Interna: Come il Corpo Cura Sé Stesso",
+        "part": 5,
+        "total": 5
+      }
+    },
+    {
       "date": "2026-12-10",
       "title": "La Memoria del Domani: Come il Sistema Immunitario Ricorda",
       "category": "Medicina e salute",

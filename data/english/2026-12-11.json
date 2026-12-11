@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-11",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-11T12:11:13.061Z",
+  "words": [
+    {
+      "id": "2026-12-11-1",
+      "word": "salutary",
+      "category": "general",
+      "ipa": "/ˈsæljʊtəri/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Salutare, istruttivo, benefico (spesso riferito a un'esperienza spiacevole che insegna qualcosa).",
+      "definitionEn": "Producing a beneficial effect, especially after a bad experience.",
+      "examples": [
+        "The recent financial crash served as a salutary reminder of the risks.",
+        "Experiencing failure can be a salutary lesson in humility."
+      ],
+      "exampleIt": "La recente crisi finanziaria è servita da salutare promemoria dei rischi.",
+      "synonyms": [
+        "beneficial",
+        "wholesome",
+        "instructive"
+      ],
+      "collocations": [
+        "salutary lesson",
+        "salutary reminder",
+        "salutary effect"
+      ],
+      "commonMistake": "Non confundere con 'sanitary' (sanitario/igienico). 'Salutary' si riferisce a qualcosa che fa bene alla mente o alla condotta morale.",
+      "cloze": "The drop in sales proved to be a ____ warning for the management team.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-11-1.mp3"
+    },
+    {
+      "id": "2026-12-11-2",
+      "word": "perfunctory",
+      "category": "general",
+      "ipa": "/pəˈfʌŋktəri/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Superficiale, svogliato, fatto per obbligo.",
+      "definitionEn": "Carried out with a minimum of effort or reflection.",
+      "examples": [
+        "She gave the report a perfunctory glance before signing it.",
+        "His apology felt entirely perfunctory and insincere."
+      ],
+      "exampleIt": "Ha dato uno sguardo superficiale al rapporto prima di firmarlo.",
+      "synonyms": [
+        "cursory",
+        "superficial",
+        "desultory"
+      ],
+      "collocations": [
+        "perfunctory glance",
+        "perfunctory examination",
+        "perfunctory manner"
+      ],
+      "commonMistake": "Gli italiani tendono a tradurlo letteralmente con 'perfunctorio', ma in inglese moderno ha una connotazione più forte di mancanza di cura o interesse.",
+      "cloze": "He offered a ____ nod of acknowledgment and continued typing.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-11-2.mp3"
+    },
+    {
+      "id": "2026-12-11-3",
+      "word": "headcount",
+      "category": "business",
+      "ipa": "/ˈhɛdkaʊnt/",
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Numero di dipendenti, organico aziendale.",
+      "definitionEn": "The total number of people employed by a company.",
+      "examples": [
+        "The company had to freeze its headcount due to budget cuts.",
+        "We need to justify any increase in headcount for the next quarter."
+      ],
+      "exampleIt": "L'azienda ha dovuto congelare l'organico a causa dei tagli di budget.",
+      "synonyms": [
+        "staff level",
+        "workforce size",
+        "personnel count"
+      ],
+      "collocations": [
+        "headcount freeze",
+        "reduce headcount",
+        "headcount growth"
+      ],
+      "commonMistake": "Non usarlo come verbo. Non si dice 'to headcount', ma 'to reduce headcount' o 'to freeze headcount'.",
+      "cloze": "To cut operational costs, the CEO announced an immediate freeze on all ____.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-11-3.mp3"
+    },
+    {
+      "id": "2026-12-11-4",
+      "word": "headhunt",
+      "category": "business",
+      "ipa": "/ˈhɛd.hʌnt/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Cercare e assumere dirigenti o specialisti di alto livello da un'altra azienda.",
+      "definitionEn": "To persuade someone to leave their current job by offering them a more attractive position elsewhere.",
+      "examples": [
+        "She was headhunted by a multinational competitor after successfully launching the new product line.",
+        "The startup hired an agency to headhunt top engineers from Silicon Valley."
+      ],
+      "exampleIt": "È stata sottratta da un concorrente multinazionale dopo aver lanciato con successo la nuova linea di prodotti.",
+      "synonyms": [
+        "poach",
+        "recruitment",
+        "approach"
+      ],
+      "collocations": [
+        "headhunt talent",
+        "headhunt an executive",
+        "be headhunted by"
+      ],
+      "commonMistake": "Gli italiani spesso usano 'cacciare teste' letteralmente, ma 'headhunt' si riferisce esclusivamente alla ricerca di professionisti qualificati.",
+      "cloze": "The tech giant managed to ____ a senior director from their main rival.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-11-4.mp3"
+    },
+    {
+      "id": "2026-12-11-5",
+      "word": "branch out",
+      "category": "phrasal",
+      "ipa": "/brɑːntʃ aʊt/",
+      "partOfSpeech": "phrasal verb",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Diversificare, espandersi in nuovi settori.",
+      "definitionEn": "To start doing something different from your normal work or activities.",
+      "examples": [
+        "The software company decided to branch out into hardware manufacturing.",
+        "After years in retail, she wanted to branch out on her own."
+      ],
+      "exampleIt": "L'azienda di software ha deciso di diversificare la produzione entrando nel settore hardware.",
+      "synonyms": [
+        "diversify",
+        "expand",
+        "branch away"
+      ],
+      "collocations": [
+        "branch out into",
+        "branch out on your own"
+      ],
+      "commonMistake": "Dimenticare la preposizione 'into' quando si specifica il nuovo settore in cui ci si espande.",
+      "cloze": "To increase revenue, the firm plans to ____ into international markets next year.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-11-5.mp3"
+    }
+  ]
+}

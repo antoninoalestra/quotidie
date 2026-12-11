@@ -1,6 +1,23 @@
 {
   "days": [
     {
+      "date": "2026-12-11",
+      "words": [
+        "salutary",
+        "perfunctory",
+        "headcount",
+        "headhunt",
+        "branch out"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "B2",
+        "C1",
+        "B2"
+      ]
+    },
+    {
       "date": "2026-12-10",
       "words": [
         "perceptible",
@@ -495,5 +512,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T18:08:34.628Z"
+  "updatedAt": "2026-12-11T12:11:13.061Z"
 }
