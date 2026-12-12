@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-12",
+      "title": "La Lingua Sotterranea dei Forzati: L'Origine Segreta dello Slang Criminale",
+      "category": "Letteratura",
+      "categoryId": "letteratura",
+      "minutes": 4,
+      "hook": "Come hanno fatto i reietti e i fuorilegge della storia a costruire intere grammatiche clandestine sotto il naso dei carnefici? La risposta risiede nella più antica e raffinata delle arti di sopravvivenza: la creazione di un codice linguistico invisibile.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-11",
       "title": "La Sinfonia Finale: Mettere in Moto la Farmacia Interna",
       "category": "Medicina e salute",
