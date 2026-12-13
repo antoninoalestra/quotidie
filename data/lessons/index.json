@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-13",
+      "title": "Il Castello di Carte dei Microservizi e l'illusione della scalabilità infinita",
+      "category": "Architettura software",
+      "categoryId": "architettura-software",
+      "minutes": 4,
+      "hook": "Abbiamo davvero risolto i problemi dei vecchi monoliti o abbiamo solo sostituito la complessità del codice con la fragilità della rete?",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-12",
       "title": "La Lingua Sotterranea dei Forzati: L'Origine Segreta dello Slang Criminale",
       "category": "Letteratura",
