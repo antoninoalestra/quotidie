@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-14",
+      "title": "La tavolozza rubata: quando il blu oltremare valeva più dell'oro",
+      "category": "Storia dell'arte",
+      "categoryId": "storia-dell-arte",
+      "minutes": 3,
+      "hook": "Nel Rinascimento, un tubetto di colore poteva decidere la bancarotta di un artista o la santità di una figura sacra. Come poteva un semplice pigmento minerale valere più del metallo prezioso?",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-13",
       "title": "Il Castello di Carte dei Microservizi e l'illusione della scalabilità infinita",
       "category": "Architettura software",
