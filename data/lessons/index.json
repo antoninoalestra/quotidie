@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-15",
+      "title": "Il paradosso di gennaio e l'illusione dell'efficienza dei mercati",
+      "category": "Mercati finanziari",
+      "categoryId": "mercati-finanziari",
+      "minutes": 3,
+      "hook": "Se i mercati finanziari fossero davvero perfetti e razionali, nessuno potrebbe battere costantemente la media. Eppure, ogni anno, il calendario sembra smentire la matematica di Wall Street.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-14",
       "title": "La tavolozza rubata: quando il blu oltremare valeva più dell'oro",
       "category": "Storia dell'arte",
