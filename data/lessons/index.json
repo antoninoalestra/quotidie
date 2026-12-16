@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-16",
+      "title": "La griglia invisibile di Jan Tschichold: ordine contro il caos",
+      "category": "Design",
+      "categoryId": "design",
+      "minutes": 4,
+      "hook": "Come può un rifugiato in fuga dalla Germania nazista trasformare per sempre il modo in cui guardiamo ogni pagina stampata? La risposta risiede in una proporzione matematica antica quanto l'architettura sacra.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-15",
       "title": "Il paradosso di gennaio e l'illusione dell'efficienza dei mercati",
       "category": "Mercati finanziari",
