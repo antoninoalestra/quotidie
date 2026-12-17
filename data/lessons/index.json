@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-17",
+      "title": "Il paradosso del successo: perché i migliori si sentono falsi",
+      "category": "Psicologia",
+      "categoryId": "psicologia",
+      "minutes": 3,
+      "hook": "Vi è mai capitato di guardarvi intorno in una stanza piena di riconoscimenti e pensare che, prima o poi, qualcuno si accorgerà che state fingendo? Curiosamente, più una persona eccelle, più questa sensazione tende a farsi strada nella sua mente.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-16",
       "title": "La griglia invisibile di Jan Tschichold: ordine contro il caos",
       "category": "Design",
