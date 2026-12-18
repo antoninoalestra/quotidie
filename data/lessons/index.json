@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-18",
+      "title": "La semplicità come misura del sapere: la Tecnica di Feynman",
+      "category": "Produttività e metodo",
+      "categoryId": "produttivita-e-metodo",
+      "minutes": 3,
+      "hook": "Credi di aver capito davvero un argomento complesso? Prova a spiegarlo a un bambino di otto anni senza usare paroloni e scoprirai immediatamente dove vacilla la tua conoscenza.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-17",
       "title": "Il paradosso del successo: perché i migliori si sentono falsi",
       "category": "Psicologia",

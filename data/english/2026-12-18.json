@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-18",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-18T02:29:54.570Z",
+  "words": [
+    {
+      "id": "2026-12-18-1",
+      "word": "facile",
+      "category": "general",
+      "ipa": "/ˈfæsaɪl/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Superficiale, semplicistico (riferito a idee o argomenti).",
+      "definitionEn": "Appearing neat and comprehensive only by ignoring the complexities of an issue.",
+      "examples": [
+        "We must avoid facile solutions to such a deeply complex economic crisis.",
+        "His speech offered facile answers to very difficult political questions."
+      ],
+      "exampleIt": "Dobbiamo evitare soluzioni semplicistiche a una crisi economica così profondamente complessa.",
+      "synonyms": [
+        "superficial",
+        "oversimplified",
+        "simplistic"
+      ],
+      "collocations": [
+        "facile solution",
+        "facile answer",
+        "facile assumption"
+      ],
+      "commonMistake": "Confusione con l'italiano 'facile' (easy). In inglese formale, 'facile' descrive un argomento o una spiegazione che è troppo superficiale e ignora le difficoltà reali.",
+      "cloze": "It is tempting to accept ____ explanations, but the root cause of the problem is far more intricate.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-18-1.mp3"
+    },
+    {
+      "id": "2026-12-18-2",
+      "word": "friction",
+      "category": "business",
+      "ipa": "/ˈfrɪkʃn/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Attrito, tensione o difficoltà nei rapporti lavorativi o nei processi.",
+      "definitionEn": "Conflict or animosity caused by a clash of opinions, or unnecessary obstacles in a process.",
+      "examples": [
+        "We need to reduce friction in the checkout process to improve sales.",
+        "There has been some friction between the marketing and sales departments lately."
+      ],
+      "exampleIt": "Dobbiamo ridurre gli ostacoli nel processo di pagamento per migliorare le vendite.",
+      "synonyms": [
+        "conflict",
+        "tension",
+        "阻碍"
+      ],
+      "collocations": [
+        "reduce friction",
+        "customer friction",
+        "cause friction"
+      ],
+      "commonMistake": "Si tende a pensare solo al significato fisico di attrito, dimenticando che in ambito business indica ostacoli o tensioni relazionali.",
+      "cloze": "Our main goal this quarter is to remove any remaining ____ in the user registration journey.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-18-2.mp3"
+    },
+    {
+      "id": "2026-12-18-3",
+      "word": "step up",
+      "category": "phrasal",
+      "ipa": "/stɛp ʌp/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Farsi avanti, intensificare gli sforzi o assumersi maggiori responsabilità.",
+      "definitionEn": "To increase the amount, speed, or intensity of something, or to take responsibility.",
+      "examples": [
+        "The management team needs to step up their game if we want to meet the targets.",
+        "When the project manager fell ill, Sarah stepped up to lead the team."
+      ],
+      "exampleIt": "Il team di gestione deve intensificare gli sforzi se vogliamo raggiungere gli obiettivi.",
+      "synonyms": [
+        "increase",
+        "intensify",
+        "take charge"
+      ],
+      "collocations": [
+        "step up production",
+        "step up efforts",
+        "step up to the plate"
+      ],
+      "commonMistake": "Spesso si dimentica la particella 'up' o si usa 'step forward' che, pur essendo corretto, ha meno sfumatura di intensificazione.",
+      "cloze": "With our competitors launching new products, we have to ____ our marketing efforts immediately.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-18-3.mp3"
+    }
+  ]
+}

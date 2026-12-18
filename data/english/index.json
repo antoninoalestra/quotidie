@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-18",
+      "words": [
+        "facile",
+        "friction",
+        "step up"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "C1"
+      ]
+    },
+    {
       "date": "2026-12-11",
       "words": [
         "salutary",
@@ -512,5 +525,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T12:11:13.061Z"
+  "updatedAt": "2026-12-18T02:29:54.570Z"
 }
