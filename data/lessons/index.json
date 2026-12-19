@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-19",
+      "title": "La tempesta preziosa: quando i cieli di Nettuno e Urano piovono diamanti",
+      "category": "Astronomia",
+      "categoryId": "astronomia",
+      "minutes": 4,
+      "hook": "Immaginate un mondo dove il cielo non regala acqua, ma gemme scintillanti. Quale alchimia cosmica trasforma i gas invisibili dei giganti di ghiaccio in una pioggia di diamanti?",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-18",
       "title": "La semplicità come misura del sapere: la Tecnica di Feynman",
       "category": "Produttività e metodo",
