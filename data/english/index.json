@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-19",
+      "words": [
+        "tethered",
+        "ramp up",
+        "hammer out"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "C1"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "words": [
         "facile",
@@ -525,5 +538,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T02:29:54.570Z"
+  "updatedAt": "2026-12-19T06:41:37.313Z"
 }

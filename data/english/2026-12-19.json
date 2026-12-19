@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-19",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-19T06:41:37.307Z",
+  "words": [
+    {
+      "id": "2026-12-19-1",
+      "word": "tethered",
+      "category": "general",
+      "ipa": "/ˈteðəd/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Legato, vincolato (spesso metaforicamente a un dispositivo o a una situazione)",
+      "definitionEn": "Connected or tied to something, often used metaphorically to describe constant connection to technology.",
+      "examples": [
+        "Modern professionals often feel tethered to their smartphones outside working hours.",
+        "She felt tethered by her obligations and yearned for a spontaneous trip."
+      ],
+      "exampleIt": "I professionisti moderni spesso si sentono legati ai loro smartphone al di fuori dell'orario di lavoro.",
+      "synonyms": [
+        "chained",
+        "bound",
+        "tied"
+      ],
+      "collocations": [
+        "tethered to a desk",
+        "tethered to a device"
+      ],
+      "commonMistake": "Gli italiani tendono a usare solo 'tied', dimenticando che 'tethered' è perfetto per descrivere il legame digitale con i dispositivi.",
+      "cloze": "Many remote workers refuse to be constantly ____ to their corporate laptops during the weekend.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-19-1.mp3"
+    },
+    {
+      "id": "2026-12-19-2",
+      "word": "ramp up",
+      "category": "business",
+      "ipa": "/ræmp ʌp/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Incrementare, aumentare la produzione o le attività.",
+      "definitionEn": "To increase the speed, amount, or strength of something.",
+      "examples": [
+        "The company plans to ramp up production ahead of the Christmas season.",
+        "We must ramp up our marketing efforts to stay ahead of competitors."
+      ],
+      "exampleIt": "L'azienda prevede di incrementare la produzione in vista della stagione natalizia.",
+      "synonyms": [
+        "scale up",
+        "boost",
+        "step up"
+      ],
+      "collocations": [
+        "ramp up production",
+        "ramp up efforts",
+        "ramp up output"
+      ],
+      "commonMistake": "Spesso gli studenti usano solo 'increase', perdendo l'efficacia dinamica di questo phrasal verb molto comune nel business inglese.",
+      "cloze": "To meet the surging demand, the factory had to ____ its manufacturing capacity.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-19-2.mp3"
+    },
+    {
+      "id": "2026-12-19-3",
+      "word": "hammer out",
+      "category": "phrasal",
+      "ipa": "/ˌhæmər ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Mettere a punto, concordare faticosamente dopo lunghe trattative",
+      "definitionEn": "To produce an agreement or plan by discussing things for a long time.",
+      "examples": [
+        "After hours of intense debate, the partners managed to hammer out a new contract.",
+        "We need to hammer out the details of the partnership before signing."
+      ],
+      "exampleIt": "Dopo ore di intenso dibattito, i soci sono riusciti a concordare un nuovo contratto.",
+      "synonyms": [
+        "negotiate",
+        "work out",
+        "iron out"
+      ],
+      "collocations": [
+        "hammer out an agreement",
+        "hammer out a deal"
+      ],
+      "commonMistake": "Tradurre letteralmente 'martellare fuori' invece di comprendere che indica il raggiungimento faticoso di un accordo.",
+      "cloze": "The legal teams stayed up all night trying to ____ the final terms of the merger.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-19-3.mp3"
+    }
+  ]
+}
