@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-20",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-20T02:04:59.751Z",
+  "words": [
+    {
+      "id": "2026-12-20-1",
+      "word": "catalyst",
+      "category": "general",
+      "ipa": "/ˈkætəlɪst/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Un catalizzatore, ovvero un fattore che accelera o provoca un cambiamento importante.",
+      "definitionEn": "A person or thing that precipitates an event or causes a significant change.",
+      "examples": [
+        "The recent public scandal acted as a catalyst for sweeping political reform.",
+        "Technological innovation can serve as a catalyst for economic growth."
+      ],
+      "exampleIt": "Il recente scandale pubblico ha fatto da catalizzatore per una profonda riforma politica.",
+      "synonyms": [
+        "stimulus",
+        "spark",
+        "trigger"
+      ],
+      "collocations": [
+        "act as a catalyst",
+        "catalyst for change",
+        "main catalyst"
+      ],
+      "commonMistake": "Gli italiani spesso usano 'catalyst' solo in chimica, dimenticando che in inglese si usa spessissimo in senso figurato per eventi o persone.",
+      "cloze": "The tragic accident served as a ____ for a complete overhaul of workplace safety regulations.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-20-1.mp3"
+    },
+    {
+      "id": "2026-12-20-2",
+      "word": "detract",
+      "category": "general",
+      "ipa": "/dɪˈtrækt/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Sminuire, svalutare, togliere valore o pregio a qualcosa.",
+      "definitionEn": "To diminish the worth or value of something.",
+      "examples": [
+        "Minor spelling mistakes do not detract from the overall quality of the report.",
+        "The heavy rain did nothing to detract from the beauty of the wedding venue."
+      ],
+      "exampleIt": "Piccoli errori di ortografia non sminuiscono la qualità generale del rapporto.",
+      "synonyms": [
+        "diminish",
+        "take away from",
+        "impair"
+      ],
+      "collocations": [
+        "detract from",
+        "detract value",
+        "detract from the quality"
+      ],
+      "commonMistake": "Attenzione a non confonderlo con 'distract' (distrarre). Si usa sempre seguito dalla preposizione 'from'.",
+      "cloze": "Although the ending was slightly rushed, it does not ____ from the brilliance of the film.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-20-2.mp3"
+    },
+    {
+      "id": "2026-12-20-3",
+      "word": "remediate",
+      "category": "business",
+      "ipa": "/rɪˈmiːdieɪt/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Riparare, correggere o porre rimedio a un problema o errore.",
+      "definitionEn": "To remedy, correct, or reverse a fault, problem, or environmental damage.",
+      "examples": [
+        "The IT department worked overnight to remediate the security vulnerability.",
+        "We need to remediate these financial discrepancies before the external audit begins."
+      ],
+      "exampleIt": "Il reparto IT ha lavorato tutta la notte per correggere la vulnerabilità di sicurezza.",
+      "synonyms": [
+        "rectify",
+        "resolve",
+        "address"
+      ],
+      "collocations": [
+        "remediate a flaw",
+        "remediate an issue",
+        "promptly remediate"
+      ],
+      "commonMistake": "Spesso gli italiani usano 'remediate' come sinonimo generico di 'remedy' come sostantivo, dimenticando che 'remediate' è un verbo formale molto usato nei contesti tecnici, legali e aziendali.",
+      "cloze": "Once the bugs are identified, the development team will need to ____ them immediately.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-20-3.mp3"
+    },
+    {
+      "id": "2026-12-20-4",
+      "word": "carry out",
+      "category": "phrasal",
+      "ipa": "/ˈkæri aʊt/",
+      "partOfSpeech": "phrasal verb",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Portare a termine, eseguire un compito, uno studio o un ordine.",
+      "definitionEn": "To perform or complete a task, instruction, or piece of research.",
+      "examples": [
+        "The police are carrying out an investigation into the company's financial records.",
+        "It is essential to carry out the instructions precisely as stated in the manual."
+      ],
+      "exampleIt": "La polizia sta conducendo un'indagine sui registri finanziari dell'azienda.",
+      "synonyms": [
+        "execute",
+        "conduct",
+        "implement"
+      ],
+      "collocations": [
+        "carry out research",
+        "carry out an order",
+        "carry out a task"
+      ],
+      "commonMistake": "Gli italiani tendono a dire 'make an investigation' o 'do a research', mentre con i compiti, gli esperimenti e le ricerche si usa sempre 'carry out'.",
+      "cloze": "Before launching the product, we must ____ thorough market research to understand consumer demand.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-20-4.mp3"
+    }
+  ]
+}

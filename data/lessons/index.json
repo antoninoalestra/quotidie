@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-20",
+      "title": "Il diario di bordo di Magellano e la globalizzazione dei sapori",
+      "category": "Storia",
+      "categoryId": "storia",
+      "minutes": 3,
+      "hook": "Come ha fatto un viaggio del Cinquecento a cambiare per sempre il modo in cui condiamo i nostri piatti? Esploriamo i registri segreti che svelano la cucina globale ante litteram.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-19",
       "title": "La tempesta preziosa: quando i cieli di Nettuno e Urano piovono diamanti",
       "category": "Astronomia",
