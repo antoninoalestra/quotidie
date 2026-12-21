@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-21",
+      "title": "La Terza Natura: Come Cicerone ha anticipato l'Antropocene",
+      "category": "Filosofia",
+      "categoryId": "filosofia",
+      "minutes": 4,
+      "hook": "Viviamo in un mondo interamente artificiale, circondati da cemento, algoritmi e silicio, convinti che sia un'invenzione moderna. Eppure, duemila anni fa, un filosofo romano aveva già compreso che l'uomo non abita più la Terra, ma una sua stessa creazione.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-20",
       "title": "Il diario di bordo di Magellano e la globalizzazione dei sapori",
       "category": "Storia",

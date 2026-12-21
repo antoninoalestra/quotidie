@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-21T02:16:12.141Z",
+  "words": [
+    {
+      "id": "2026-12-21-1",
+      "word": "headroom",
+      "category": "business",
+      "ipa": "/ˈhedruːm/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Margine di manovra, spazio di crescita finanziaria o operativa.",
+      "definitionEn": "The amount of space or time available for something to happen or change.",
+      "examples": [
+        "Our profit margins are good, but there is still plenty of headroom for expansion.",
+        "We need more financial headroom before we launch the new product."
+      ],
+      "exampleIt": "I nostri margini di profitto sono buoni, ma c'è ancora ampio margine di manovra per l'espansione.",
+      "synonyms": [
+        "latitude",
+        "margin",
+        "scope"
+      ],
+      "collocations": [
+        "financial headroom",
+        "provide headroom",
+        "growth headroom"
+      ],
+      "commonMistake": "Molti italiani traducono letteralmente 'altezza della testa' o pensano significhi solo spazio fisico, ignorando l'uso finanziario e strategico.",
+      "cloze": "The budget cuts give us some much-needed ____ to weather the upcoming market downturn.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-21-1.mp3"
+    },
+    {
+      "id": "2026-12-21-2",
+      "word": "bottom line",
+      "category": "business",
+      "ipa": "/ˌbɒtəm ˈlaɪn/",
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Il risultato netto, l'utile finale o il punto cruciale.",
+      "definitionEn": "The final total of a profit and loss statement, or the most important factor.",
+      "examples": [
+        "New marketing strategies improved the company's bottom line significantly.",
+        "The bottom line is that we need to reduce operational costs immediately."
+      ],
+      "exampleIt": "Le nuove strategie di marketing hanno migliorato notevolmente il risultato netto dell'azienda.",
+      "synonyms": [
+        "net income",
+        "core issue",
+        "gist"
+      ],
+      "collocations": [
+        "improve the bottom line",
+        "impact the bottom line",
+        "protect the bottom line"
+      ],
+      "commonMistake": "Gli italiani spesso usano 'linea di fondo' o traducono male in contesti non finanziari dove invece significa semplicemente 'il punto fondamentale'.",
+      "cloze": "Whatever we decide to do, the ____ is that we must stay within the agreed budget.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-21-2.mp3"
+    },
+    {
+      "id": "2026-12-21-3",
+      "word": "muddle through",
+      "category": "phrasal",
+      "ipa": "/ˌmʌdl ˈθruː/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "informale",
+      "meaningIt": "Arrangiarsi, cavarsela alla bene meglio senza un piano preciso.",
+      "definitionEn": "To succeed in getting through a difficult situation despite a lack of planning or skill.",
+      "examples": [
+        "We didn't have a proper training plan, but we managed to muddle through the project.",
+        "Without any experience in accounting, she just had to muddle through the audit."
+      ],
+      "exampleIt": "Non avevamo un piano di formazione adeguato, ma siamo riusciti a cavarci d'impiccio con il progetto.",
+      "synonyms": [
+        "scrape by",
+        "improvise",
+        "make do"
+      ],
+      "collocations": [
+        "somehow muddle through",
+        "muddle through a crisis",
+        "muddle through a situation"
+      ],
+      "commonMistake": "Gli italiani tendono a confonderlo con 'to mud' o a pensare significhi 'fare confusione', senza cogliere l'idea di superare una difficoltà improvvisando.",
+      "cloze": "We lack a clear strategy, but I am sure we will somehow ____ until the end of the quarter.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-21-3.mp3"
+    }
+  ]
+}
