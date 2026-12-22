@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-22",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-22T04:05:43.432Z",
+  "words": [
+    {
+      "id": "2026-12-22-1",
+      "word": "daunting",
+      "category": "general",
+      "ipa": "/ˈdɔːntɪŋ/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Impegnativo, scoraggiante, che incute timore per la sua vastità o difficoltà.",
+      "definitionEn": "Seeming difficult to deal with in prospect; intimidating.",
+      "examples": [
+        "She faced the daunting task of writing a whole thesis in three months.",
+        "Learning a new language can sometimes feel rather daunting at the beginning."
+      ],
+      "exampleIt": "Ha dovuto affrontare il compito impegnativo di scrivere un'intera tesi in tre mesi.",
+      "synonyms": [
+        "intimidating",
+        "formidable"
+      ],
+      "collocations": [
+        "daunting task",
+        "daunting prospect",
+        "daunting challenge"
+      ],
+      "commonMistake": "Spesso gli italiani usano 'frightening' o 'terrifying', che indicano paura fisica, mentre 'daunting' si usa per situazioni che sembrano troppo difficili o complesse da affrontare.",
+      "cloze": "Starting a new career in a foreign country can be a very ____ experience.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-22-1.mp3"
+    },
+    {
+      "id": "2026-12-22-2",
+      "word": "deadline",
+      "category": "business",
+      "ipa": "/ˈdedlaɪn/",
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Termine di consegna, scadenza entro cui completare un lavoro.",
+      "definitionEn": "The latest time or date by which something should be completed.",
+      "examples": [
+        "We are working around the clock to meet the Friday deadline.",
+        "Missing this important deadline could jeopardize the entire contract."
+      ],
+      "exampleIt": "Stiamo lavorando giorno e notte per rispettare la scadenza di venerdì.",
+      "synonyms": [
+        "target date",
+        "time limit"
+      ],
+      "collocations": [
+        "meet a deadline",
+        "miss a deadline",
+        "tight deadline"
+      ],
+      "commonMistake": "Gli italiani spesso dicono 'arrive at the deadline' o 'pass the deadline'. In inglese si usa 'reach the deadline' o 'miss the deadline'.",
+      "cloze": "Due to unexpected delays, we had to ask the client to extend the ____ by two days.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-22-2.mp3"
+    },
+    {
+      "id": "2026-12-22-3",
+      "word": "run-through",
+      "category": "business",
+      "ipa": "/ˈrʌnˌθruː/",
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Una prova generale, un riassunto o una dimostrazione rapida.",
+      "definitionEn": "An act of rehearsing, practicing, or reviewing something quickly.",
+      "examples": [
+        "Let us do a quick run-through of the presentation before the clients arrive.",
+        "The manager gave us a run-through of the new software features."
+      ],
+      "exampleIt": "Facciamo una rapida prova della presentazione prima che arrivino i clienti.",
+      "synonyms": [
+        "rehearsal",
+        "overview",
+        "walkthrough"
+      ],
+      "collocations": [
+        "quick run-through",
+        "full run-through",
+        "do a run-through"
+      ],
+      "commonMistake": "Non va confuso con il verbo 'to run through' o con il sostantivo 'breakthrough'. Ricorda che ha i trattini quando è usato come nome.",
+      "cloze": "Could you please give me a brief ____ of the meeting agenda before we start?",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-22-3.mp3"
+    },
+    {
+      "id": "2026-12-22-4",
+      "word": "factor in",
+      "category": "phrasal",
+      "ipa": "/ˈfæktər ɪn/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Tenere in considerazione, includere nei calcoli o nelle previsioni.",
+      "definitionEn": "To include a particular amount or factor when you are calculating or planning something.",
+      "examples": [
+        "We must factor in potential delays caused by bad weather.",
+        "Have you factored the extra costs in when setting the budget?"
+      ],
+      "exampleIt": "Dobbiamo mettere in conto i potenziali ritardi causati dal maltempo.",
+      "synonyms": [
+        "take into account",
+        "allow for",
+        "include"
+      ],
+      "collocations": [
+        "factor in costs",
+        "factor in inflation",
+        "factor in risk"
+      ],
+      "commonMistake": "Spesso gli italiani dimenticano la particella 'in' o usano solo 'factor', dimenticando che l'azione di includere richiede la combinazione verbale completa.",
+      "cloze": "When estimating the timeline, make sure to ____ the time needed for testing.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-22-4.mp3"
+    }
+  ]
+}

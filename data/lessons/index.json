@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-22",
+      "title": "Il Palazzo della Mente: Negoziare con la Tecnica di Cicerone",
+      "category": "Negoziazione e comunicazione",
+      "categoryId": "negoziazione-e-comunicazione",
+      "minutes": 3,
+      "hook": "Come faceva Cicerone a pronunciare discorsi oceanici senza un singolo foglio di appunti? La risposta risiede in un metodo antico che trasforma le trattative complesse in una passeggiata visiva.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-21",
       "title": "La Terza Natura: Come Cicerone ha anticipato l'Antropocene",
       "category": "Filosofia",
