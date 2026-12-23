@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-23",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-23T11:11:15.103Z",
+  "words": [
+    {
+      "id": "2026-12-23-1",
+      "word": "candid",
+      "category": "general",
+      "ipa": "/ˈkændɪd/",
+      "partOfSpeech": "adjective",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Scuro, franco, sincero e aperto nelle opinioni.",
+      "definitionEn": "Truthful and straightforward; frank.",
+      "examples": [
+        "To be candid, I didn't enjoy the film at all.",
+        "She gave a candid interview about her past mistakes."
+      ],
+      "exampleIt": "A essere sincero, non mi è piaciuto affatto il film.",
+      "synonyms": [
+        "frank",
+        "honest",
+        "forthright"
+      ],
+      "collocations": [
+        "candid admission",
+        "candid discussion",
+        "candid camera"
+      ],
+      "commonMistake": "Gli italiani spesso usano 'candido' per indicare solo il colore bianco o l'innocenza, dimenticando il significato comune di sincerità.",
+      "cloze": "He was completely ____ about his reasons for leaving the company.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-23-1.mp3"
+    },
+    {
+      "id": "2026-12-23-2",
+      "word": "delegate",
+      "category": "business",
+      "ipa": "/ˈdel.ɪ.ɡeɪt/",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Delegare, affidare compiti o responsabilità ad altri.",
+      "definitionEn": "To entrust a task or responsibility to another person.",
+      "examples": [
+        "A good manager must learn to delegate effectively.",
+        "She had too much work, so she decided to delegate some tasks to her team."
+      ],
+      "exampleIt": "Un buon manager deve imparare a delegare efficacemente.",
+      "synonyms": [
+        "assign",
+        "entrust",
+        "pass on"
+      ],
+      "collocations": [
+        "delegate authority",
+        "delegate tasks",
+        "delegate responsibility"
+      ],
+      "commonMistake": "Attenzione alla pronuncia: il verbo si pronuncia con il suono finale /ɡeɪt/, mentre il sostantivo (delegato) finisce con /ɡət/.",
+      "cloze": "As a team leader, you need to ____ work rather than trying to do everything yourself.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-23-2.mp3"
+    },
+    {
+      "id": "2026-12-23-3",
+      "word": "renegotiate",
+      "category": "business",
+      "ipa": "/ˌriː.nɪˈɡəʊ.ʃi.eɪt/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Rinegoziare, ridefinire i termini di un accordo o contratto.",
+      "definitionEn": "To negotiate the terms of an agreement again, usually in order to improve them.",
+      "examples": [
+        "The company had to renegotiate its contract with the supplier.",
+        "We are hoping to renegotiate the lease terms for our office space."
+      ],
+      "exampleIt": "L'azienda ha dovuto rinegoziare il suo contratto con il fornitore.",
+      "synonyms": [
+        "re-examine",
+        "revise",
+        "rework"
+      ],
+      "collocations": [
+        "renegotiate a contract",
+        "renegotiate terms",
+        "renegotiate a deal"
+      ],
+      "commonMistake": "Non dimenticare il prefisso 're-' e la pronuncia corretta con l'accento sulla sillaba '-go-' (/ɡəʊ/).",
+      "cloze": "Due to changing market conditions, we need to ____ the current agreement.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-23-3.mp3"
+    },
+    {
+      "id": "2026-12-23-4",
+      "word": "phase out",
+      "category": "phrasal",
+      "ipa": "/feɪz aʊt/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Eliminare gradualmente qualcosa nel tempo.",
+      "definitionEn": "To remove or discontinue something in gradual stages over a period of time.",
+      "examples": [
+        "The company plans to phase out single-use plastics by next year.",
+        "Older software versions will be phased out gradually."
+      ],
+      "exampleIt": "L'azienda prevede di eliminare gradualmente la plastica monouso entro il prossimo anno.",
+      "synonyms": [
+        "gradually discontinue",
+        "wind down",
+        "fade out"
+      ],
+      "collocations": [
+        "phase out a product",
+        "phase out funding",
+        "phase out gradually"
+      ],
+      "commonMistake": "Gli italiani spesso usano 'phase' come sostantivo scambiandolo per 'phase in', oppure sbagliano la posizione della particella.",
+      "cloze": "The government decided to ____ fossil fuel subsidies over the next five years.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-23-4.mp3"
+    }
+  ]
+}

@@ -1,6 +1,21 @@
 {
   "days": [
     {
+      "date": "2026-12-23",
+      "words": [
+        "candid",
+        "delegate",
+        "renegotiate",
+        "phase out"
+      ],
+      "levels": [
+        "B2",
+        "B2",
+        "C1",
+        "C1"
+      ]
+    },
+    {
       "date": "2026-12-22",
       "words": [
         "daunting",
@@ -581,5 +596,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T04:05:43.433Z"
+  "updatedAt": "2026-12-23T11:11:15.265Z"
 }
