@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-23",
+      "title": "La Legge di Conway: Perché il software copia l'azienda",
+      "category": "Architettura software",
+      "categoryId": "architettura-software",
+      "minutes": 4,
+      "hook": "Vi siete mai chiesti perché il vostro codice sia così terribilmente frammentato, esattamente come i reparti della vostra azienda? Non è una coincidenza, ma una legge immutabile della fisica organizzativa.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-22",
       "title": "Il Palazzo della Mente: Negoziare con la Tecnica di Cicerone",
       "category": "Negoziazione e comunicazione",
