@@ -1,6 +1,21 @@
 {
   "days": [
     {
+      "date": "2026-12-24",
+      "words": [
+        "plethora",
+        "runway",
+        "earmark",
+        "bear out"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "C1",
+        "C1"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "words": [
         "candid",
@@ -596,5 +611,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T11:11:15.265Z"
+  "updatedAt": "2026-12-24T07:42:12.256Z"
 }

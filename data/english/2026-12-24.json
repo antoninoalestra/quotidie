@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-24",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-24T07:42:12.194Z",
+  "words": [
+    {
+      "id": "2026-12-24-1",
+      "word": "plethora",
+      "category": "general",
+      "ipa": "/ˈplɛθərə/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Una plethora, una grande abbondanza (spesso eccessiva).",
+      "definitionEn": "A large or excessive amount of something.",
+      "examples": [
+        "The internet offers a plethora of information on almost any topic imaginable.",
+        "Despite a plethora of choice, she could not find the right book."
+      ],
+      "exampleIt": "Internet offre una grande abbondanza di informazioni su quasi qualsiasi argomento immaginabile.",
+      "synonyms": [
+        "excess",
+        "surfeit",
+        "abundance"
+      ],
+      "collocations": [
+        "a plethora of information",
+        "a plethora of options",
+        "a plethora of evidence"
+      ],
+      "commonMistake": "Spesso gli italiani dimenticano che 'plethora' richiede solitamente la preposizione 'of' subito dopo e viene percepito come un eccesso sovrabbondante.",
+      "cloze": "Students today are faced with a ____ of online resources when preparing for exams.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-24-1.mp3"
+    },
+    {
+      "id": "2026-12-24-2",
+      "word": "runway",
+      "category": "business",
+      "ipa": "/ˈrʌnweɪ/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Autonomia finanziaria residua prima di finire i fondi.",
+      "definitionEn": "The length of time that a company can continue to operate before its money runs out.",
+      "examples": [
+        "The startup secured new funding just as their financial runway was shrinking to two months.",
+        "We need to cut unnecessary expenses to extend our cash runway."
+      ],
+      "exampleIt": "La startup ha ottenuto nuovi fondi proprio mentre la sua autonomia finanziaria si stava riducendo a due mesi.",
+      "synonyms": [
+        "financial runway",
+        "cash runway",
+        "operating window"
+      ],
+      "collocations": [
+        "extend runway",
+        "cash runway",
+        "short runway"
+      ],
+      "commonMistake": "Gli italiani tendono a tradurlo letteralmente con 'pista d'atterraggio', ignorando il gergo finanziario che indica i mesi di sopravvivenza aziendale.",
+      "cloze": "With only three months of ____ left, the company urgently needs to close its next funding round.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-24-2.mp3"
+    },
+    {
+      "id": "2026-12-24-3",
+      "word": "earmark",
+      "category": "business",
+      "ipa": "/ˈɪəmɑːk/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Destinare, accantonare fondi o risorse per uno scopo specifico.",
+      "definitionEn": "To designate funds or resources for a particular purpose.",
+      "examples": [
+        "The board decided to earmark fifty thousand pounds for the marketing campaign.",
+        "We need to earmark more time for research and development."
+      ],
+      "exampleIt": "Il consiglio di amministrazione ha deciso di accantonare cinquantamila sterline per la campagna di marketing.",
+      "synonyms": [
+        "allocate",
+        "set aside",
+        "reserve"
+      ],
+      "collocations": [
+        "earmark funds",
+        "earmark budget",
+        "earmark resources"
+      ],
+      "commonMistake": "Spesso gli italiani traducono 'destinare' con 'destine', dimenticandosi che nel contesto finanziario aziendale l'espressione idiomatica inglese più comune è 'earmark'.",
+      "cloze": "Management agreed to ____ a significant portion of the budget for staff training.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-24-3.mp3"
+    },
+    {
+      "id": "2026-12-24-4",
+      "word": "bear out",
+      "category": "phrasal",
+      "ipa": "/bɛə aʊt/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Confermare, dimostrare la veridicità di qualcosa.",
+      "definitionEn": "To support the truth of something; to confirm or corroborate.",
+      "examples": [
+        "Recent market data tend to bear out our initial assumptions about consumer behavior.",
+        "His claims were borne out by the forensic evidence presented in court."
+      ],
+      "exampleIt": "I recenti dati di mercato tendono a confermare le nostre ipotesi iniziali sul comportamento dei consumatori.",
+      "synonyms": [
+        "confirm",
+        "corroborate",
+        "validate"
+      ],
+      "collocations": [
+        "be borne out by facts",
+        "evidence bears out",
+        "data bears out"
+      ],
+      "commonMistake": "Gli studenti spesso usano 'support' o 'demonstrate' dimenticando questo phrasal verb molto comune nei contesti formali e giornalistici.",
+      "cloze": "The latest statistics heavily ____ the theory that remote working increases productivity.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-24-4.mp3"
+    }
+  ]
+}
