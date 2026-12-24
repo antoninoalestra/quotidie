@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-24",
+      "title": "Il segreto eterno del cemento romano tra i flutti",
+      "category": "Grandi invenzioni",
+      "categoryId": "grandi-invenzioni",
+      "minutes": 3,
+      "hook": "Perché le strutture costruite dai Romani sott'acqua resistono intatte da duemila anni, mentre il nostro cemento moderno si sgretola in pochi decenni? La risposta non risiede nella magia, ma nella chimica vulcanica.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-23",
       "title": "La Legge di Conway: Perché il software copia l'azienda",
       "category": "Architettura software",
