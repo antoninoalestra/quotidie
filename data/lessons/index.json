@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-25",
+      "title": "Il grande gelo europeo: quando l'oceano smette di respirare",
+      "category": "Ecologia e clima",
+      "categoryId": "ecologia-e-clima",
+      "minutes": 3,
+      "hook": "Immaginate che il riscaldamento globale, anziché regalarci un clima tropicale, riesca a condurre l'Europa in una nuova era glaciale. È il paradosso della bomba di sale, il meccanismo nascosto che rischia di spegnere il motore climatico del pianeta.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-24",
       "title": "Il segreto eterno del cemento romano tra i flutti",
       "category": "Grandi invenzioni",
