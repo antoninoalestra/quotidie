@@ -1,6 +1,21 @@
 {
   "days": [
     {
+      "date": "2026-12-26",
+      "words": [
+        "tenuous",
+        "quarterly",
+        "redundancy",
+        "botch up"
+      ],
+      "levels": [
+        "C1",
+        "B2",
+        "C1",
+        "C1"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "words": [
         "plethora",
@@ -611,5 +626,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T07:42:12.256Z"
+  "updatedAt": "2026-12-26T09:51:01.910Z"
 }

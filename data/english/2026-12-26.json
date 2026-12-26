@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-26",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-26T09:51:01.902Z",
+  "words": [
+    {
+      "id": "2026-12-26-1",
+      "word": "tenuous",
+      "category": "general",
+      "ipa": "/ˈtɛnjuəs/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Debole, fragile, sottile (riferito a legami, prove o argomentazioni).",
+      "definitionEn": "Very weak or slight; extremely delicate or tenuous.",
+      "examples": [
+        "The suspect's connection to the crime scene was extremely tenuous.",
+        "There is only a tenuous link between the two studies."
+      ],
+      "exampleIt": "Il legame del sospettato con la scena del crimine era estremamente debole.",
+      "synonyms": [
+        "flimsy",
+        "weak",
+        "slight"
+      ],
+      "collocations": [
+        "tenuous link",
+        "tenuous connection",
+        "tenuous grasp"
+      ],
+      "commonMistake": "Si tende a usare 'tenuous' per indicare qualcosa di noioso o tenace, confondendolo con 'tenacious'.",
+      "cloze": "The evidence presented in court was so ____ that the judge dismissed the case.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-26-1.mp3"
+    },
+    {
+      "id": "2026-12-26-2",
+      "word": "quarterly",
+      "category": "business",
+      "ipa": "/ˈkwɔːtəli/",
+      "partOfSpeech": "adjective",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Trimestrale, che avviene ogni tre mesi.",
+      "definitionEn": "Done, produced, or occurring once every quarter of a year.",
+      "examples": [
+        "The CEO presented the quarterly financial results to the board of directors.",
+        "We need to review our marketing strategy ahead of the quarterly review."
+      ],
+      "exampleIt": "L'amministratore delegato ha presentato i risultati finanziari trimestrali al consiglio di amministrazione.",
+      "synonyms": [
+        "three-monthly",
+        "every quarter"
+      ],
+      "collocations": [
+        "quarterly earnings",
+        "quarterly report",
+        "quarterly review"
+      ],
+      "commonMistake": "Molti italiani dicono 'trimonthly', che in inglese può significare ogni tre mesi o tre volte al mese creando confusione. Il termine corretto è 'quarterly'.",
+      "cloze": "Investors eagerly await the company's ____ earnings report to assess its growth.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-26-2.mp3"
+    },
+    {
+      "id": "2026-12-26-3",
+      "word": "redundancy",
+      "category": "business",
+      "ipa": "/rɪˈdʌndənsi/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Licenziamento collettivo per esubero o soppressione del posto di lavoro.",
+      "definitionEn": "The state of being no longer needed or useful, often leading to dismissal from a job.",
+      "examples": [
+        "Hundreds of workers face redundancy as the factory restructures its operations.",
+        "She accepted voluntary redundancy and decided to start her own business."
+      ],
+      "exampleIt": "Centinaia di lavoratori rischiano il licenziamento per esubero mentre la fabbrica ristruttura le sue operazioni.",
+      "synonyms": [
+        "layoff",
+        "dismissal",
+        "excess"
+      ],
+      "collocations": [
+        "voluntary redundancy",
+        "face redundancy",
+        "redundancy payment"
+      ],
+      "commonMistake": "Gli italiani usano spesso 'redundancy' intendendo 'ridondanza' linguistica, dimenticando che nel linguaggio aziendale britannico significa quasi sempre licenziamento per esubero.",
+      "cloze": "Due to the economic downturn, the company announced a wave of ____ across all departments.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-26-3.mp3"
+    },
+    {
+      "id": "2026-12-26-4",
+      "word": "botch up",
+      "category": "phrasal",
+      "ipa": "/bɒtʃ ʌp/",
+      "partOfSpeech": "phrasal verb",
+      "level": "C1",
+      "register": "informale",
+      "meaningIt": "Rovinare, fare un pasticcio, combinare un disastro facendo un lavoro maldestro.",
+      "definitionEn": "To ruin something through clumsiness, poor planning, or lack of skill.",
+      "examples": [
+        "He completely botched up the presentation by forgetting the main slides.",
+        "If we botch up this contract negotiation, we will lose our biggest client."
+      ],
+      "exampleIt": "Ha rovinato completamente la presentazione dimenticandosi le diapositive principali.",
+      "synonyms": [
+        "mess up",
+        "screw up",
+        "bungle"
+      ],
+      "collocations": [
+        "botch up a job",
+        "botch up an attempt"
+      ],
+      "commonMistake": "Confondere 'botch up' con verbi come 'patch up' (aggiustare alla belle meglio), dimenticando che 'botch' implica il fallimento totale o il lavoro fatto male.",
+      "cloze": "They managed to ____ the whole project because nobody checked the final details.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-26-4.mp3"
+    }
+  ]
+}
