@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2026-12-26",
+      "title": "La maledizione del vincitore: quando trionfare in un'asta costa caro",
+      "category": "Mercati finanziari",
+      "categoryId": "mercati-finanziari",
+      "minutes": 3,
+      "hook": "Nel mercato finanziario, vincere un'asta non è sempre motivo di festa. Spesso rappresenta la condanna di chi ha sopravvalutato il bersaglio.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-25",
       "title": "Il grande gelo europeo: quando l'oceano smette di respirare",
       "category": "Ecologia e clima",
