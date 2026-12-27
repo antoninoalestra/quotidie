@@ -1,6 +1,21 @@
 {
   "lessons": [
     {
+      "date": "2026-12-27",
+      "title": "L'Ecosistema Interiore: Chi Sono i Nostri Inquilini",
+      "category": "Biologia",
+      "categoryId": "biologia",
+      "minutes": 5,
+      "hook": "Benvenuti nel primo capitolo del percorso I Bacteriomi della Mente: Come i Microbi Guidano il Cervello, un viaggio alla scoperta dell'asse intestino-cervello e di come i trilioni di batteri che ospitiamo influenzano pensieri, umore e comportamento. Vi siete mai chiesti chi sia il vero padrone del vostro corpo, considerando che le cellule batteriche che ci abitano superano in numero quelle umane?",
+      "kind": "series",
+      "series": {
+        "id": "2026-12-27-i-bacteriomi-della-mente-come-i-microbi-guidano-il-cervello",
+        "title": "I Bacteriomi della Mente: Come i Microbi Guidano il Cervello",
+        "part": 1,
+        "total": 5
+      }
+    },
+    {
       "date": "2026-12-26",
       "title": "La maledizione del vincitore: quando trionfare in un'asta costa caro",
       "category": "Mercati finanziari",
