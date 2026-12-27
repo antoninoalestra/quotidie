@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "words": [
+        "auspices",
+        "backlog",
+        "fall through"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "B2"
+      ]
+    },
+    {
       "date": "2026-12-26",
       "words": [
         "tenuous",
@@ -626,5 +639,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T09:51:01.910Z"
+  "updatedAt": "2026-12-27T11:35:11.984Z"
 }

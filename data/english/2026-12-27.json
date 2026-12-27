@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-27",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-27T11:35:11.977Z",
+  "words": [
+    {
+      "id": "2026-12-27-1",
+      "word": "auspices",
+      "category": "general",
+      "ipa": "/ˈɔːspɪsɪz/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "sotto gli auspici, la protezione o il patrocinio di qualcuno",
+      "definitionEn": "a kindly patronage and guidance or sponsorship",
+      "examples": [
+        "The conference was held under the auspices of the United Nations.",
+        "The project operates under the joint auspices of both universities."
+      ],
+      "exampleIt": "La conferenza si è tenuta sotto gli auspici delle Nazioni Unite.",
+      "synonyms": [
+        "patronage",
+        "sponsorship",
+        "guidance"
+      ],
+      "collocations": [
+        "under the auspices of",
+        "under the joint auspices"
+      ],
+      "commonMistake": "Spesso viene usato al singolare (*auspice*), ma in inglese moderno si usa quasi esclusivamente al plurale 'auspices' in questa locuzione.",
+      "cloze": "The research was conducted under the ____ of the European Science Foundation.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2026-12-27-1.mp3"
+    },
+    {
+      "id": "2026-12-27-2",
+      "word": "backlog",
+      "category": "business",
+      "ipa": "/ˈbæklɒɡ/",
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "register": "neutro",
+      "meaningIt": "Arretrato, accumulo di lavoro o ordini non evasi.",
+      "definitionEn": "An accumulation of uncompleted work or matters needing to be dealt with.",
+      "examples": [
+        "The customer service team is working overtime to clear the massive backlog of emails.",
+        "Due to supply chain issues, we have a significant backlog of orders."
+      ],
+      "exampleIt": "Il team del servizio clienti sta facendo straordinari per smaltire l'enorme arretrato di email.",
+      "synonyms": [
+        "queue",
+        "accumulation",
+        "delay"
+      ],
+      "collocations": [
+        "clear a backlog",
+        "build up a backlog",
+        "order backlog"
+      ],
+      "commonMistake": "Spesso gli italiani usano 'backlog' intendendo semplicemente un blocco tecnico, mentre indica specificamente una pila di lavoro arretrato.",
+      "cloze": "We need to hire temporary staff to help us process the growing ____ of pending applications.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2026-12-27-2.mp3"
+    },
+    {
+      "id": "2026-12-27-3",
+      "word": "fall through",
+      "category": "phrasal",
+      "ipa": "/fɔːl θruː/",
+      "partOfSpeech": "phrasal verb",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "saltare, andare a monte, fallire (di un accordo o piano)",
+      "definitionEn": "fail to happen or be completed",
+      "examples": [
+        "The merger fell through at the very last minute due to regulatory issues.",
+        "If the investors pull out, the whole deal will fall through."
+      ],
+      "exampleIt": "La fusione è saltata all'ultimo minuto a causa di problemi normativi.",
+      "synonyms": [
+        "collapse",
+        "fall flat",
+        "fall apart"
+      ],
+      "collocations": [
+        "deal falls through",
+        "agreement falls through",
+        "plans fall through"
+      ],
+      "commonMistake": "Gli studenti spesso usano 'fail' o 'drop down' invece del phrasal verb corretto 'fall through'.",
+      "cloze": "Unfortunately, our plans to expand into Asia had to ____ because of unforeseen complications.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2026-12-27-3.mp3"
+    }
+  ]
+}
