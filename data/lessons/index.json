@@ -1,6 +1,21 @@
 {
   "lessons": [
     {
+      "date": "2026-12-28",
+      "title": "Il Filo Diretto: Come l'Intestino Parla al Cervello",
+      "category": "Biologia",
+      "categoryId": "biologia",
+      "minutes": 4,
+      "hook": "Ora che conosciamo gli inquilini invisibili che popolano il nostro corpo, sorge spontanea una domanda fondamentale: come fanno i microrganismi che risiedono nella nostra pancia a influenzare i nostri pensieri e le nostre emozioni più profonde? La risposta risiede in un cavo di comunicazione superpotente che unisce i due organi.",
+      "kind": "series",
+      "series": {
+        "id": "2026-12-27-i-bacteriomi-della-mente-come-i-microbi-guidano-il-cervello",
+        "title": "I Bacteriomi della Mente: Come i Microbi Guidano il Cervello",
+        "part": 2,
+        "total": 5
+      }
+    },
+    {
       "date": "2026-12-27",
       "title": "L'Ecosistema Interiore: Chi Sono i Nostri Inquilini",
       "category": "Biologia",
