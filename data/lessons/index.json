@@ -1,6 +1,21 @@
 {
   "lessons": [
     {
+      "date": "2026-12-29",
+      "title": "La Chimica dell'Umore: I Neurotrasmettitori Batterici",
+      "category": "Biologia",
+      "categoryId": "biologia",
+      "minutes": 3,
+      "hook": "Se il filo conduttore che unisce l'intestino al cervello è ormai tracciato, la vera meraviglia risiede nel scoprire chi componga la colonna sonora dei nostri stati d'animo. E se la felicità non fosse altro che una questione di chimica prodotta da ospiti invisibili?",
+      "kind": "series",
+      "series": {
+        "id": "2026-12-27-i-bacteriomi-della-mente-come-i-microbi-guidano-il-cervello",
+        "title": "I Bacteriomi della Mente: Come i Microbi Guidano il Cervello",
+        "part": 3,
+        "total": 5
+      }
+    },
+    {
       "date": "2026-12-28",
       "title": "Il Filo Diretto: Come l'Intestino Parla al Cervello",
       "category": "Biologia",
