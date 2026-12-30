@@ -1,6 +1,21 @@
 {
   "lessons": [
     {
+      "date": "2026-12-30",
+      "title": "Burattini della Fame: Quando i Batteri Scelgono il Nostro Cibo",
+      "category": "Biologia",
+      "categoryId": "biologia",
+      "minutes": 3,
+      "hook": "Se i neurotrasmettitori descritti nella tappa precedente sono il linguaggio segreto con cui l'intestino parla alla mente, chi scrive effettivamente il copione di ciò che desideriamo mangiare ogni giorno?",
+      "kind": "series",
+      "series": {
+        "id": "2026-12-27-i-bacteriomi-della-mente-come-i-microbi-guidano-il-cervello",
+        "title": "I Bacteriomi della Mente: Come i Microbi Guidano il Cervello",
+        "part": 4,
+        "total": 5
+      }
+    },
+    {
       "date": "2026-12-29",
       "title": "La Chimica dell'Umore: I Neurotrasmettitori Batterici",
       "category": "Biologia",
