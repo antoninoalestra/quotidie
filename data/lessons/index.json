@@ -1,6 +1,21 @@
 {
   "lessons": [
     {
+      "date": "2026-12-31",
+      "title": "Curare la Mente dalla Pancia: La Nuova Frontiera Medica",
+      "category": "Biologia",
+      "categoryId": "biologia",
+      "minutes": 3,
+      "hook": "Se i batteri intestinali dettano le nostre decisioni e influenzano il nostro umore, possiamo arrivare a curare i disturbi psichiatrici agendo direttamente sul microbioma? Questa è la domanda che sta rivoluzionando la medicina moderna.",
+      "kind": "series",
+      "series": {
+        "id": "2026-12-27-i-bacteriomi-della-mente-come-i-microbi-guidano-il-cervello",
+        "title": "I Bacteriomi della Mente: Come i Microbi Guidano il Cervello",
+        "part": 5,
+        "total": 5
+      }
+    },
+    {
       "date": "2026-12-30",
       "title": "Burattini della Fame: Quando i Batteri Scelgono il Nostro Cibo",
       "category": "Biologia",

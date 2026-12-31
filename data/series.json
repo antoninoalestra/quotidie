@@ -1,35 +1,5 @@
 {
-  "current": {
-    "id": "2026-12-27-i-bacteriomi-della-mente-come-i-microbi-guidano-il-cervello",
-    "title": "I Bacteriomi della Mente: Come i Microbi Guidano il Cervello",
-    "intro": "Scopri l'asse intestino-cervello e come i trilioni di batteri che ospitiamo influenzano pensieri, umore e comportamento.",
-    "category": "Biologia",
-    "categoryId": "biologia",
-    "parts": [
-      {
-        "title": "L'Ecosistema Interiore: Chi Sono i Nostri Inquilini",
-        "focus": "Esplora la composizione del microbioma intestinale e la sua incredibile biodiversità invisibile."
-      },
-      {
-        "title": "Il Filo Diretto: L'Asse Intestino-Cervello",
-        "focus": "Comprendi come il nervo vago permetta una comunicazione bidirezionale e costante tra pancia e testa."
-      },
-      {
-        "title": "La Chimica dell'Umore: I Neurotrasmettitori Batterici",
-        "focus": "Scopri come i microbi producono serotonina e dopamina, influenzando direttamente le nostre emozioni."
-      },
-      {
-        "title": "Decisioni Microbiche: Fame, Scelte e Controllo",
-        "focus": "Analizza come i batteri possano manipolare i nostri desideri alimentari per favorire la propria sopravvivenza."
-      },
-      {
-        "title": "Il Futuro della Medicina: Curare la Mente dalla Pancia",
-        "focus": "Esamina le nuove frontiere terapeutiche basate su dieta, probiotici e trapianti fecali per i disturbi neurologici."
-      }
-    ],
-    "done": 4,
-    "startedAt": "2026-12-27"
-  },
+  "current": null,
   "history": [
     {
       "id": "2026-11-18-l-effetto-farfalla-del-tuo-denaro",
@@ -101,6 +71,42 @@
           }
         ],
         "startedAt": "2026-12-07"
+      }
+    },
+    {
+      "id": "2026-12-27-i-bacteriomi-della-mente-come-i-microbi-guidano-il-cervello",
+      "title": "I Bacteriomi della Mente: Come i Microbi Guidano il Cervello",
+      "startedAt": "2026-12-27",
+      "endedAt": "2026-12-31",
+      "plan": {
+        "id": "2026-12-27-i-bacteriomi-della-mente-come-i-microbi-guidano-il-cervello",
+        "title": "I Bacteriomi della Mente: Come i Microbi Guidano il Cervello",
+        "intro": "Scopri l'asse intestino-cervello e come i trilioni di batteri che ospitiamo influenzano pensieri, umore e comportamento.",
+        "category": "Biologia",
+        "categoryId": "biologia",
+        "parts": [
+          {
+            "title": "L'Ecosistema Interiore: Chi Sono i Nostri Inquilini",
+            "focus": "Esplora la composizione del microbioma intestinale e la sua incredibile biodiversità invisibile."
+          },
+          {
+            "title": "Il Filo Diretto: L'Asse Intestino-Cervello",
+            "focus": "Comprendi come il nervo vago permetta una comunicazione bidirezionale e costante tra pancia e testa."
+          },
+          {
+            "title": "La Chimica dell'Umore: I Neurotrasmettitori Batterici",
+            "focus": "Scopri come i microbi producono serotonina e dopamina, influenzando direttamente le nostre emozioni."
+          },
+          {
+            "title": "Decisioni Microbiche: Fame, Scelte e Controllo",
+            "focus": "Analizza come i batteri possano manipolare i nostri desideri alimentari per favorire la propria sopravvivenza."
+          },
+          {
+            "title": "Il Futuro della Medicina: Curare la Mente dalla Pancia",
+            "focus": "Esamina le nuove frontiere terapeutiche basate su dieta, probiotici e trapianti fecali per i disturbi neurologici."
+          }
+        ],
+        "startedAt": "2026-12-27"
       }
     }
   ]
