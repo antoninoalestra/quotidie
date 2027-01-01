@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "words": [
+        "superfluous",
+        "disburse",
+        "drum up"
+      ],
+      "levels": [
+        "C1",
+        "C1",
+        "B2"
+      ]
+    },
+    {
       "date": "2026-12-27",
       "words": [
         "auspices",
@@ -639,5 +652,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-27T11:35:11.984Z"
+  "updatedAt": "2027-01-01T03:58:00.048Z"
 }

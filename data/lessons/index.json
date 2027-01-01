@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2027-01-01",
+      "title": "La chimica della crosta: perché il pane ci seduce",
+      "category": "Gastronomia e vino",
+      "categoryId": "gastronomia-e-vino",
+      "minutes": 3,
+      "hook": "Perché addentare una crosta di pane appena sfornata innesca un piacere quasi ancestrale? La risposta risiede in una complessa alchimia di fisica e chimica che conquista irreversibilmente il nostro cervello.",
+      "kind": "regular"
+    },
+    {
       "date": "2026-12-31",
       "title": "Curare la Mente dalla Pancia: La Nuova Frontiera Medica",
       "category": "Biologia",

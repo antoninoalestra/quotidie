@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-01",
+  "level": "B2/C1",
+  "voice": "en-GB-RyanNeural",
+  "generatedAt": "2027-01-01T03:58:00.047Z",
+  "words": [
+    {
+      "id": "2027-01-01-1",
+      "word": "superfluous",
+      "category": "general",
+      "ipa": "/suːˈpɜːfluəs/",
+      "partOfSpeech": "adjective",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Superfluo, in eccesso, non necessario.",
+      "definitionEn": "Unnecessary, especially through being more than enough.",
+      "examples": [
+        "The report was weighed down by superfluous technical details.",
+        "Please remove any superfluous information from the presentation slides."
+      ],
+      "exampleIt": "Il rapporto era appesantito da dettagli tecnici superflui.",
+      "synonyms": [
+        "redundant",
+        "excessive",
+        "surplus"
+      ],
+      "collocations": [
+        "superfluous detail",
+        "superfluous staff",
+        "render superfluous"
+      ],
+      "commonMistake": "Attenzione alla pronuncia: l'accento cade sulla seconda sillaba e la terminazione si pronuncia /-fluəs/.",
+      "cloze": "To keep the contract clear and concise, we deleted all ____ clauses.",
+      "categoryLabel": "Inglese colto",
+      "audio": "data/audio/en-2027-01-01-1.mp3"
+    },
+    {
+      "id": "2027-01-01-2",
+      "word": "disburse",
+      "category": "business",
+      "ipa": "/dɪsˈbɜːs/",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "register": "formale",
+      "meaningIt": "Erogare, sborsare fondi o denaro.",
+      "definitionEn": "Pay out money from a fund, especially when it comes from a public body or organisation.",
+      "examples": [
+        "The foundation will disburse the grant funds at the beginning of next month.",
+        "It took weeks for the finance department to disburse the travel expenses."
+      ],
+      "exampleIt": "La fondazione erogherà i fondi della sovvenzione all'inizio del mese prossimo.",
+      "synonyms": [
+        "pay out",
+        "allocate",
+        "spend"
+      ],
+      "collocations": [
+        "disburse funds",
+        "disburse a grant",
+        "disburse money"
+      ],
+      "commonMistake": "Gli italiani tendono a usare sempre 'pay' o 'spend', dimenticando che 'disburse' è il termine finanziario preciso per erogare fondi.",
+      "cloze": "The European Union agreed to ____ the structural funds after the audit.",
+      "categoryLabel": "Business e lavoro",
+      "audio": "data/audio/en-2027-01-01-2.mp3"
+    },
+    {
+      "id": "2027-01-01-3",
+      "word": "drum up",
+      "category": "phrasal",
+      "ipa": "/drʌm ʌp/",
+      "partOfSpeech": "phrasal verb",
+      "level": "B2",
+      "register": "neutro",
+      "meaningIt": "Raccogliere, stimolare, procurarsi (interesse, supporto o clienti).",
+      "definitionEn": "To try to get support, interest, or new business.",
+      "examples": [
+        "The marketing team is working hard to drum up enthusiasm for the new product launch.",
+        "He went door-to-door trying to drum up votes for the local election."
+      ],
+      "exampleIt": "Il team di marketing sta lavorando sodo per raccogliere entusiasmo per il lancio del nuovo prodotto.",
+      "synonyms": [
+        "generate",
+        "muster",
+        "rally"
+      ],
+      "collocations": [
+        "drum up support",
+        "drum up business",
+        "drum up interest"
+      ],
+      "commonMistake": "Spesso gli studenti traducono letteralmente pensando a strumenti musicali o a verbi come 'suonare', perdendo il senso di 'attirare' o 'procacciarsi'.",
+      "cloze": "We need a creative campaign to ____ more business during the quiet winter months.",
+      "categoryLabel": "Phrasal verb e idiomi",
+      "audio": "data/audio/en-2027-01-01-3.mp3"
+    }
+  ]
+}
