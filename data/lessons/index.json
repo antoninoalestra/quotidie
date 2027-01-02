@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "date": "2027-01-02",
+      "title": "La memoria della terra: quando i toponimi raccontano confini invisibili",
+      "category": "Linguistica ed etimologia",
+      "categoryId": "linguistica-ed-etimologia",
+      "minutes": 5,
+      "hook": "Ogni volta che pronunciamo il nome di una città, pronunciamo una lingua morta, una cicatrice geopolitica o il ricordo di un popolo migrato millenni fa. Come possono poche sillabe conservare la memoria di confini che la storia ufficiale ha cancellato?",
+      "kind": "regular"
+    },
+    {
       "date": "2027-01-01",
       "title": "La chimica della crosta: perché il pane ci seduce",
       "category": "Gastronomia e vino",
